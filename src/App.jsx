@@ -50,6 +50,8 @@ export default function App() {
           <Route path="/vamaclinics-in-noida" element={<ClinicLocationPage citySlug="noida" />} />
           <Route path="/vamaclinics-in-lucknow" element={<ClinicLocationPage citySlug="lucknow" />} />
           <Route path="/vamaclinics-in-kanpur" element={<ClinicLocationPage citySlug="kanpur" />} />
+          <Route path="/vamaclinics-in-lucknow-ashiyana" element={<ClinicLocationPage citySlug="lucknow-sharda-nagar" />} />
+          <Route path="/vamaclinics-in-wave-city" element={<ClinicLocationPage citySlug="wave-city" />} />
           <Route path="/hair-transplant-in-indirapuram" element={<HairTransplantLocationPage citySlug="indirapuram" />} />
           <Route path="/hair-transplant-in-noida" element={<HairTransplantLocationPage citySlug="noida" />} />
           <Route path="/hair-transplant-in-lajpat-nagar" element={<HairTransplantLocationPage citySlug="lajpat-nagar" />} />

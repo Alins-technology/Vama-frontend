@@ -284,7 +284,7 @@ export default function ClinicsExplorer() {
                     <MessageCircle className="h-3.5 w-3.5" /> WhatsApp
                   </a>
                   <a
-                    href={mapsHref(active.address)}
+                    href={active.mapUrl || mapsHref(active.address)}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-2 rounded-full border border-line px-4 py-2.5 text-xs font-semibold uppercase tracking-wide text-ink transition-colors duration-300 hover:border-brand hover:text-brand"

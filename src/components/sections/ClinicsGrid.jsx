@@ -73,7 +73,7 @@ export default function ClinicsGrid() {
                       <MessageCircle className="h-3.5 w-3.5" /> WhatsApp
                     </a>
                     <a
-                      href={mapsHref(loc.address)}
+                      href={loc.mapUrl || mapsHref(loc.address)}
                       target="_blank"
                       rel="noreferrer"
                       aria-label={`Get directions to ${loc.label}`}

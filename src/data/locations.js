@@ -17,6 +17,7 @@ export const locations = [
     address: "3/11, Near St Ann's Convent School, Ratan Khand, Rajni Khand, Sharda Nagar, Lucknow, Uttar Pradesh 226002",
     phones: ["+91 78811 95024"],
     email: "care@vamasolution.com",
+    pagePath: "/vamaclinics-in-lucknow-ashiyana",
   },
   {
     slug: "noida",
@@ -70,6 +71,7 @@ export const locations = [
     address: "Greenwood Enclave, Dream Homes, Flat 316, Tower 7, Sector 5, Wave City, Ghaziabad, Uttar Pradesh 201015",
     phones: ["+91 88829 11433"],
     email: "care@vamasolution.com",
+    pagePath: "/vamaclinics-in-wave-city",
   },
 ];
 

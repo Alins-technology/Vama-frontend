@@ -164,7 +164,7 @@ export default function ClinicLocationPage({ citySlug }) {
                     <MessageCircle className="h-3.5 w-3.5" /> WhatsApp
                   </a>
                   <a
-                    href={mapsHref(location.address)}
+                    href={location.mapUrl || mapsHref(location.address)}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-full border border-line px-3 py-2.5 text-[11px] font-semibold uppercase tracking-wide text-ink transition-colors duration-300 hover:border-brand hover:text-brand"

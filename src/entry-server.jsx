@@ -11,6 +11,7 @@ import App from "./App.jsx";
 import { HeadContext } from "./components/Seo.jsx";
 import { blogPosts } from "./data/content.js";
 import { treatments, categories } from "./data/treatments.js";
+import { locations } from "./data/locations.js";
 
 export const blogSlugs = blogPosts.map((p) => p.slug);
 
@@ -74,6 +75,38 @@ function faqSchema(items) {
   };
 }
 
+// Postal codes missing from some display addresses in data/locations.js.
+const POSTAL = { noida: "201306", lucknow: "226010", "lajpat-nagar": "110024" };
+
+function clinicSchema(loc) {
+  const pin = (loc.address.match(/\b\d{6}\b/) || [])[0] || POSTAL[loc.slug];
+  const region = /New Delhi|Delhi/.test(loc.address) ? "Delhi" : "Uttar Pradesh";
+  return {
+    "@type": "MedicalClinic",
+    "@id": `${SITE}${loc.pagePath || "/clinics"}#clinic`,
+    name: `VAMA Advanced Hair & Skin Clinic – ${loc.area ? `${loc.area}, ${loc.city}` : loc.city}`,
+    url: `${SITE}${loc.pagePath || "/clinics"}`,
+    image: DEFAULT_OG_IMAGE,
+    telephone: loc.phones[0].replace(/\s+/g, "-").replace(/^\+91-/, "+91-"),
+    email: loc.email,
+    priceRange: "$$",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: loc.address,
+      addressLocality: loc.city === "Delhi" ? "New Delhi" : loc.city,
+      addressRegion: region,
+      ...(pin ? { postalCode: pin } : {}),
+      addressCountry: "IN",
+    },
+    hasMap: loc.mapUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(loc.address)}`,
+    ...(loc.mapUrl ? { sameAs: [loc.mapUrl] } : {}),
+    ...(loc.hours ? { openingHours: loc.hours } : {}),
+    medicalSpecialty: ["Dermatology", "Trichology", "Cosmetology"],
+    areaServed: loc.area ? [loc.area, loc.city] : [loc.city],
+    parentOrganization: { "@id": `${SITE}/#organization` },
+  };
+}
+
 export function pageSeo(url) {
   const crumbs = [{ name: "Home", item: `${SITE}/` }];
   const graph = [];
@@ -93,6 +126,26 @@ export function pageSeo(url) {
   } else if ((m = url.match(/^\/treatments\/([^/]+)$/))) {
     const cat = categories.find((c) => c.slug === m[1]);
     if (cat) crumbs.push({ name: cat.name, item: `${SITE}${url}` });
+  } else if (url === "/clinics") {
+    crumbs.push({ name: "Clinics", item: `${SITE}/clinics` });
+  } else if ((m = url.match(/^\/vamaclinics-in-[a-z-]+$/))) {
+    const loc = locations.find((l) => l.pagePath === url);
+    if (loc) {
+      crumbs.push({ name: "Clinics", item: `${SITE}/clinics` }, { name: loc.label, item: `${SITE}${url}` });
+      graph.push(clinicSchema(loc));
+    }
+  } else if ((m = url.match(/^\/hair-transplant-in-([a-z-]+)$/))) {
+    const loc = locations.find((l) => l.slug === m[1]);
+    if (loc) {
+      crumbs.push({ name: "Hair Transplant", item: `${SITE}/treatments/hair-treatment/hair-transplant` }, { name: `Hair Transplant in ${loc.area || loc.city}`, item: `${SITE}${url}` });
+      graph.push({
+        "@type": "MedicalProcedure",
+        name: `Hair Transplant in ${loc.area || loc.city}`,
+        procedureType: "https://schema.org/SurgicalProcedure",
+        url: `${SITE}${url}`,
+        provider: clinicSchema(loc),
+      });
+    }
   } else if (url === "/blog") {
     crumbs.push({ name: "Blog", item: `${SITE}/blog` });
   } else if ((m = url.match(/^\/blog\/([^/]+)$/))) {
