@@ -21,6 +21,7 @@ import { Eyebrow } from "../components/ui/SectionHeading";
 import ArticleBlocks from "../components/ui/ArticleBlocks";
 import TestimonialsSection from "../components/sections/TestimonialsSection";
 import AppointmentCTA from "../components/sections/AppointmentCTA";
+import ServiceCityLinks from "../components/ui/ServiceCityLinks";
 import { locations, serviceCities } from "../data/locations";
 import { getClinicPage } from "../data/clinicPages";
 
@@ -312,6 +313,8 @@ export default function ClinicLocationPage({ citySlug }) {
           </Reveal>
         </div>
       </section>
+
+      <ServiceCityLinks wrap className="bg-ivory py-12" citySlug={citySlug} title={`Popular Treatments in ${location.city}`} />
 
       <TestimonialsSection />
       <AppointmentCTA />

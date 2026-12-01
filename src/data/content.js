@@ -23068,7 +23068,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "If you are thinking about a transplant, start with a conversation. VAMA Clinics offers a book consultation that reviews your hair-loss pattern, donor area, scalp condition and goals, with no pressure to commit. Call +91 88829 11433 to book.",
+        "text": "If you are thinking about a transplant, start with a conversation. VAMA Clinics offers a book consultation that reviews your hair-loss pattern, donor area, scalp condition and goals, with no pressure to commit. Call +91 76783 14277 to book.",
         "links": [
           {
             "text": "book consultation",
@@ -29608,7 +29608,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "Phone: +91 88829 11433"
+        "text": "Phone: +91 76785 26802"
       }
     ],
   },
@@ -29936,7 +29936,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "Phone: +91 88829 11433"
+        "text": "Phone: +91 88826 25726"
       },
       {
         "type": "heading",
@@ -31453,7 +31453,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "The best hair treatment in Kanpur is the one that matches your diagnosis, health and goals. Whether you came here looking for hair growth treatment in Kanpur or comparing a dermatologist in Kanpur, take time to ask questions before agreeing to anything. Read about hair transplant in Kanpur and book a consultation at 111/78, Chandra Gupta Road, Ashok Nagar, Harsh Nagar. Call +91 88829 11433 and confirm who will assess you.",
+        "text": "The best hair treatment in Kanpur is the one that matches your diagnosis, health and goals. Whether you came here looking for hair growth treatment in Kanpur or comparing a dermatologist in Kanpur, take time to ask questions before agreeing to anything. Read about hair transplant in Kanpur and book a consultation at 111/78, Chandra Gupta Road, Ashok Nagar, Harsh Nagar. Call +91 88826 25726 and confirm who will assess you.",
         "links": [
           {
             "text": "hair transplant in Kanpur",

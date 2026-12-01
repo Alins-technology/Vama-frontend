@@ -724,28 +724,32 @@ export const clinicPages = [
   {
     "slug": "wave-city",
     "path": "/vamaclinics-in-wave-city",
-    "seoTitle": "VAMA Clinics Wave City, Ghaziabad | Skin & Hair Care",
-    "metaDescription": "Skin, hair, laser and weight loss care at VAMA Clinics, Wave City, Ghaziabad. Doctor-led consultation and personalised treatment plans.",
-    "heroTitle": "VAMA Clinics Wave City",
+    "seoTitle": "Skin & Hair Clinic in Wave City, Ghaziabad | VAMA",
+    "metaDescription": "Dermatologist-led skin, hair, laser and weight care at VAMA Clinics, Wave City, Ghaziabad. Acne, pigmentation, hair fall and laser hair reduction.",
+    "heroTitle": "Skin & Hair Clinic in Wave City, Ghaziabad",
     "intro": [
-      "Looking for a skin and hair clinic in Wave City, Ghaziabad? VAMA Clinics offers doctor-led care for skin, hair, laser and weight concerns close to home.",
-      "Our Wave City clinic at Dream Homes, Greenwood Enclave, serves residents of Wave City and nearby areas along NH-9. Every plan starts with a proper consultation so treatment matches your needs."
+      "Wave City has grown into one of Ghaziabad's busiest new townships, and with it has grown the need for good skin and hair care close to home. VAMA Clinics in Wave City brings doctor-led dermatology, hair care, laser and weight management to residents who would otherwise travel to Indirapuram, Noida or Delhi for a consultation.",
+      "Our clinic at Dream Homes, Greenwood Enclave, Sector 5, is planned for everyday concerns such as acne, tanning, pigmentation, hair fall, dandruff and unwanted hair, as well as longer treatment plans that need regular follow-up. Because every visit starts with an assessment, you get a plan built for your skin or hair rather than a standard package."
     ],
     "categories": [
       {
         "key": "skin",
-        "label": "Skin & Facial Aesthetics",
-        "sectionTitle": "Skin & Facial Aesthetics",
-        "intro": "Skin concerns such as acne, marks, pigmentation and early signs of ageing need a plan built around your skin type. Our doctors in Wave City start with a skin assessment before suggesting treatment.",
+        "label": "Skin Care",
+        "sectionTitle": "Skin Treatments in Wave City",
+        "intro": "Dust from ongoing construction, strong summer sun and long commutes on NH-9 can all show on the skin. Our doctors look at your skin type and daily routine before recommending any treatment.",
         "blocks": [
           {
             "type": "subheading",
-            "text": "Acne and Acne Scar Treatment"
+            "text": "Acne and Acne Marks"
           },
           {
             "type": "paragraph",
-            "text": "Active acne is treated first, then marks and scars are planned with options such as chemical peels, microneedling or laser, depending on the scar type. Read more about acne scar treatment.",
+            "text": "Breakouts in teenagers and adults are treated with prescription skincare, and medical-grade chemical peels where suitable. Once acne is under control, marks and scars are planned separately. Read about acne scar treatment.",
             "links": [
+              {
+                "text": "chemical peels",
+                "to": "/treatments/skin-treatment/chemical-peels"
+              },
               {
                 "text": "acne scar treatment",
                 "to": "/treatments/skin-treatment/acne-scar-treatment"
@@ -754,11 +758,11 @@ export const clinicPages = [
           },
           {
             "type": "subheading",
-            "text": "Pigmentation and Melasma"
+            "text": "Tanning, Pigmentation and Melasma"
           },
           {
             "type": "paragraph",
-            "text": "Dark spots, tanning and melasma are diagnosed first, because each type needs a different approach. See our pigmentation treatment page for the options.",
+            "text": "Tanning, sun spots, post-acne marks and melasma look similar but need different care. After identifying the type, your doctor may suggest a skincare plan, peels or laser. See our pigmentation treatment options.",
             "links": [
               {
                 "text": "pigmentation treatment",
@@ -768,11 +772,11 @@ export const clinicPages = [
           },
           {
             "type": "subheading",
-            "text": "HydraFacial and Skin Rejuvenation"
+            "text": "Facials and Skin Rejuvenation"
           },
           {
             "type": "paragraph",
-            "text": "For dull, dehydrated or tired-looking skin, HydraFacial and skin rejuvenation treatments cleanse, hydrate and refresh the skin with little or no downtime.",
+            "text": "For dull or dehydrated skin before an event, HydraFacial and skin rejuvenation treatments offer a fresh look with little downtime.",
             "links": [
               {
                 "text": "HydraFacial",
@@ -786,23 +790,15 @@ export const clinicPages = [
           },
           {
             "type": "subheading",
-            "text": "Anti-Ageing Care"
+            "text": "Skin Allergies and Infections"
           },
           {
             "type": "paragraph",
-            "text": "Fine lines, wrinkles and loss of firmness can be addressed with anti-ageing treatments such as Botox, fillers and Face PRP, after a careful facial assessment.",
+            "text": "Itchy rashes, fungal infections in the humid months and eczema flare-ups are common. Our doctors confirm the cause before treating, since over-the-counter creams can make some rashes worse. Learn about fungal infection treatment.",
             "links": [
               {
-                "text": "anti-ageing treatments",
-                "to": "/treatments/skin-treatment/anti-ageing-treatment"
-              },
-              {
-                "text": "Botox",
-                "to": "/treatments/skin-treatment/botox"
-              },
-              {
-                "text": "Face PRP",
-                "to": "/treatments/skin-treatment/face-prp"
+                "text": "fungal infection treatment",
+                "to": "/treatments/allergy-treatment/fungal-infection-treatment"
               }
             ]
           }
@@ -810,17 +806,13 @@ export const clinicPages = [
       },
       {
         "key": "hair",
-        "label": "Hair & Scalp Care",
-        "sectionTitle": "Hair Fall & Scalp Care",
-        "intro": "Hair fall has many causes, from nutrition and thyroid problems to stress and genetics. Finding the cause comes before choosing a treatment.",
+        "label": "Hair Care",
+        "sectionTitle": "Hair Fall and Scalp Care",
+        "intro": "Hair fall after illness, stress, new water supply or diet changes is one of the most common reasons people visit us. Finding the cause is always the first step.",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Hair Fall Treatment"
-          },
-          {
             "type": "paragraph",
-            "text": "Your doctor checks your scalp and hair pattern, and may suggest blood tests, before planning hair fall treatment.",
+            "text": "Your doctor examines the scalp, asks about recent changes and may suggest blood tests for iron, vitamin D, B12 or thyroid levels. Treatment then follows the cause, as explained on our hair fall treatment page.",
             "links": [
               {
                 "text": "hair fall treatment",
@@ -829,12 +821,17 @@ export const clinicPages = [
             ]
           },
           {
-            "type": "subheading",
-            "text": "PRP and GFC"
+            "type": "list",
+            "items": [
+              "Medical treatment for pattern hair loss",
+              "Hair PRP and GFC for early thinning",
+              "Dandruff and scalp treatments for an itchy, flaky scalp",
+              "Guidance on hair transplant if hair loss is advanced"
+            ]
           },
           {
             "type": "paragraph",
-            "text": "Hair PRP and GFC use growth factors from your own blood to support weak follicles in early to moderate thinning.",
+            "text": "For in-clinic therapies, read about Hair PRP, GFC and dandruff treatment.",
             "links": [
               {
                 "text": "Hair PRP",
@@ -843,34 +840,10 @@ export const clinicPages = [
               {
                 "text": "GFC",
                 "to": "/treatments/hair-treatment/gfc-hair-treatment"
-              }
-            ]
-          },
-          {
-            "type": "subheading",
-            "text": "Dandruff and Scalp Problems"
-          },
-          {
-            "type": "paragraph",
-            "text": "Itchy, flaky or oily scalps are treated with medical care and in-clinic scalp treatments. Learn about dandruff treatment.",
-            "links": [
+              },
               {
                 "text": "dandruff treatment",
                 "to": "/treatments/hair-treatment/dandruff-treatment"
-              }
-            ]
-          },
-          {
-            "type": "subheading",
-            "text": "Hair Transplant Consultation"
-          },
-          {
-            "type": "paragraph",
-            "text": "If you are considering a hair transplant, your doctor can assess your donor area and hair loss stage and guide you on the next step.",
-            "links": [
-              {
-                "text": "hair transplant",
-                "to": "/treatments/hair-treatment/hair-transplant"
               }
             ]
           }
@@ -878,17 +851,13 @@ export const clinicPages = [
       },
       {
         "key": "laser",
-        "label": "Laser Treatments",
-        "sectionTitle": "Laser Hair Reduction & Laser Skin Care",
-        "intro": "Laser treatments are planned according to your skin type, hair colour and the area being treated.",
+        "label": "Laser",
+        "sectionTitle": "Laser Hair Reduction",
+        "intro": "Laser hair reduction is a popular choice for people who want to stop regular waxing, shaving or threading.",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Laser Hair Reduction"
-          },
-          {
             "type": "paragraph",
-            "text": "A course of laser hair reduction sessions can reduce unwanted hair on the face and body. Most people need several sessions spaced a few weeks apart.",
+            "text": "A course of laser hair reduction usually needs several sessions spaced a few weeks apart, because hair grows in cycles. Settings are chosen for your skin tone and hair type.",
             "links": [
               {
                 "text": "laser hair reduction",
@@ -899,22 +868,22 @@ export const clinicPages = [
           {
             "type": "list",
             "items": [
-              "Face, underarms, arms and legs",
-              "Back, chest and full body",
-              "Sessions planned around your skin type and hair growth cycle"
+              "Upper lip, chin and full face",
+              "Underarms and bikini line",
+              "Arms, legs, back and chest"
             ]
           }
         ]
       },
       {
         "key": "weight",
-        "label": "Weight Management",
+        "label": "Weight",
         "sectionTitle": "Weight Management",
-        "intro": "Lasting weight loss depends on habits you can keep. Our doctor-led programmes focus on realistic, steady progress.",
+        "intro": "Desk jobs, long drives and irregular meals make weight gain common. Our programmes focus on changes you can keep.",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Options include medical weight loss, weight management plans, and inch loss and body contouring for specific areas, based on your health and goals.",
+            "text": "Depending on your health and goals, options include medical weight loss and a structured weight management plan, with regular check-ins to track progress.",
             "links": [
               {
                 "text": "medical weight loss",
@@ -923,10 +892,6 @@ export const clinicPages = [
               {
                 "text": "weight management",
                 "to": "/treatments/weight-loss/weight-management"
-              },
-              {
-                "text": "inch loss",
-                "to": "/treatments/weight-loss/inch-loss-treatment"
               }
             ]
           }
@@ -934,87 +899,114 @@ export const clinicPages = [
       }
     ],
     "whyChoose": {
-      "intro": "Every patient at our Wave City clinic starts with a consultation, so the treatment you get is chosen for your concern rather than taken from a standard package.",
+      "intro": "A clinic close to home matters when a treatment needs several visits. Our Wave City clinic lets you follow your plan without long trips into the city.",
       "points": [
-        "Doctor-led consultation and diagnosis",
-        "Personalised treatment plans",
-        "Skin, hair, laser and weight care in one place",
+        "Doctor-led consultation before any treatment",
+        "Plans built for your skin type and hair concern",
         "Clear guidance on sessions, results and aftercare",
-        "Transparent pricing explained before you start",
-        "Follow-up support after treatment"
+        "Pricing explained before treatment starts",
+        "Access to larger VAMA clinics in Indirapuram and Noida when needed",
+        "Follow-up support between sessions"
       ]
     },
     "extraSections": [
       {
-        "heading": "Visiting Our Wave City Clinic",
+        "heading": "Areas We Serve Around Wave City",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Our Wave City clinic is convenient for patients from Wave City, Dasna, Sector 5 and nearby parts of Ghaziabad. Booking ahead helps us keep your waiting time short."
+            "text": "Patients visit our Wave City clinic from across the township and nearby areas, including Wave City sectors, Dasna, Masuri, Pilkhuwa, Crossings Republik and the NH-9 corridor."
           },
           {
             "type": "paragraph",
-            "text": "The range of treatments available can differ between clinics. Please call before your visit to confirm that the treatment you want is offered here. If a procedure needs special equipment, we can arrange it at a nearby VAMA clinic."
-          },
-          {
-            "type": "list",
-            "items": [
-              "Bring any previous prescriptions and test reports",
-              "Note when your concern started and what you have already tried",
-              "Ask about the number of sessions, results and total cost",
-              "Book a follow-up date before you leave"
+            "text": "If a treatment needs equipment that is not available at this branch, our team can book it at our Indirapuram clinic so you still follow one plan with the same records.",
+            "links": [
+              {
+                "text": "Indirapuram clinic",
+                "to": "/vamaclinics-in-indirapuram"
+              }
             ]
           }
         ]
       },
       {
-        "heading": "Questions to Ask at Your Consultation",
+        "heading": "Your First Visit",
         "blocks": [
           {
             "type": "list",
             "items": [
-              "What is causing my skin or hair concern?",
-              "Which treatment do you recommend, and why?",
-              "How many sessions will I need, and when will I see results?",
-              "Are there side effects or downtime?",
-              "What should I do at home between sessions?"
+              "Call or WhatsApp to book a time; this helps us keep waiting short",
+              "Bring previous prescriptions, test reports and the products you use",
+              "Your doctor examines your skin or scalp and explains the likely cause",
+              "You receive a plan with the number of sessions, expected results and cost",
+              "Treatment can often start the same day, or on a scheduled date"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Treatment availability can vary between clinics, so please call before your visit to confirm that the treatment you want is offered at Wave City."
+          }
+        ]
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "blocks": [
+          {
+            "type": "faq",
+            "items": [
+              {
+                "q": "Is there a skin specialist in Wave City?",
+                "a": "Yes. VAMA Clinics has a clinic at Dream Homes, Greenwood Enclave, Sector 5, Wave City, offering doctor-led skin, hair, laser and weight care."
+              },
+              {
+                "q": "Do I need an appointment?",
+                "a": "Walk-ins are welcome, but booking ahead by phone or WhatsApp helps us keep your waiting time short."
+              },
+              {
+                "q": "Can I get laser hair reduction in Wave City?",
+                "a": "Please call the clinic to confirm laser availability on your preferred date. If it is not available at this branch, we can schedule it at our Indirapuram clinic."
+              },
+              {
+                "q": "How soon will I see results for hair fall?",
+                "a": "Most hair fall plans need three to six months before the change is clear. Reduced shedding is usually noticed first."
+              }
             ]
           }
         ]
       }
     ],
     "closing": {
-      "heading": "VAMA Clinics – Wave City",
+      "heading": "Book a Consultation in Wave City",
       "paragraphs": [
-        "Whether you are dealing with acne, pigmentation, hair fall, unwanted hair or weight concerns, our Wave City team can help you understand the cause and choose a suitable treatment.",
-        "Call or WhatsApp us to book a consultation, or use the booking form to choose a convenient time."
+        "Whether it is acne, tanning, hair fall, dandruff or unwanted hair, the right treatment starts with the right diagnosis. Our Wave City team will explain the cause and your options clearly before you begin.",
+        "Call or WhatsApp us to book, or use the booking form to choose a convenient time."
       ]
     }
   },
   {
     "slug": "lucknow-sharda-nagar",
     "path": "/vamaclinics-in-lucknow-ashiyana",
-    "seoTitle": "VAMA Clinics Ashiyana, Lucknow | Skin & Hair Clinic",
-    "metaDescription": "Skin, hair, laser and weight loss care at VAMA Clinics in Sharda Nagar near Ashiyana, Lucknow. Doctor-led consultation and personalised plans.",
-    "heroTitle": "VAMA Clinics Ashiyana, Lucknow",
+    "seoTitle": "Skin & Hair Clinic in Ashiyana, Lucknow | VAMA Clinics",
+    "metaDescription": "Doctor-led skin, hair, laser and weight care at VAMA Clinics, Sharda Nagar near Ashiyana, Lucknow. Acne, pigmentation, hair fall and laser care.",
+    "heroTitle": "Skin & Hair Clinic in Ashiyana, Lucknow",
     "intro": [
-      "Looking for a skin and hair clinic near Ashiyana in Lucknow? VAMA Clinics in Sharda Nagar offers doctor-led care for skin, hair, laser and weight concerns.",
-      "Our clinic near St Ann's Convent School, Rajni Khand, serves patients from Ashiyana, Sharda Nagar, LDA Colony and nearby areas. We also have a clinic in Gomti Nagar for patients in the eastern part of the city."
+      "South Lucknow is home to some of the city's largest residential colonies, and VAMA Clinics in Sharda Nagar, near Ashiyana, brings doctor-led skin and hair care to this part of the city. Patients no longer need to cross the city to Gomti Nagar or Hazratganj for regular sessions.",
+      "Our clinic near St Ann's Convent School, Rajni Khand, sees students, working professionals and families for acne, pigmentation, hair fall, dandruff, unwanted hair and weight concerns. Every plan begins with a proper consultation so that your treatment matches your skin, hair and lifestyle."
     ],
     "categories": [
       {
         "key": "skin",
-        "label": "Skin & Facial Aesthetics",
-        "sectionTitle": "Skin & Facial Aesthetics",
-        "intro": "Skin concerns such as acne, marks, pigmentation and early signs of ageing need a plan built around your skin type. Our doctors in Lucknow start with a skin assessment before suggesting treatment.",
+        "label": "Skin Care",
+        "sectionTitle": "Skin Treatments in Ashiyana",
+        "intro": "Lucknow's hot summers and dry winters both affect the skin differently, so treatment and home care change with the season. Our doctors plan around your skin type and routine.",
         "blocks": [
           {
             "type": "subheading",
-            "text": "Acne and Acne Scar Treatment"
+            "text": "Acne in Students and Young Adults"
           },
           {
             "type": "paragraph",
-            "text": "Active acne is treated first, then marks and scars are planned with options such as chemical peels, microneedling or laser, depending on the scar type. Read more about acne scar treatment.",
+            "text": "Acne is one of the most common reasons young patients visit our Ashiyana clinic. Early treatment helps prevent marks and scars. If scars are already present, see our acne scar treatment page.",
             "links": [
               {
                 "text": "acne scar treatment",
@@ -1024,11 +1016,11 @@ export const clinicPages = [
           },
           {
             "type": "subheading",
-            "text": "Pigmentation and Melasma"
+            "text": "Pigmentation, Tanning and Dark Circles"
           },
           {
             "type": "paragraph",
-            "text": "Dark spots, tanning and melasma are diagnosed first, because each type needs a different approach. See our pigmentation treatment page for the options.",
+            "text": "Summer tanning, melasma and post-acne marks are diagnosed first and then treated with a mix of skincare, peels or laser where suitable. Read about pigmentation treatment.",
             "links": [
               {
                 "text": "pigmentation treatment",
@@ -1038,41 +1030,37 @@ export const clinicPages = [
           },
           {
             "type": "subheading",
-            "text": "HydraFacial and Skin Rejuvenation"
+            "text": "Anti-Ageing and Glow Treatments"
           },
           {
             "type": "paragraph",
-            "text": "For dull, dehydrated or tired-looking skin, HydraFacial and skin rejuvenation treatments cleanse, hydrate and refresh the skin with little or no downtime.",
-            "links": [
-              {
-                "text": "HydraFacial",
-                "to": "/treatments/skin-treatment/hydrafacial"
-              },
-              {
-                "text": "skin rejuvenation",
-                "to": "/treatments/skin-treatment/skin-rejuvenation"
-              }
-            ]
-          },
-          {
-            "type": "subheading",
-            "text": "Anti-Ageing Care"
-          },
-          {
-            "type": "paragraph",
-            "text": "Fine lines, wrinkles and loss of firmness can be addressed with anti-ageing treatments such as Botox, fillers and Face PRP, after a careful facial assessment.",
+            "text": "For fine lines, dullness or event preparation, options include anti-ageing treatments, Face PRP and HydraFacial, chosen after a facial assessment.",
             "links": [
               {
                 "text": "anti-ageing treatments",
                 "to": "/treatments/skin-treatment/anti-ageing-treatment"
               },
               {
-                "text": "Botox",
-                "to": "/treatments/skin-treatment/botox"
-              },
-              {
                 "text": "Face PRP",
                 "to": "/treatments/skin-treatment/face-prp"
+              },
+              {
+                "text": "HydraFacial",
+                "to": "/treatments/skin-treatment/hydrafacial"
+              }
+            ]
+          },
+          {
+            "type": "subheading",
+            "text": "Eczema and Skin Allergies"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dry winter air can trigger eczema and itchy skin. Our doctors help identify triggers and plan treatment. Learn more about eczema treatment.",
+            "links": [
+              {
+                "text": "eczema treatment",
+                "to": "/treatments/allergy-treatment/eczema-treatment"
               }
             ]
           }
@@ -1080,17 +1068,13 @@ export const clinicPages = [
       },
       {
         "key": "hair",
-        "label": "Hair & Scalp Care",
-        "sectionTitle": "Hair Fall & Scalp Care",
-        "intro": "Hair fall has many causes, from nutrition and thyroid problems to stress and genetics. Finding the cause comes before choosing a treatment.",
+        "label": "Hair Care",
+        "sectionTitle": "Hair Fall and Hair Restoration",
+        "intro": "Hair fall can start after exams, illness, crash dieting or simply run in the family. We look for the cause before suggesting treatment.",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Hair Fall Treatment"
-          },
-          {
             "type": "paragraph",
-            "text": "Your doctor checks your scalp and hair pattern, and may suggest blood tests, before planning hair fall treatment.",
+            "text": "A scalp examination, history and, where needed, blood tests guide your plan. Read about our hair fall treatment approach.",
             "links": [
               {
                 "text": "hair fall treatment",
@@ -1100,47 +1084,24 @@ export const clinicPages = [
           },
           {
             "type": "subheading",
-            "text": "PRP and GFC"
+            "text": "Treatment Options"
           },
           {
-            "type": "paragraph",
-            "text": "Hair PRP and GFC use growth factors from your own blood to support weak follicles in early to moderate thinning.",
-            "links": [
-              {
-                "text": "Hair PRP",
-                "to": "/treatments/hair-treatment/hair-prp"
-              },
-              {
-                "text": "GFC",
-                "to": "/treatments/hair-treatment/gfc-hair-treatment"
-              }
+            "type": "list",
+            "items": [
+              "Prescription treatment for pattern hair loss and diffuse thinning",
+              "Hair PRP or GFC to support weak follicles",
+              "Dandruff and scalp care for an itchy or oily scalp",
+              "Consultation for hair transplant or hair replacement in advanced hair loss"
             ]
           },
           {
-            "type": "subheading",
-            "text": "Dandruff and Scalp Problems"
-          },
-          {
             "type": "paragraph",
-            "text": "Itchy, flaky or oily scalps are treated with medical care and in-clinic scalp treatments. Learn about dandruff treatment.",
+            "text": "Patients considering surgery can read our guide to hair transplant in Lucknow.",
             "links": [
               {
-                "text": "dandruff treatment",
-                "to": "/treatments/hair-treatment/dandruff-treatment"
-              }
-            ]
-          },
-          {
-            "type": "subheading",
-            "text": "Hair Transplant Consultation"
-          },
-          {
-            "type": "paragraph",
-            "text": "If you are considering a hair transplant, your doctor can assess your donor area and hair loss stage and guide you on the next step.",
-            "links": [
-              {
-                "text": "hair transplant",
-                "to": "/treatments/hair-treatment/hair-transplant"
+                "text": "hair transplant in Lucknow",
+                "to": "/hair-transplant-in-lucknow"
               }
             ]
           }
@@ -1148,17 +1109,13 @@ export const clinicPages = [
       },
       {
         "key": "laser",
-        "label": "Laser Treatments",
-        "sectionTitle": "Laser Hair Reduction & Laser Skin Care",
-        "intro": "Laser treatments are planned according to your skin type, hair colour and the area being treated.",
+        "label": "Laser",
+        "sectionTitle": "Laser Hair Reduction",
+        "intro": "Laser hair reduction saves the time and irritation of regular waxing and threading.",
         "blocks": [
           {
-            "type": "subheading",
-            "text": "Laser Hair Reduction"
-          },
-          {
             "type": "paragraph",
-            "text": "A course of laser hair reduction sessions can reduce unwanted hair on the face and body. Most people need several sessions spaced a few weeks apart.",
+            "text": "Most people need a course of sessions a few weeks apart for the best reduction. Your doctor sets the laser for your skin tone and hair thickness. See our laser hair reduction page for details.",
             "links": [
               {
                 "text": "laser hair reduction",
@@ -1169,30 +1126,26 @@ export const clinicPages = [
           {
             "type": "list",
             "items": [
-              "Face, underarms, arms and legs",
-              "Back, chest and full body",
-              "Sessions planned around your skin type and hair growth cycle"
+              "Face, upper lip and chin",
+              "Underarms, arms and legs",
+              "Back, chest and full body for men"
             ]
           }
         ]
       },
       {
         "key": "weight",
-        "label": "Weight Management",
+        "label": "Weight",
         "sectionTitle": "Weight Management",
-        "intro": "Lasting weight loss depends on habits you can keep. Our doctor-led programmes focus on realistic, steady progress.",
+        "intro": "Healthy weight loss is slow and steady. Our programmes are built around food habits and routines you can keep.",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Options include medical weight loss, weight management plans, and inch loss and body contouring for specific areas, based on your health and goals.",
+            "text": "Options include medical weight loss and inch loss treatments for specific areas, with regular follow-up.",
             "links": [
               {
                 "text": "medical weight loss",
                 "to": "/treatments/weight-loss/medical-weight-loss"
-              },
-              {
-                "text": "weight management",
-                "to": "/treatments/weight-loss/weight-management"
               },
               {
                 "text": "inch loss",
@@ -1204,60 +1157,87 @@ export const clinicPages = [
       }
     ],
     "whyChoose": {
-      "intro": "Every patient at our Ashiyana clinic starts with a consultation, so the treatment you get is chosen for your concern rather than taken from a standard package.",
+      "intro": "Regular sessions are easier when the clinic is close to home. Our Ashiyana clinic serves south Lucknow, and our Gomti Nagar clinic serves the east of the city, so you can choose the one that suits you.",
       "points": [
         "Doctor-led consultation and diagnosis",
-        "Personalised treatment plans",
-        "Skin, hair, laser and weight care in one place",
-        "Clear guidance on sessions, results and aftercare",
-        "Transparent pricing explained before you start",
-        "Follow-up support after treatment"
+        "Personalised plans for skin and hair",
+        "Clear explanation of sessions, results and costs",
+        "Convenient for south Lucknow and Kanpur Road",
+        "Second VAMA clinic in Gomti Nagar",
+        "Follow-up support after every session"
       ]
     },
     "extraSections": [
       {
-        "heading": "Visiting Our Ashiyana Clinic",
+        "heading": "Areas We Serve in South Lucknow",
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Our Ashiyana clinic is convenient for patients from Ashiyana, Sharda Nagar, Rajni Khand, Ratan Khand and LDA Colony. Booking ahead helps us keep your waiting time short."
+            "text": "Patients visit us from Ashiyana, Sharda Nagar, Rajni Khand, Ratan Khand, Ruchi Khand, LDA Colony, Kanpur Road, Aashiana Colony and nearby areas."
           },
           {
             "type": "paragraph",
-            "text": "The range of treatments available can differ between clinics. Please call before your visit to confirm that the treatment you want is offered here. If a procedure needs special equipment, we can arrange it at a nearby VAMA clinic."
-          },
-          {
-            "type": "list",
-            "items": [
-              "Bring any previous prescriptions and test reports",
-              "Note when your concern started and what you have already tried",
-              "Ask about the number of sessions, results and total cost",
-              "Book a follow-up date before you leave"
+            "text": "If you live in the eastern part of the city, our Gomti Nagar clinic may be more convenient.",
+            "links": [
+              {
+                "text": "Gomti Nagar clinic",
+                "to": "/vamaclinics-in-lucknow"
+              }
             ]
           }
         ]
       },
       {
-        "heading": "Questions to Ask at Your Consultation",
+        "heading": "What to Expect at Your First Visit",
         "blocks": [
           {
             "type": "list",
             "items": [
-              "What is causing my skin or hair concern?",
-              "Which treatment do you recommend, and why?",
-              "How many sessions will I need, and when will I see results?",
-              "Are there side effects or downtime?",
-              "What should I do at home between sessions?"
+              "Book by phone or WhatsApp to choose a convenient time",
+              "Share your concern, past treatments and any medicines you take",
+              "Your doctor examines your skin or scalp and explains the likely cause",
+              "You get a written plan with sessions, aftercare and cost",
+              "Follow-up visits are scheduled to track progress"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Some procedures may be done at our Gomti Nagar clinic depending on equipment. Please call before your visit to confirm that the treatment you want is available at Ashiyana."
+          }
+        ]
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "blocks": [
+          {
+            "type": "faq",
+            "items": [
+              {
+                "q": "Is there a skin and hair clinic near Ashiyana, Lucknow?",
+                "a": "Yes. VAMA Clinics is in Sharda Nagar near St Ann's Convent School, Rajni Khand, a short distance from Ashiyana."
+              },
+              {
+                "q": "How is this clinic different from VAMA Gomti Nagar?",
+                "a": "Both clinics follow the same doctor-led approach. Choose the one closer to you; your records and plan can be shared between them."
+              },
+              {
+                "q": "Can students get acne treatment here?",
+                "a": "Yes. Acne treatment is one of the most common reasons young patients visit us, and early treatment helps prevent marks."
+              },
+              {
+                "q": "How many laser hair reduction sessions will I need?",
+                "a": "Most people need several sessions a few weeks apart. Your doctor will suggest a number after checking your skin and hair."
+              }
             ]
           }
         ]
       }
     ],
     "closing": {
-      "heading": "VAMA Clinics – Ashiyana",
+      "heading": "Book a Consultation in Ashiyana",
       "paragraphs": [
-        "Whether you are dealing with acne, pigmentation, hair fall, unwanted hair or weight concerns, our Ashiyana team can help you understand the cause and choose a suitable treatment.",
-        "Call or WhatsApp us to book a consultation, or use the booking form to choose a convenient time."
+        "From acne and pigmentation to hair fall and unwanted hair, the first step is understanding the cause. Our Ashiyana team will guide you through your options honestly.",
+        "Call or WhatsApp us to book, or use the booking form to choose a convenient time."
       ]
     }
   },

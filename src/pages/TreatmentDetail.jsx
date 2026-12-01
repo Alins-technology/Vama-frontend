@@ -8,6 +8,7 @@ import Accordion from "../components/ui/Accordion";
 import ArticleBlocks from "../components/ui/ArticleBlocks";
 import AppointmentCTA from "../components/sections/AppointmentCTA";
 import TestimonialsSection from "../components/sections/TestimonialsSection";
+import ServiceCityLinks from "../components/ui/ServiceCityLinks";
 import { categories, getTreatment, treatmentsByCategory } from "../data/treatments";
 import { serviceCities } from "../data/locations";
 import { hairTransplantPages } from "../data/hairTransplantPages";
@@ -240,6 +241,8 @@ export default function TreatmentDetail() {
           </div>
         </section>
       )}
+
+      <ServiceCityLinks wrap className="bg-ivory py-12" service={treatment.slug} title={`${treatment.name} Near You`} />
 
       <TestimonialsSection />
       <AppointmentCTA />

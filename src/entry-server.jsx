@@ -12,6 +12,8 @@ import { HeadContext } from "./components/Seo.jsx";
 import { blogPosts } from "./data/content.js";
 import { treatments, categories } from "./data/treatments.js";
 import { locations } from "./data/locations.js";
+import { servicePages } from "./data/servicePages.js";
+import { clinicPages } from "./data/clinicPages.js";
 
 export const blogSlugs = blogPosts.map((p) => p.slug);
 
@@ -133,6 +135,10 @@ export function pageSeo(url) {
     if (loc) {
       crumbs.push({ name: "Clinics", item: `${SITE}/clinics` }, { name: loc.label, item: `${SITE}${url}` });
       graph.push(clinicSchema(loc));
+      const cp = clinicPages.find((c) => c.path === url);
+      const faqBlock = cp && (cp.extraSections || []).flatMap((x) => x.blocks).find((b) => b.type === "faq");
+      const faq = faqSchema(faqBlock && faqBlock.items);
+      if (faq) graph.push(faq);
     }
   } else if ((m = url.match(/^\/hair-transplant-in-([a-z-]+)$/))) {
     const loc = locations.find((l) => l.slug === m[1]);
@@ -146,6 +152,22 @@ export function pageSeo(url) {
         provider: clinicSchema(loc),
       });
     }
+  } else if (servicePages.some((p) => p.path === url)) {
+    const sp = servicePages.find((p) => p.path === url);
+    const cat = categories.find((c) => sp.servicePath.startsWith(`/treatments/${c.slug}/`));
+    const loc = locations.find((l) => l.slug === sp.citySlug);
+    if (cat) crumbs.push({ name: cat.name, item: `${SITE}/treatments/${cat.slug}` });
+    crumbs.push({ name: sp.serviceName, item: `${SITE}${sp.servicePath}` }, { name: sp.city, item: `${SITE}${url}` });
+    graph.push({
+      "@type": "MedicalProcedure",
+      name: `${sp.serviceName} in ${sp.city}`,
+      url: `${SITE}${url}`,
+      description: sp.metaDescription,
+      ...(loc ? { provider: clinicSchema(loc) } : {}),
+    });
+    const faqBlock = sp.blocks.find((b) => b.type === "faq");
+    const faq = faqSchema(faqBlock && faqBlock.items);
+    if (faq) graph.push(faq);
   } else if (url === "/blog") {
     crumbs.push({ name: "Blog", item: `${SITE}/blog` });
   } else if ((m = url.match(/^\/blog\/([^/]+)$/))) {

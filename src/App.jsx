@@ -9,6 +9,7 @@ import ScrollToTop from "./components/ScrollToTop";
 // the booking popup load on demand so visitors don't download code for pages
 // they haven't opened.
 import Home from "./pages/Home";
+import { servicePageIndex } from "./data/servicePageIndex";
 const Footer = lazy(() => import("./components/layout/Footer"));
 const BookingPopup = lazy(() => import("./components/layout/BookingPopup"));
 const About = lazy(() => import("./pages/About"));
@@ -17,6 +18,7 @@ const TreatmentDetail = lazy(() => import("./pages/TreatmentDetail"));
 const Clinics = lazy(() => import("./pages/Clinics"));
 const ClinicLocationPage = lazy(() => import("./pages/ClinicLocationPage"));
 const HairTransplantLocationPage = lazy(() => import("./pages/HairTransplantLocationPage"));
+const ServiceCityPage = lazy(() => import("./pages/ServiceCityPage"));
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const ContactUs = lazy(() => import("./pages/ContactUs"));
@@ -58,6 +60,9 @@ export default function App() {
           <Route path="/hair-transplant-in-agra" element={<HairTransplantLocationPage citySlug="agra" />} />
           <Route path="/hair-transplant-in-lucknow" element={<HairTransplantLocationPage citySlug="lucknow" />} />
           <Route path="/hair-transplant-in-kanpur" element={<HairTransplantLocationPage citySlug="kanpur" />} />
+          {servicePageIndex.map((p) => (
+            <Route key={p.slug} path={p.path} element={<ServiceCityPage slug={p.slug} />} />
+          ))}
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/contact-us" element={<ContactUs />} />
