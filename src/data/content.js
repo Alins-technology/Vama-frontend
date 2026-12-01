@@ -21338,7 +21338,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "If you would like an expert opinion, book a consultation at VAMA Clinics. Learn more on the pigmentation treatment page, view the Noida clinic, or call +91 88829 11433.",
+        "text": "If you would like an expert opinion, book a consultation at VAMA Clinics. Learn more on the pigmentation treatment page, view the Noida clinic, or call +91 88829 43217.",
         "links": [
           {
             "text": "pigmentation treatment page",
@@ -23068,7 +23068,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "If you are thinking about a transplant, start with a conversation. VAMA Clinics offers a book consultation that reviews your hair-loss pattern, donor area, scalp condition and goals, with no pressure to commit. Call +91 76783 14277 to book.",
+        "text": "If you are thinking about a transplant, start with a conversation. VAMA Clinics offers a book consultation that reviews your hair-loss pattern, donor area, scalp condition and goals, with no pressure to commit. Call +91 76783 11367 to book.",
         "links": [
           {
             "text": "book consultation",
