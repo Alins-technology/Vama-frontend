@@ -6,7 +6,7 @@ import { servicePageIndex } from "../../data/servicePageIndex";
 // Pass `service` (e.g. "hair-prp") to list cities, or `citySlug` to list treatments.
 export default function ServiceCityLinks({ service, citySlug, exclude, title, className = "", wrap = false }) {
   const items = servicePageIndex.filter(
-    (p) => (service ? p.service === service : true) && (citySlug ? p.citySlug === citySlug : true) && p.slug !== exclude
+    (p) => (service ? p.service === service || (p.servicePath || "").endsWith(`/${service}`) : true) && (citySlug ? p.citySlug === citySlug : true) && p.slug !== exclude
   );
   if (!items.length) return null;
   const body = (

@@ -4,6 +4,7 @@ export const servicePageIndex = [
     "slug": "laser-hair-reduction-in-noida",
     "path": "/laser-hair-reduction-in-noida",
     "service": "laser-hair-reduction",
+    "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "serviceName": "Laser Hair Reduction",
     "city": "Noida",
     "citySlug": "noida"
@@ -12,6 +13,7 @@ export const servicePageIndex = [
     "slug": "laser-hair-reduction-in-indirapuram",
     "path": "/laser-hair-reduction-in-indirapuram",
     "service": "laser-hair-reduction",
+    "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "serviceName": "Laser Hair Reduction",
     "city": "Indirapuram",
     "citySlug": "indirapuram"
@@ -20,6 +22,7 @@ export const servicePageIndex = [
     "slug": "laser-hair-reduction-in-lajpat-nagar",
     "path": "/laser-hair-reduction-in-lajpat-nagar",
     "service": "laser-hair-reduction",
+    "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "serviceName": "Laser Hair Reduction",
     "city": "Lajpat Nagar",
     "citySlug": "lajpat-nagar"
@@ -28,6 +31,7 @@ export const servicePageIndex = [
     "slug": "laser-hair-reduction-in-lucknow",
     "path": "/laser-hair-reduction-in-lucknow",
     "service": "laser-hair-reduction",
+    "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "serviceName": "Laser Hair Reduction",
     "city": "Lucknow",
     "citySlug": "lucknow"
@@ -36,6 +40,7 @@ export const servicePageIndex = [
     "slug": "laser-hair-reduction-in-agra",
     "path": "/laser-hair-reduction-in-agra",
     "service": "laser-hair-reduction",
+    "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "serviceName": "Laser Hair Reduction",
     "city": "Agra",
     "citySlug": "agra"
@@ -44,6 +49,7 @@ export const servicePageIndex = [
     "slug": "laser-hair-reduction-in-kanpur",
     "path": "/laser-hair-reduction-in-kanpur",
     "service": "laser-hair-reduction",
+    "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "serviceName": "Laser Hair Reduction",
     "city": "Kanpur",
     "citySlug": "kanpur"
@@ -52,6 +58,7 @@ export const servicePageIndex = [
     "slug": "hair-prp-in-noida",
     "path": "/hair-prp-in-noida",
     "service": "hair-prp",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
     "serviceName": "Hair PRP Treatment",
     "city": "Noida",
     "citySlug": "noida"
@@ -60,6 +67,7 @@ export const servicePageIndex = [
     "slug": "hair-prp-in-indirapuram",
     "path": "/hair-prp-in-indirapuram",
     "service": "hair-prp",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
     "serviceName": "Hair PRP Treatment",
     "city": "Indirapuram",
     "citySlug": "indirapuram"
@@ -68,6 +76,7 @@ export const servicePageIndex = [
     "slug": "hair-prp-in-lajpat-nagar",
     "path": "/hair-prp-in-lajpat-nagar",
     "service": "hair-prp",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
     "serviceName": "Hair PRP Treatment",
     "city": "Lajpat Nagar",
     "citySlug": "lajpat-nagar"
@@ -76,6 +85,7 @@ export const servicePageIndex = [
     "slug": "hair-prp-in-lucknow",
     "path": "/hair-prp-in-lucknow",
     "service": "hair-prp",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
     "serviceName": "Hair PRP Treatment",
     "city": "Lucknow",
     "citySlug": "lucknow"
@@ -84,6 +94,7 @@ export const servicePageIndex = [
     "slug": "hair-prp-in-agra",
     "path": "/hair-prp-in-agra",
     "service": "hair-prp",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
     "serviceName": "Hair PRP Treatment",
     "city": "Agra",
     "citySlug": "agra"
@@ -92,6 +103,7 @@ export const servicePageIndex = [
     "slug": "hair-prp-in-kanpur",
     "path": "/hair-prp-in-kanpur",
     "service": "hair-prp",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
     "serviceName": "Hair PRP Treatment",
     "city": "Kanpur",
     "citySlug": "kanpur"
@@ -100,6 +112,7 @@ export const servicePageIndex = [
     "slug": "acne-scar-treatment-in-noida",
     "path": "/acne-scar-treatment-in-noida",
     "service": "acne-scar-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
     "serviceName": "Acne Scar Treatment",
     "city": "Noida",
     "citySlug": "noida"
@@ -108,6 +121,7 @@ export const servicePageIndex = [
     "slug": "acne-scar-treatment-in-indirapuram",
     "path": "/acne-scar-treatment-in-indirapuram",
     "service": "acne-scar-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
     "serviceName": "Acne Scar Treatment",
     "city": "Indirapuram",
     "citySlug": "indirapuram"
@@ -116,6 +130,7 @@ export const servicePageIndex = [
     "slug": "acne-scar-treatment-in-lajpat-nagar",
     "path": "/acne-scar-treatment-in-lajpat-nagar",
     "service": "acne-scar-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
     "serviceName": "Acne Scar Treatment",
     "city": "Lajpat Nagar",
     "citySlug": "lajpat-nagar"
@@ -124,6 +139,7 @@ export const servicePageIndex = [
     "slug": "acne-scar-treatment-in-lucknow",
     "path": "/acne-scar-treatment-in-lucknow",
     "service": "acne-scar-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
     "serviceName": "Acne Scar Treatment",
     "city": "Lucknow",
     "citySlug": "lucknow"
@@ -132,6 +148,7 @@ export const servicePageIndex = [
     "slug": "acne-scar-treatment-in-agra",
     "path": "/acne-scar-treatment-in-agra",
     "service": "acne-scar-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
     "serviceName": "Acne Scar Treatment",
     "city": "Agra",
     "citySlug": "agra"
@@ -140,6 +157,7 @@ export const servicePageIndex = [
     "slug": "acne-scar-treatment-in-kanpur",
     "path": "/acne-scar-treatment-in-kanpur",
     "service": "acne-scar-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
     "serviceName": "Acne Scar Treatment",
     "city": "Kanpur",
     "citySlug": "kanpur"
@@ -148,6 +166,7 @@ export const servicePageIndex = [
     "slug": "pigmentation-treatment-in-noida",
     "path": "/pigmentation-treatment-in-noida",
     "service": "pigmentation-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
     "serviceName": "Pigmentation Treatment",
     "city": "Noida",
     "citySlug": "noida"
@@ -156,6 +175,7 @@ export const servicePageIndex = [
     "slug": "pigmentation-treatment-in-indirapuram",
     "path": "/pigmentation-treatment-in-indirapuram",
     "service": "pigmentation-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
     "serviceName": "Pigmentation Treatment",
     "city": "Indirapuram",
     "citySlug": "indirapuram"
@@ -164,6 +184,7 @@ export const servicePageIndex = [
     "slug": "pigmentation-treatment-in-lajpat-nagar",
     "path": "/pigmentation-treatment-in-lajpat-nagar",
     "service": "pigmentation-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
     "serviceName": "Pigmentation Treatment",
     "city": "Lajpat Nagar",
     "citySlug": "lajpat-nagar"
@@ -172,6 +193,7 @@ export const servicePageIndex = [
     "slug": "pigmentation-treatment-in-lucknow",
     "path": "/pigmentation-treatment-in-lucknow",
     "service": "pigmentation-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
     "serviceName": "Pigmentation Treatment",
     "city": "Lucknow",
     "citySlug": "lucknow"
@@ -180,6 +202,7 @@ export const servicePageIndex = [
     "slug": "pigmentation-treatment-in-agra",
     "path": "/pigmentation-treatment-in-agra",
     "service": "pigmentation-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
     "serviceName": "Pigmentation Treatment",
     "city": "Agra",
     "citySlug": "agra"
@@ -188,6 +211,7 @@ export const servicePageIndex = [
     "slug": "pigmentation-treatment-in-kanpur",
     "path": "/pigmentation-treatment-in-kanpur",
     "service": "pigmentation-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
     "serviceName": "Pigmentation Treatment",
     "city": "Kanpur",
     "citySlug": "kanpur"
@@ -196,6 +220,7 @@ export const servicePageIndex = [
     "slug": "hair-fall-treatment-in-noida",
     "path": "/hair-fall-treatment-in-noida",
     "service": "hair-fall-treatment",
+    "servicePath": "/treatments/hair-treatment/hair-fall-treatment",
     "serviceName": "Hair Fall Treatment",
     "city": "Noida",
     "citySlug": "noida"
@@ -204,6 +229,7 @@ export const servicePageIndex = [
     "slug": "hair-fall-treatment-in-indirapuram",
     "path": "/hair-fall-treatment-in-indirapuram",
     "service": "hair-fall-treatment",
+    "servicePath": "/treatments/hair-treatment/hair-fall-treatment",
     "serviceName": "Hair Fall Treatment",
     "city": "Indirapuram",
     "citySlug": "indirapuram"
@@ -212,6 +238,7 @@ export const servicePageIndex = [
     "slug": "hair-fall-treatment-in-lajpat-nagar",
     "path": "/hair-fall-treatment-in-lajpat-nagar",
     "service": "hair-fall-treatment",
+    "servicePath": "/treatments/hair-treatment/hair-fall-treatment",
     "serviceName": "Hair Fall Treatment",
     "city": "Lajpat Nagar",
     "citySlug": "lajpat-nagar"
@@ -220,6 +247,7 @@ export const servicePageIndex = [
     "slug": "hair-fall-treatment-in-lucknow",
     "path": "/hair-fall-treatment-in-lucknow",
     "service": "hair-fall-treatment",
+    "servicePath": "/treatments/hair-treatment/hair-fall-treatment",
     "serviceName": "Hair Fall Treatment",
     "city": "Lucknow",
     "citySlug": "lucknow"
@@ -228,6 +256,7 @@ export const servicePageIndex = [
     "slug": "hair-fall-treatment-in-agra",
     "path": "/hair-fall-treatment-in-agra",
     "service": "hair-fall-treatment",
+    "servicePath": "/treatments/hair-treatment/hair-fall-treatment",
     "serviceName": "Hair Fall Treatment",
     "city": "Agra",
     "citySlug": "agra"
@@ -236,8 +265,108 @@ export const servicePageIndex = [
     "slug": "hair-fall-treatment-in-kanpur",
     "path": "/hair-fall-treatment-in-kanpur",
     "service": "hair-fall-treatment",
+    "servicePath": "/treatments/hair-treatment/hair-fall-treatment",
     "serviceName": "Hair Fall Treatment",
     "city": "Kanpur",
     "citySlug": "kanpur"
+  },
+  {
+    "slug": "gfc-hair-treatment-in-noida",
+    "path": "/gfc-hair-treatment-in-noida",
+    "service": "gfc-hair-treatment",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "face-prp-in-noida",
+    "path": "/face-prp-in-noida",
+    "service": "face-prp",
+    "servicePath": "/treatments/skin-treatment/face-prp",
+    "serviceName": "Face PRP & Microneedling",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "q-switch-laser-in-noida",
+    "path": "/q-switch-laser-in-noida",
+    "service": "q-switch-laser",
+    "servicePath": "/treatments/skin-treatment/q-switch-laser",
+    "serviceName": "Q-Switch Laser Toning",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "carbon-laser-facial-in-noida",
+    "path": "/carbon-laser-facial-in-noida",
+    "service": "carbon-laser-facial",
+    "servicePath": "/treatments/skin-treatment/carbon-laser-facial",
+    "serviceName": "Carbon Laser Facial",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "hydrafacial-in-noida",
+    "path": "/hydrafacial-in-noida",
+    "service": "hydrafacial",
+    "servicePath": "/treatments/skin-treatment/hydrafacial",
+    "serviceName": "HydraFacial",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "co2-laser-treatment-in-noida",
+    "path": "/co2-laser-treatment-in-noida",
+    "service": "co2-laser-treatment",
+    "servicePath": "/treatments/skin-treatment/co2-laser-treatment",
+    "serviceName": "Fractional CO2 Laser",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "laser-tattoo-removal-in-noida",
+    "path": "/laser-tattoo-removal-in-noida",
+    "service": "laser-tattoo-removal",
+    "servicePath": "/treatments/skin-treatment/laser-tattoo-removal",
+    "serviceName": "Laser Tattoo Removal",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "hifu-treatment-in-noida",
+    "path": "/hifu-treatment-in-noida",
+    "service": "hifu-treatment",
+    "servicePath": "/treatments/skin-treatment/hifu-treatment",
+    "serviceName": "HIFU Treatment",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "microblading-in-noida",
+    "path": "/microblading-in-noida",
+    "service": "microblading",
+    "servicePath": "/treatments/skin-treatment/microblading",
+    "serviceName": "Permanent Makeup (PMU)",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "botox-in-noida",
+    "path": "/botox-in-noida",
+    "service": "botox",
+    "servicePath": "/treatments/skin-treatment/botox",
+    "serviceName": "Botox",
+    "city": "Noida",
+    "citySlug": "noida"
+  },
+  {
+    "slug": "dermal-fillers-in-noida",
+    "path": "/dermal-fillers-in-noida",
+    "service": "dermal-fillers",
+    "servicePath": "/treatments/skin-treatment/filler",
+    "serviceName": "Dermal Fillers",
+    "city": "Noida",
+    "citySlug": "noida"
   }
 ];
