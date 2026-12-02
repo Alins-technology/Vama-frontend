@@ -66,7 +66,6 @@ const ALIASES = {
   "co2-laser-treatment": ["co2 laser", "fractional co2 laser", "fractional co2"],
   "bb-glow-treatment": ["bb glow"],
   "photofacial": ["photo facial"],
-  "laser-genesis": ["laser genesis treatment", "l-genesis", "laser genesis facial"],
   "rf-skin-tightening": ["rf skin tightening"],
   "hifu-treatment": ["hifu"],
   "exosome-facial": ["face exosome", "exosome facial"],
