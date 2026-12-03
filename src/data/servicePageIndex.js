@@ -368,5 +368,86 @@ export const servicePageIndex = [
     "serviceName": "Dermal Fillers",
     "city": "Noida",
     "citySlug": "noida"
+  },
+  {
+    "slug": "gfc-hair-treatment-in-agra",
+    "path": "/gfc-hair-treatment-in-agra",
+    "service": "gfc-hair-treatment",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "city": "Agra",
+    "citySlug": "agra"
+  },
+  {
+    "slug": "melasma-treatment-in-agra",
+    "path": "/melasma-treatment-in-agra",
+    "service": "melasma-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "serviceName": "Melasma Treatment",
+    "city": "Agra",
+    "citySlug": "agra"
+  },
+  {
+    "slug": "cryolipolysis-in-agra",
+    "path": "/cryolipolysis-in-agra",
+    "service": "cryolipolysis",
+    "servicePath": "/treatments/weight-loss/body-contouring",
+    "serviceName": "Cryolipolysis (Fat Freezing)",
+    "city": "Agra",
+    "citySlug": "agra"
+  },
+  {
+    "slug": "acne-treatment-in-agra",
+    "path": "/acne-treatment-in-agra",
+    "service": "acne-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "serviceName": "Acne Treatment",
+    "city": "Agra",
+    "citySlug": "agra"
+  },
+  {
+    "slug": "cosmelan-peel-in-agra",
+    "path": "/cosmelan-peel-in-agra",
+    "service": "cosmelan-peel",
+    "servicePath": "/treatments/skin-treatment/chemical-peels",
+    "serviceName": "Cosmelan Peel",
+    "city": "Agra",
+    "citySlug": "agra"
+  },
+  {
+    "slug": "korean-glass-skin-in-agra",
+    "path": "/korean-glass-skin-in-agra",
+    "service": "korean-glass-skin",
+    "servicePath": "/treatments/skin-treatment/korean-glass-skin",
+    "serviceName": "Korean Glass Skin Treatment",
+    "city": "Agra",
+    "citySlug": "agra"
+  },
+  {
+    "slug": "dermamelan-peel-in-agra",
+    "path": "/dermamelan-peel-in-agra",
+    "service": "dermamelan-peel",
+    "servicePath": "/treatments/skin-treatment/chemical-peels",
+    "serviceName": "Dermamelan Peel",
+    "city": "Agra",
+    "citySlug": "agra"
+  },
+  {
+    "slug": "acnemelan-peel-in-agra",
+    "path": "/acnemelan-peel-in-agra",
+    "service": "acnemelan-peel",
+    "servicePath": "/treatments/skin-treatment/chemical-peels",
+    "serviceName": "Acnemelan Peel",
+    "city": "Agra",
+    "citySlug": "agra"
+  },
+  {
+    "slug": "co2-laser-treatment-in-agra",
+    "path": "/co2-laser-treatment-in-agra",
+    "service": "co2-laser-treatment",
+    "servicePath": "/treatments/skin-treatment/co2-laser-treatment",
+    "serviceName": "Fractional CO2 Laser",
+    "city": "Agra",
+    "citySlug": "agra"
   }
 ];

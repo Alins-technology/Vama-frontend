@@ -7428,6 +7428,1613 @@ export const servicePages = [
         ]
       }
     ]
+  },
+  {
+    "slug": "gfc-hair-treatment-in-agra",
+    "path": "/gfc-hair-treatment-in-agra",
+    "service": "gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "category": "hair",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "GFC Hair Treatment in Agra | VAMA Clinics",
+    "metaDescription": "GFC hair treatment in Agra for hair fall and thinning. Sessions, results timeline and doctor-led care at VAMA Clinics Agra.",
+    "keywords": [
+      "GFC hair treatment in Agra",
+      "GFC treatment for hair in Agra",
+      "GFC hair treatment cost in Agra",
+      "GFC hair treatment near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "GFC Hair Treatment in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "GFC is one of the most requested hair treatments at our Agra clinic, chosen by men and women who notice early thinning and want a non-surgical option with fewer sessions than standard PRP."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every GFC hair treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our GFC Hair Treatment page.",
+        "links": [
+          {
+            "text": "GFC Hair Treatment page",
+            "to": "/treatments/hair-treatment/gfc-hair-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is GFC Hair Treatment?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Growth Factor Concentrate (GFC) is prepared from a small sample of your own blood. The platelets are activated during processing so that their growth factors are released and concentrated, and this concentrate is then injected into thinning areas of the scalp to support weak hair follicles."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Hair PRP",
+          "GFC"
+        ],
+        "rows": [
+          [
+            "Source",
+            "Your own blood",
+            "Your own blood"
+          ],
+          [
+            "What is injected",
+            "Platelet-rich plasma",
+            "Activated, concentrated growth factors"
+          ],
+          [
+            "Usual course",
+            "4–6 sessions",
+            "3–4 sessions"
+          ],
+          [
+            "Best for",
+            "Early to moderate thinning",
+            "Early to moderate thinning"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "You can compare both options on our Hair PRP page.",
+        "links": [
+          {
+            "text": "Hair PRP",
+            "to": "/treatments/hair-treatment/hair-prp"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is GFC Suitable For?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Early pattern hair loss in men and women",
+          "Diffuse thinning or a widening parting",
+          "Hair fall after stress or illness, once the cause is treated",
+          "Supporting existing hair after a hair transplant"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "GFC cannot regrow hair where follicles have stopped working completely, and it may not be advised with low platelets, bleeding disorders, scalp infection or during pregnancy."
+      },
+      {
+        "type": "heading",
+        "text": "Sessions and Results"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Course",
+            "Usually 3–4 sessions, 3–4 weeks apart"
+          ],
+          [
+            "First changes",
+            "Reduced shedding within a few weeks"
+          ],
+          [
+            "Visible density",
+            "Gradual improvement over 3–6 months"
+          ],
+          [
+            "Maintenance",
+            "A session every few months, as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Happens During a Session?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A small blood sample is taken",
+          "The sample is processed to prepare the growth factor concentrate",
+          "The scalp is numbed for comfort",
+          "GFC is injected into thinning areas with fine needles",
+          "You can usually return to work the same day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for GFC Hair Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan GFC hair treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are considering surgery for advanced hair loss, read our guide to hair transplant in Agra.",
+        "links": [
+          {
+            "text": "hair transplant in Agra",
+            "to": "/hair-transplant-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get GFC hair treatment in Agra?",
+            "a": "VAMA Clinics Agra offers GFC hair treatment at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does GFC hair treatment cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is GFC better than PRP?",
+            "a": "Both use your own blood. GFC concentrates activated growth factors and usually needs fewer sessions, but the right choice depends on your hair loss and your doctor's assessment."
+          },
+          {
+            "q": "Is GFC painful?",
+            "a": "The scalp is numbed, so most people feel only mild discomfort."
+          },
+          {
+            "q": "How long do GFC results last?",
+            "a": "Results depend on the cause of hair loss. Most people need maintenance sessions every few months."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "melasma-treatment-in-agra",
+    "path": "/melasma-treatment-in-agra",
+    "service": "melasma-treatment",
+    "serviceName": "Melasma Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "Melasma Treatment in Agra | VAMA Clinics",
+    "metaDescription": "Melasma treatment in Agra with sunscreen plans, depigmenting peels and gentle laser toning. Doctor-led care at VAMA Clinics Agra.",
+    "keywords": [
+      "melasma treatment in Agra",
+      "melasma doctor in Agra",
+      "PIH treatment in Agra",
+      "melasma treatment near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "Melasma Treatment in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Melasma is one of the most common skin concerns we treat in Agra, where strong sun for most of the year keeps brown patches on the cheeks, forehead and upper lip coming back."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every melasma treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Pigmentation Treatment page.",
+        "links": [
+          {
+            "text": "Pigmentation Treatment page",
+            "to": "/treatments/skin-treatment/pigmentation-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Melasma?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Melasma is a type of pigmentation that shows up as brown or grey-brown patches, usually on the cheeks, forehead, nose bridge and upper lip. It is more common in women and in medium to darker Indian skin tones. It is not harmful, but it can be stubborn and tends to return when it is not managed."
+      },
+      {
+        "type": "heading",
+        "text": "What Triggers Melasma?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Sun exposure and heat",
+          "Hormonal changes, such as pregnancy or hormonal pills",
+          "Family history",
+          "Some skincare or cosmetic products that irritate the skin",
+          "Stress and thyroid problems in some people"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How We Treat Melasma"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Step",
+          "What it involves"
+        ],
+        "rows": [
+          [
+            "Diagnosis",
+            "Checking the type and depth of melasma, often with a magnifying skin assessment"
+          ],
+          [
+            "Daily skincare",
+            "Broad-spectrum sunscreen and prescribed depigmenting creams"
+          ],
+          [
+            "Peels",
+            "Gentle or depigmenting peels, such as Cosmelan, chosen for your skin"
+          ],
+          [
+            "Laser toning",
+            "Low-energy laser in selected cases, as part of a careful plan"
+          ],
+          [
+            "Oral medicines",
+            "Only if your doctor finds them suitable for you"
+          ],
+          [
+            "Maintenance",
+            "Sun protection and follow-ups to keep it under control"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Melasma is controlled rather than cured, so the aim is to lighten the patches and keep them from coming back. Harsh home bleaching creams and strong treatments can make it worse, which is why a doctor-led plan matters. For other dark spots, see pigmentation treatment in Agra.",
+        "links": [
+          {
+            "text": "pigmentation treatment in Agra",
+            "to": "/pigmentation-treatment-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Melasma vs PIH"
+      },
+      {
+        "type": "paragraph",
+        "text": "Post-inflammatory hyperpigmentation (PIH) is different. It is the dark mark left behind after acne, a rash, a burn or an injury, and it usually fades faster than melasma with the right care. Many patients have both, so your doctor will tell you which one you have before choosing treatment."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for Melasma Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan melasma treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get melasma treatment in Agra?",
+            "a": "VAMA Clinics Agra offers melasma treatment at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does melasma treatment cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Can melasma be removed permanently?",
+            "a": "Melasma can be lightened a lot, but it can return with sun exposure or hormonal changes. Daily sunscreen and maintenance care help keep it under control."
+          },
+          {
+            "q": "How long does melasma treatment take?",
+            "a": "Most people see lighter patches over 2 to 3 months. Deeper melasma takes longer and needs regular follow-ups."
+          },
+          {
+            "q": "Is laser good for melasma?",
+            "a": "Only in selected cases and at gentle settings. Strong laser can make melasma darker, so your doctor decides after assessing your skin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cryolipolysis-in-agra",
+    "path": "/cryolipolysis-in-agra",
+    "service": "cryolipolysis",
+    "serviceName": "Cryolipolysis (Fat Freezing)",
+    "category": "weight-loss",
+    "servicePath": "/treatments/weight-loss/body-contouring",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "Cryolipolysis (Fat Freezing) in Agra | VAMA Clinics",
+    "metaDescription": "Cryolipolysis fat freezing in Agra for stubborn tummy, love handle and chin fat. Non-surgical, no downtime, at VAMA Clinics Agra.",
+    "keywords": [
+      "cryolipolysis in Agra",
+      "fat freezing in Agra",
+      "non surgical fat reduction in Agra",
+      "cryolipolysis near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "Cryolipolysis (Fat Freezing) in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Cryolipolysis is one of the top body treatments at our Agra clinic for people who are close to their goal weight but still have stubborn fat on the tummy, love handles or chin."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every cryolipolysis plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Body Contouring page.",
+        "links": [
+          {
+            "text": "Body Contouring page",
+            "to": "/treatments/weight-loss/body-contouring"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Cryolipolysis?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cryolipolysis, also called fat freezing, is a non-surgical treatment that uses controlled cooling to target fat cells under the skin. Fat cells are more sensitive to cold than the surrounding skin and tissue, so the cooling damages them while the skin stays safe. Over the following weeks, the body gradually clears the treated fat cells."
+      },
+      {
+        "type": "heading",
+        "text": "Areas Commonly Treated"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Lower and upper tummy",
+          "Love handles (flanks)",
+          "Double chin",
+          "Inner and outer thighs",
+          "Upper arms",
+          "Back and bra-line fat"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is It For?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cryolipolysis is for body shaping, not weight loss. It suits people who are near a healthy weight and have pinchable pockets of fat that do not shift with diet and exercise. It is not a treatment for obesity, loose skin or cellulite."
+      },
+      {
+        "type": "paragraph",
+        "text": "If your goal is weight loss, see our Medical Weight Loss programme.",
+        "links": [
+          {
+            "text": "Medical Weight Loss",
+            "to": "/treatments/weight-loss/medical-weight-loss"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sessions and Results"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Session time",
+            "About 35 to 60 minutes per area"
+          ],
+          [
+            "Downtime",
+            "None; most people return to work the same day"
+          ],
+          [
+            "After the session",
+            "Redness, numbness or tenderness that settles over days to weeks"
+          ],
+          [
+            "Results",
+            "Gradual, visible from about 4 to 8 weeks, best around 3 months"
+          ],
+          [
+            "Sessions",
+            "1 to 2 per area, as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Safety"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cryolipolysis is generally well tolerated. Rarely, the treated area can develop firmer fat instead of less (paradoxical adipose hyperplasia), which is why it should be done after a proper assessment. It is not advised with cold-related conditions such as cryoglobulinaemia or cold urticaria, during pregnancy, or over hernias or broken skin."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for Cryolipolysis (Fat Freezing)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan cryolipolysis around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get cryolipolysis in Agra?",
+            "a": "VAMA Clinics Agra offers cryolipolysis at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does cryolipolysis cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is cryolipolysis painful?",
+            "a": "You feel strong cold and pulling at the start, which becomes numb within minutes. Most people find it comfortable enough to read or rest."
+          },
+          {
+            "q": "Is the fat loss permanent?",
+            "a": "Treated fat cells are cleared by the body. Weight gain can still enlarge the remaining fat cells, so a healthy routine helps keep results."
+          },
+          {
+            "q": "Will I lose weight with cryolipolysis?",
+            "a": "Not much on the scale. It reduces fat in specific areas to improve shape, not overall body weight."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "acne-treatment-in-agra",
+    "path": "/acne-treatment-in-agra",
+    "service": "acne-treatment",
+    "serviceName": "Acne Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "Acne Treatment in Agra | VAMA Clinics",
+    "metaDescription": "Acne treatment in Agra with prescription care, medical peels and carbon facials, plus a plan to prevent marks. VAMA Clinics Agra.",
+    "keywords": [
+      "acne treatment in Agra",
+      "pimple treatment in Agra",
+      "acne doctor in Agra",
+      "acne treatment near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "Acne Treatment in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Acne is one of the top reasons people visit our Agra clinic, from teenagers with oily skin to adults with breakouts along the jawline that keep coming back."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every acne treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Acne Scar Treatment page.",
+        "links": [
+          {
+            "text": "Acne Scar Treatment page",
+            "to": "/treatments/skin-treatment/acne-scar-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Acne Needs Proper Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Acne happens when pores get blocked with oil and dead skin, and bacteria and inflammation follow. Treating it early matters, because active pimples can leave dark marks (PIH) and permanent scars, especially on Indian skin."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Excess oil production",
+          "Hormonal changes, including PCOS in women",
+          "Heat, sweat and humidity",
+          "Heavy or pore-clogging products",
+          "Stress, poor sleep and some foods in some people",
+          "Picking or squeezing pimples"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment Options"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "How it helps"
+        ],
+        "rows": [
+          [
+            "Prescription creams and medicines",
+            "Reduce oil, bacteria and inflammation"
+          ],
+          [
+            "Medical peels",
+            "Unclog pores and fade marks; Acnemelan is one option for acne-prone skin with dark marks"
+          ],
+          [
+            "Carbon laser facial",
+            "Helps oily skin and open pores"
+          ],
+          [
+            "Hormonal check",
+            "When acne points to PCOS or other hormonal causes"
+          ],
+          [
+            "Skincare plan",
+            "Gentle cleanser, non-comedogenic moisturiser and sunscreen"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Once breakouts are under control, marks and scars can be treated. See acne scar treatment in Agra for scar options.",
+        "links": [
+          {
+            "text": "acne scar treatment in Agra",
+            "to": "/acne-scar-treatment-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Expect"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most acne plans take 6 to 12 weeks to show clear improvement. Your doctor will review your skin at follow-ups and adjust the plan. Avoid starting strong medicines without a prescription, because some need monitoring."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for Acne Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan acne treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get acne treatment in Agra?",
+            "a": "VAMA Clinics Agra offers acne treatment at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does acne treatment cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "How long does acne treatment take?",
+            "a": "Most people see a clear improvement in 6 to 12 weeks. Severe or hormonal acne may take longer."
+          },
+          {
+            "q": "Will my acne come back?",
+            "a": "Acne can flare again with hormones, stress or the wrong products. A maintenance routine and follow-ups help keep it under control."
+          },
+          {
+            "q": "Can acne marks be removed?",
+            "a": "Yes. Dark marks usually fade with peels and skincare, and deeper scars can be treated once breakouts settle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cosmelan-peel-in-agra",
+    "path": "/cosmelan-peel-in-agra",
+    "service": "cosmelan-peel",
+    "serviceName": "Cosmelan Peel",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/chemical-peels",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "Cosmelan Peel in Agra | VAMA Clinics",
+    "metaDescription": "Cosmelan peel in Agra for melasma, dark spots and uneven tone. How it works, peeling, home care and results at VAMA Clinics Agra.",
+    "keywords": [
+      "Cosmelan peel in Agra",
+      "Cosmelan treatment in Agra",
+      "depigmentation peel in Agra",
+      "Cosmelan peel near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "Cosmelan Peel in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Our Agra clinic offers the Cosmelan peel for people with stubborn pigmentation, melasma and uneven tone that has not responded to creams or regular peels."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every Cosmelan peel plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Chemical Peels page.",
+        "links": [
+          {
+            "text": "Chemical Peels page",
+            "to": "/treatments/skin-treatment/chemical-peels"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is the Cosmelan Peel?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cosmelan is a professional depigmentation treatment by Mesoestetic. It works in two stages: a mask applied in the clinic, followed by a home cream that you use for several months. It reduces existing dark patches and also helps control the skin's melanin production, so pigmentation is less likely to return."
+      },
+      {
+        "type": "heading",
+        "text": "What It Can Treat"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Melasma",
+          "Post-acne dark marks (PIH)",
+          "Sun spots and tanning",
+          "Uneven skin tone",
+          "Dark patches after injury or irritation"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Read more about melasma treatment in Agra.",
+        "links": [
+          {
+            "text": "melasma treatment in Agra",
+            "to": "/melasma-treatment-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How the Treatment Works"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Consultation",
+            "Your doctor checks your skin type and pigmentation"
+          ],
+          [
+            "Clinic mask",
+            "The Cosmelan mask is applied in the clinic"
+          ],
+          [
+            "At home",
+            "You remove the mask at home after the number of hours your doctor sets for your skin type"
+          ],
+          [
+            "First 1 to 2 weeks",
+            "Redness, dryness and peeling, like a sunburn, as the skin renews"
+          ],
+          [
+            "Home maintenance",
+            "A depigmenting cream, soothing care and strict sunscreen for several months"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Results"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many people see a lighter, more even tone within a few weeks, with further improvement over the following months. Results depend on how deep the pigmentation is and how closely the home routine and sun protection are followed."
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid It?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cosmelan is not advised during pregnancy or breastfeeding, with active skin infections, or with very sensitive or irritated skin. Your doctor will confirm suitability first."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for Cosmelan Peel"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan Cosmelan peel around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get Cosmelan peel in Agra?",
+            "a": "VAMA Clinics Agra offers Cosmelan peel at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does Cosmelan peel cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is the Cosmelan peel painful?",
+            "a": "Most people feel only mild itching or warmth while wearing the mask. Redness and peeling follow for a few days."
+          },
+          {
+            "q": "How long do Cosmelan results last?",
+            "a": "Results can last a long time if you keep up the home cream and sun protection. Melasma can return with heavy sun exposure or hormonal changes."
+          },
+          {
+            "q": "Can I go to work after Cosmelan?",
+            "a": "Most people plan a few quiet days, because the skin is red and peeling during the first week."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "korean-glass-skin-in-agra",
+    "path": "/korean-glass-skin-in-agra",
+    "service": "korean-glass-skin",
+    "serviceName": "Korean Glass Skin Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/korean-glass-skin",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "Korean Glass Skin Treatment in Agra | VAMA Clinics",
+    "metaDescription": "Korean glass skin treatment in Agra for hydrated, smooth and glowing skin. Steps, sessions and results at VAMA Clinics Agra.",
+    "keywords": [
+      "Korean glass skin treatment in Agra",
+      "glass skin facial in Agra",
+      "glow facial in Agra",
+      "Korean glass skin treatment near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "Korean Glass Skin Treatment in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Korean glass skin is one of the treatments our Agra clinic is seeing more demand for, especially before weddings and functions, from people who want a smooth, dewy glow."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every Korean glass skin treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Korean Glass Skin Treatment page.",
+        "links": [
+          {
+            "text": "Korean Glass Skin Treatment page",
+            "to": "/treatments/skin-treatment/korean-glass-skin"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Korean Glass Skin Treatment?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Glass skin means a smooth, well-hydrated, even and naturally luminous complexion. The treatment is not about making skin lighter. It focuses on deep hydration, gentle exfoliation, texture and a healthy glow, using a layered, multi-step protocol inspired by Korean skincare."
+      },
+      {
+        "type": "heading",
+        "text": "What It Can Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Dull, tired-looking skin",
+          "Dehydrated or rough skin",
+          "Visible pores and uneven texture",
+          "A glow boost before events",
+          "Mild unevenness in tone"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What a Session Includes"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Skin assessment for hydration, pores and sensitivity",
+          "Deep cleansing and gentle exfoliation",
+          "Infusion of hydrating and brightening serums",
+          "Barrier-repair and soothing care",
+          "A simple home routine to keep the glow"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sessions and Results"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Session time",
+            "About 50 to 60 minutes"
+          ],
+          [
+            "Downtime",
+            "None"
+          ],
+          [
+            "After one session",
+            "Fresher, more hydrated skin"
+          ],
+          [
+            "Full course",
+            "Usually 3 to 4 sessions for a longer-lasting effect"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Pigmentation or active acne needs targeted treatment first, such as pigmentation treatment in Agra.",
+        "links": [
+          {
+            "text": "pigmentation treatment in Agra",
+            "to": "/pigmentation-treatment-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for Korean Glass Skin Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan Korean glass skin treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get Korean glass skin treatment in Agra?",
+            "a": "VAMA Clinics Agra offers Korean glass skin treatment at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does Korean glass skin treatment cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is Korean glass skin treatment good before a wedding?",
+            "a": "Yes. Many people book a course a few weeks before the event, with a final session a few days before."
+          },
+          {
+            "q": "Does it suit oily skin?",
+            "a": "Yes. The products and steps are adjusted for oily, dry or sensitive skin."
+          },
+          {
+            "q": "How long does the glow last?",
+            "a": "Usually a few weeks after one session. A course and a good home routine help it last longer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dermamelan-peel-in-agra",
+    "path": "/dermamelan-peel-in-agra",
+    "service": "dermamelan-peel",
+    "serviceName": "Dermamelan Peel",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/chemical-peels",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "Dermamelan Peel in Agra | VAMA Clinics",
+    "metaDescription": "Dermamelan peel in Agra for stubborn, deep or recurring pigmentation. Dermamelan vs Cosmelan, aftercare and results at VAMA Clinics Agra.",
+    "keywords": [
+      "Dermamelan peel in Agra",
+      "Dermamelan treatment in Agra",
+      "melasma peel in Agra",
+      "Dermamelan peel near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "Dermamelan Peel in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "For pigmentation that is deep, long-standing or keeps coming back, our Agra doctors may suggest the Dermamelan peel as a more intensive, doctor-supervised option."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every Dermamelan peel plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Chemical Peels page.",
+        "links": [
+          {
+            "text": "Chemical Peels page",
+            "to": "/treatments/skin-treatment/chemical-peels"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is the Dermamelan Peel?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dermamelan is a medical-grade depigmentation treatment by Mesoestetic, from the same family as Cosmelan. It is designed for stubborn, resistant or recurring pigmentation and is used only under a doctor's supervision. Like Cosmelan, it combines a mask applied in the clinic with a home maintenance programme."
+      },
+      {
+        "type": "heading",
+        "text": "Dermamelan vs Cosmelan"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Cosmelan",
+          "Dermamelan"
+        ],
+        "rows": [
+          [
+            "Type",
+            "Professional depigmentation treatment",
+            "Medical-grade, more intensive"
+          ],
+          [
+            "Best for",
+            "Melasma, dark spots, uneven tone",
+            "Resistant, deep or recurring pigmentation"
+          ],
+          [
+            "Supervision",
+            "Doctor-led",
+            "Doctor-led and closely monitored"
+          ],
+          [
+            "Home care",
+            "Maintenance cream for months",
+            "Maintenance cream for months"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Your doctor decides which one suits you after examining your skin. Learn more about the Cosmelan peel in Agra.",
+        "links": [
+          {
+            "text": "Cosmelan peel in Agra",
+            "to": "/cosmelan-peel-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Expect"
+      },
+      {
+        "type": "list",
+        "items": [
+          "The mask is applied in the clinic and removed at home after the time your doctor sets",
+          "Redness, dryness and peeling for 1 to 2 weeks",
+          "A strict home routine with the maintenance cream, soothing care and sunscreen",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid It?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It is not advised during pregnancy or breastfeeding, with active infections or broken skin, or with very sensitive skin. Strict sun avoidance during the first weeks is essential."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for Dermamelan Peel"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan Dermamelan peel around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get Dermamelan peel in Agra?",
+            "a": "VAMA Clinics Agra offers Dermamelan peel at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does Dermamelan peel cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is Dermamelan stronger than Cosmelan?",
+            "a": "Yes. It is the more intensive, medical-grade option and is reserved for stubborn or recurring pigmentation."
+          },
+          {
+            "q": "How many Dermamelan sessions are needed?",
+            "a": "Usually one clinic mask, followed by months of home maintenance. Your doctor may plan more if needed."
+          },
+          {
+            "q": "Is Dermamelan safe for Indian skin?",
+            "a": "It can be used on Indian skin when the doctor sets the right mask time and you follow sun protection carefully."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "acnemelan-peel-in-agra",
+    "path": "/acnemelan-peel-in-agra",
+    "service": "acnemelan-peel",
+    "serviceName": "Acnemelan Peel",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/chemical-peels",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "Acnemelan Peel in Agra | VAMA Clinics",
+    "metaDescription": "Acnemelan peel in Agra for acne-prone skin, oiliness and post-acne dark marks. What to expect and aftercare at VAMA Clinics Agra.",
+    "keywords": [
+      "Acnemelan peel in Agra",
+      "acne peel in Agra",
+      "peel for acne marks in Agra",
+      "Acnemelan peel near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "Acnemelan Peel in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Our Agra clinic offers the Acnemelan peel for people who have oily, acne-prone skin along with the dark marks that breakouts leave behind."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every Acnemelan peel plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Chemical Peels page.",
+        "links": [
+          {
+            "text": "Chemical Peels page",
+            "to": "/treatments/skin-treatment/chemical-peels"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is the Acnemelan Peel?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Acnemelan is a professional in-clinic peel for acne-prone skin. It aims to calm active breakouts, control oil and unclog pores, while also fading the dark marks (post-inflammatory hyperpigmentation) that acne leaves on Indian skin."
+      },
+      {
+        "type": "heading",
+        "text": "Who Is It For?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Oily, acne-prone skin",
+          "Mild to moderate active acne",
+          "Dark marks after pimples",
+          "Open pores and rough texture"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Severe or cystic acne usually needs medical treatment first. See acne treatment in Agra.",
+        "links": [
+          {
+            "text": "acne treatment in Agra",
+            "to": "/acne-treatment-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Expect"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Consultation",
+            "Your doctor checks your acne type and skin sensitivity"
+          ],
+          [
+            "In clinic",
+            "The skin is cleansed and the peel is applied"
+          ],
+          [
+            "After the peel",
+            "Mild redness and peeling for a few days"
+          ],
+          [
+            "Home care",
+            "A gentle routine with prescribed creams and daily sunscreen"
+          ],
+          [
+            "Follow-up",
+            "Further sessions or maintenance as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Results"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many people notice fewer breakouts and less oiliness within a few weeks, with dark marks fading gradually. Deeper acne scars need other treatments such as microneedling or CO2 laser, which your doctor can plan once acne is controlled."
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid It?"
+      },
+      {
+        "type": "paragraph",
+        "text": "It may not be advised during pregnancy, with active skin infections, very irritated skin or recent use of certain acne medicines. Your doctor will check this first."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for Acnemelan Peel"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan Acnemelan peel around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get Acnemelan peel in Agra?",
+            "a": "VAMA Clinics Agra offers Acnemelan peel at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does Acnemelan peel cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Does the Acnemelan peel hurt?",
+            "a": "Most people feel mild tingling or warmth. Redness and light peeling for a few days are normal."
+          },
+          {
+            "q": "Will Acnemelan remove acne scars?",
+            "a": "It helps with active acne and dark marks. Pitted scars need treatments such as microneedling or CO2 laser."
+          },
+          {
+            "q": "How soon will I see results?",
+            "a": "Oiliness and breakouts often improve within a few weeks, and marks fade gradually over the following months."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "co2-laser-treatment-in-agra",
+    "path": "/co2-laser-treatment-in-agra",
+    "service": "co2-laser-treatment",
+    "serviceName": "Fractional CO2 Laser",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/co2-laser-treatment",
+    "city": "Agra",
+    "citySlug": "agra",
+    "seoTitle": "Fractional CO2 Laser in Agra | VAMA Clinics",
+    "metaDescription": "Fractional CO2 laser in Agra for acne scars, burn marks, surgical scars and texture. Sessions, downtime and care at VAMA Clinics Agra.",
+    "keywords": [
+      "fractional CO2 laser in Agra",
+      "CO2 laser for scars in Agra",
+      "burn mark removal in Agra",
+      "fractional CO2 laser near me",
+      "VAMA Clinics Agra"
+    ],
+    "h1": "Fractional CO2 Laser in Agra",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "At our Agra clinic, fractional CO2 laser resurfacing is used for deeper acne scars, uneven texture, burn marks and surgical scars that do not improve with creams or facials."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Agra, every fractional CO2 laser plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Fractional CO2 Laser page.",
+        "links": [
+          {
+            "text": "Fractional CO2 Laser page",
+            "to": "/treatments/skin-treatment/co2-laser-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Fractional CO2 Laser?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fractional CO2 is an ablative laser that creates thousands of microscopic treatment columns in the skin while leaving healthy skin in between. As these heal, the skin produces new collagen, which smooths uneven texture and makes scars less visible."
+      },
+      {
+        "type": "heading",
+        "text": "Concerns It Treats"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Acne scars, including boxcar and rolling scars",
+          "Burn marks and old injury scars",
+          "Surgical and chickenpox scars",
+          "Uneven texture and enlarged pores",
+          "Fine lines and wrinkles",
+          "Stretch marks, in selected cases"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sessions, Downtime and Results"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Sessions",
+            "Usually 3–5, spaced 4–6 weeks apart"
+          ],
+          [
+            "Downtime",
+            "5–7 days of redness, mild swelling and peeling"
+          ],
+          [
+            "Results",
+            "Gradual improvement for months as collagen rebuilds"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Scars become shallower and less noticeable, but complete removal cannot be promised. Burn scars may need more sessions and sometimes other treatments alongside."
+      },
+      {
+        "type": "heading",
+        "text": "Safety for Indian Skin"
+      },
+      {
+        "type": "paragraph",
+        "text": "Darker skin has a higher risk of temporary darkening after CO2 laser. Our doctors choose conservative settings, may prepare the skin beforehand and stress strict sun protection to lower this risk."
+      },
+      {
+        "type": "heading",
+        "text": "Aftercare"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Keep the skin moisturised with the products advised",
+          "Do not pick at crusts or peeling skin",
+          "Avoid sun completely and use sunscreen once the skin heals",
+          "Avoid makeup until the skin has healed"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For a complete scar plan, see acne scar treatment in Agra.",
+        "links": [
+          {
+            "text": "acne scar treatment in Agra",
+            "to": "/acne-scar-treatment-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Agra Choose VAMA for Fractional CO2 Laser"
+      },
+      {
+        "type": "paragraph",
+        "text": "Agra's busy trading and tourism life with plenty of time outdoors, along with very hot, dry summers and dusty air, shapes the concerns we see most often at our Agra clinic. Our doctors plan fractional CO2 laser around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Agra Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Agra is at Prakash Nagar, Ghatwasan, Kamla Nagar, and patients visit us from Kamla Nagar, Dayal Bagh, Sikandra, Sanjay Place, Shahganj, Khandari, Tajganj and Fatehabad Road. You can find directions and timings on our Agra clinic page.",
+        "links": [
+          {
+            "text": "Agra clinic page",
+            "to": "/vamaclinics-in-agra"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get fractional CO2 laser in Agra?",
+            "a": "VAMA Clinics Agra offers fractional CO2 laser at Prakash Nagar, Ghatwasan, Kamla Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does fractional CO2 laser cost in Agra?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Can CO2 laser remove burn marks?",
+            "a": "It can make many burn marks smoother and less noticeable. The number of sessions depends on how deep and old the scar is."
+          },
+          {
+            "q": "Is fractional CO2 laser painful?",
+            "a": "A numbing cream is applied first. Most people feel heat and prickling during the session."
+          },
+          {
+            "q": "How long is the downtime?",
+            "a": "Usually 5–7 days of redness and peeling."
+          }
+        ]
+      }
+    ]
   }
 ];
 
