@@ -449,5 +449,50 @@ export const servicePageIndex = [
     "serviceName": "Fractional CO2 Laser",
     "city": "Agra",
     "citySlug": "agra"
+  },
+  {
+    "slug": "gfc-hair-treatment-in-lajpat-nagar",
+    "path": "/gfc-hair-treatment-in-lajpat-nagar",
+    "service": "gfc-hair-treatment",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "city": "Lajpat Nagar",
+    "citySlug": "lajpat-nagar"
+  },
+  {
+    "slug": "gfc-hair-treatment-in-indirapuram",
+    "path": "/gfc-hair-treatment-in-indirapuram",
+    "service": "gfc-hair-treatment",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "city": "Indirapuram",
+    "citySlug": "indirapuram"
+  },
+  {
+    "slug": "hydrafacial-in-indirapuram",
+    "path": "/hydrafacial-in-indirapuram",
+    "service": "hydrafacial",
+    "servicePath": "/treatments/skin-treatment/hydrafacial",
+    "serviceName": "HydraFacial",
+    "city": "Indirapuram",
+    "citySlug": "indirapuram"
+  },
+  {
+    "slug": "melasma-treatment-in-lucknow",
+    "path": "/melasma-treatment-in-lucknow",
+    "service": "melasma-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "serviceName": "Melasma Treatment",
+    "city": "Lucknow",
+    "citySlug": "lucknow"
+  },
+  {
+    "slug": "acne-treatment-in-kanpur",
+    "path": "/acne-treatment-in-kanpur",
+    "service": "acne-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "serviceName": "Acne Treatment",
+    "city": "Kanpur",
+    "citySlug": "kanpur"
   }
 ];

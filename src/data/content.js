@@ -32798,7 +32798,7 @@ export const blogPosts = [
         "links": [
           {
             "text": "GFC",
-            "to": "https://www.vamaclinics.com/treatments/hair-treatment/gfc-hair-treatment"
+            "to": "https://www.vamaclinics.com/gfc-hair-treatment-in-indirapuram"
           },
           {
             "text": "hair transplant",
@@ -32981,7 +32981,7 @@ export const blogPosts = [
         "links": [
           {
             "text": "GFC hair treatment in Lajpat Nagar",
-            "to": "https://www.vamaclinics.com/treatments/hair-treatment/gfc-hair-treatment"
+            "to": "https://www.vamaclinics.com/gfc-hair-treatment-in-lajpat-nagar"
           }
         ]
       },
@@ -33177,7 +33177,7 @@ export const blogPosts = [
         "links": [
           {
             "text": "GFC hair growth treatment in Lajpat Nagar",
-            "to": "https://www.vamaclinics.com/treatments/hair-treatment/gfc-hair-treatment"
+            "to": "https://www.vamaclinics.com/gfc-hair-treatment-in-lajpat-nagar"
           }
         ]
       },
@@ -33280,7 +33280,7 @@ export const blogPosts = [
         "links": [
           {
             "text": "GFC hair treatment in Lajpat Nagar",
-            "to": "https://www.vamaclinics.com/treatments/hair-treatment/gfc-hair-treatment"
+            "to": "https://www.vamaclinics.com/gfc-hair-treatment-in-lajpat-nagar"
           },
           {
             "text": "GFC hair treatment",
@@ -33797,7 +33797,13 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "Melasma is a long-term condition, so the goal is to lighten patches and keep them under control. A dermatologist may combine:"
+        "text": "Melasma is a long-term condition, so the goal is to lighten patches and keep them under control. A dermatologist may combine:",
+        "links": [
+          {
+            "text": "Melasma",
+            "to": "https://www.vamaclinics.com/melasma-treatment-in-lucknow"
+          }
+        ]
       },
       {
         "type": "list",
