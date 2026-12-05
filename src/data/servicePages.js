@@ -9956,6 +9956,904 @@ export const servicePages = [
         ]
       }
     ]
+  },
+  {
+    "slug": "gfc-hair-treatment-in-lucknow",
+    "path": "/gfc-hair-treatment-in-lucknow",
+    "service": "gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "category": "hair",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "city": "Lucknow",
+    "citySlug": "lucknow",
+    "seoTitle": "GFC Hair Treatment in Lucknow | VAMA Clinics",
+    "metaDescription": "GFC hair treatment in Lucknow for hair fall and thinning. Sessions, results timeline and doctor-led care at VAMA Clinics Lucknow.",
+    "keywords": [
+      "GFC hair treatment in Lucknow",
+      "GFC treatment for hair in Lucknow",
+      "GFC hair treatment cost in Lucknow",
+      "GFC hair treatment near me",
+      "VAMA Clinics Lucknow"
+    ],
+    "h1": "GFC Hair Treatment in Lucknow",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "At our Lucknow clinic in Gomti Nagar, GFC is often chosen by people with early thinning or a widening parting who want a non-surgical hair treatment with fewer sessions than standard PRP."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Lucknow, every GFC hair treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our GFC Hair Treatment page.",
+        "links": [
+          {
+            "text": "GFC Hair Treatment page",
+            "to": "/treatments/hair-treatment/gfc-hair-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is GFC Hair Treatment?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Growth Factor Concentrate (GFC) is prepared from a small sample of your own blood. The platelets are activated during processing so that their growth factors are released and concentrated, and this concentrate is then injected into thinning areas of the scalp to support weak hair follicles."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Hair PRP",
+          "GFC"
+        ],
+        "rows": [
+          [
+            "Source",
+            "Your own blood",
+            "Your own blood"
+          ],
+          [
+            "What is injected",
+            "Platelet-rich plasma",
+            "Activated, concentrated growth factors"
+          ],
+          [
+            "Usual course",
+            "4–6 sessions",
+            "3–4 sessions"
+          ],
+          [
+            "Best for",
+            "Early to moderate thinning",
+            "Early to moderate thinning"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "You can compare both options on our Hair PRP page.",
+        "links": [
+          {
+            "text": "Hair PRP",
+            "to": "/treatments/hair-treatment/hair-prp"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is GFC Suitable For?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Early pattern hair loss in men and women",
+          "Diffuse thinning or a widening parting",
+          "Hair fall after stress or illness, once the cause is treated",
+          "Supporting existing hair after a hair transplant"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "GFC cannot regrow hair where follicles have stopped working completely, and it may not be advised with low platelets, bleeding disorders, scalp infection or during pregnancy."
+      },
+      {
+        "type": "heading",
+        "text": "Sessions and Results"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Course",
+            "Usually 3–4 sessions, 3–4 weeks apart"
+          ],
+          [
+            "First changes",
+            "Reduced shedding within a few weeks"
+          ],
+          [
+            "Visible density",
+            "Gradual improvement over 3–6 months"
+          ],
+          [
+            "Maintenance",
+            "A session every few months, as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Happens During a Session?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A small blood sample is taken",
+          "The sample is processed to prepare the growth factor concentrate",
+          "The scalp is numbed for comfort",
+          "GFC is injected into thinning areas with fine needles",
+          "You can usually return to work the same day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Lucknow Choose VAMA for GFC Hair Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lucknow's mix of students, government offices and growing corporate hubs, along with long, hot summers and dry winters, shapes the concerns we see most often at our Lucknow clinic. Our doctors plan GFC hair treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Lucknow Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Lucknow is at Patrakarpuram, Vinay Khand 3, Gomti Nagar, and patients visit us from Gomti Nagar, Gomti Nagar Extension, Indira Nagar, Vibhuti Khand, Hazratganj, Aliganj, Chinhat and Faizabad Road; our Ashiyana clinic serves south Lucknow. You can find directions and timings on our Lucknow clinic page.",
+        "links": [
+          {
+            "text": "Lucknow clinic page",
+            "to": "/vamaclinics-in-lucknow"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are considering surgery for advanced hair loss, read our guide to hair transplant in Lucknow.",
+        "links": [
+          {
+            "text": "hair transplant in Lucknow",
+            "to": "/hair-transplant-in-lucknow"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get GFC hair treatment in Lucknow?",
+            "a": "VAMA Clinics Lucknow offers GFC hair treatment at Patrakarpuram, Vinay Khand 3, Gomti Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does GFC hair treatment cost in Lucknow?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is GFC better than PRP?",
+            "a": "Both use your own blood. GFC concentrates activated growth factors and usually needs fewer sessions, but the right choice depends on your hair loss and your doctor's assessment."
+          },
+          {
+            "q": "Is GFC painful?",
+            "a": "The scalp is numbed, so most people feel only mild discomfort."
+          },
+          {
+            "q": "How long do GFC results last?",
+            "a": "Results depend on the cause of hair loss. Most people need maintenance sessions every few months."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "gfc-hair-treatment-in-kanpur",
+    "path": "/gfc-hair-treatment-in-kanpur",
+    "service": "gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "category": "hair",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "city": "Kanpur",
+    "citySlug": "kanpur",
+    "seoTitle": "GFC Hair Treatment in Kanpur | VAMA Clinics",
+    "metaDescription": "GFC hair treatment in Kanpur for hair fall and thinning. Sessions, results timeline and doctor-led care at VAMA Clinics Kanpur.",
+    "keywords": [
+      "GFC hair treatment in Kanpur",
+      "GFC treatment for hair in Kanpur",
+      "GFC hair treatment cost in Kanpur",
+      "GFC hair treatment near me",
+      "VAMA Clinics Kanpur"
+    ],
+    "h1": "GFC Hair Treatment in Kanpur",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "GFC is one of the hair treatments people in Kanpur ask us about most, especially those who notice more hair fall, a thinner crown or a receding hairline in their twenties and thirties."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Kanpur, every GFC hair treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our GFC Hair Treatment page.",
+        "links": [
+          {
+            "text": "GFC Hair Treatment page",
+            "to": "/treatments/hair-treatment/gfc-hair-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is GFC Hair Treatment?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Growth Factor Concentrate (GFC) is prepared from a small sample of your own blood. The platelets are activated during processing so that their growth factors are released and concentrated, and this concentrate is then injected into thinning areas of the scalp to support weak hair follicles."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "",
+          "Hair PRP",
+          "GFC"
+        ],
+        "rows": [
+          [
+            "Source",
+            "Your own blood",
+            "Your own blood"
+          ],
+          [
+            "What is injected",
+            "Platelet-rich plasma",
+            "Activated, concentrated growth factors"
+          ],
+          [
+            "Usual course",
+            "4–6 sessions",
+            "3–4 sessions"
+          ],
+          [
+            "Best for",
+            "Early to moderate thinning",
+            "Early to moderate thinning"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "You can compare both options on our Hair PRP page.",
+        "links": [
+          {
+            "text": "Hair PRP",
+            "to": "/treatments/hair-treatment/hair-prp"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who Is GFC Suitable For?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Early pattern hair loss in men and women",
+          "Diffuse thinning or a widening parting",
+          "Hair fall after stress or illness, once the cause is treated",
+          "Supporting existing hair after a hair transplant"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "GFC cannot regrow hair where follicles have stopped working completely, and it may not be advised with low platelets, bleeding disorders, scalp infection or during pregnancy."
+      },
+      {
+        "type": "heading",
+        "text": "Sessions and Results"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Course",
+            "Usually 3–4 sessions, 3–4 weeks apart"
+          ],
+          [
+            "First changes",
+            "Reduced shedding within a few weeks"
+          ],
+          [
+            "Visible density",
+            "Gradual improvement over 3–6 months"
+          ],
+          [
+            "Maintenance",
+            "A session every few months, as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Happens During a Session?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A small blood sample is taken",
+          "The sample is processed to prepare the growth factor concentrate",
+          "The scalp is numbed for comfort",
+          "GFC is injected into thinning areas with fine needles",
+          "You can usually return to work the same day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Kanpur Choose VAMA for GFC Hair Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kanpur's industrial and business life with long hours outdoors and on the road, along with hot summers and industrial pollution, shapes the concerns we see most often at our Kanpur clinic. Our doctors plan GFC hair treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Kanpur Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Kanpur is at Chandra Gupta Road, Ashok Nagar, Harsh Nagar, and patients visit us from Ashok Nagar, Harsh Nagar, Swaroop Nagar, Civil Lines, Kakadeo, Kidwai Nagar, Govind Nagar, Kalyanpur and Shyam Nagar. You can find directions and timings on our Kanpur clinic page.",
+        "links": [
+          {
+            "text": "Kanpur clinic page",
+            "to": "/vamaclinics-in-kanpur"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are considering surgery for advanced hair loss, read our guide to hair transplant in Kanpur.",
+        "links": [
+          {
+            "text": "hair transplant in Kanpur",
+            "to": "/hair-transplant-in-kanpur"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get GFC hair treatment in Kanpur?",
+            "a": "VAMA Clinics Kanpur offers GFC hair treatment at Chandra Gupta Road, Ashok Nagar, Harsh Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does GFC hair treatment cost in Kanpur?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is GFC better than PRP?",
+            "a": "Both use your own blood. GFC concentrates activated growth factors and usually needs fewer sessions, but the right choice depends on your hair loss and your doctor's assessment."
+          },
+          {
+            "q": "Is GFC painful?",
+            "a": "The scalp is numbed, so most people feel only mild discomfort."
+          },
+          {
+            "q": "How long do GFC results last?",
+            "a": "Results depend on the cause of hair loss. Most people need maintenance sessions every few months."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hydrafacial-in-lajpat-nagar",
+    "path": "/hydrafacial-in-lajpat-nagar",
+    "service": "hydrafacial",
+    "serviceName": "HydraFacial",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/hydrafacial",
+    "city": "Lajpat Nagar",
+    "citySlug": "lajpat-nagar",
+    "seoTitle": "HydraFacial in Lajpat Nagar | VAMA Clinics",
+    "metaDescription": "HydraFacial in Lajpat Nagar for deep cleansing, hydration and instant glow with no downtime. Book a session at VAMA Clinics Lajpat Nagar.",
+    "keywords": [
+      "HydraFacial in Lajpat Nagar",
+      "hydra facial in Lajpat Nagar",
+      "HydraFacial cost in Lajpat Nagar",
+      "HydraFacial near me",
+      "VAMA Clinics Lajpat Nagar"
+    ],
+    "h1": "HydraFacial in Lajpat Nagar",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Our Lajpat Nagar clinic in South Delhi sees many HydraFacial bookings before weddings, festivals and office events, from people who want clean, hydrated, glowing skin with no downtime."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Lajpat Nagar, every HydraFacial plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our HydraFacial page.",
+        "links": [
+          {
+            "text": "HydraFacial page",
+            "to": "/treatments/skin-treatment/hydrafacial"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is HydraFacial?"
+      },
+      {
+        "type": "paragraph",
+        "text": "HydraFacial is a medical-grade facial that cleanses, exfoliates, extracts impurities and infuses the skin with hydrating serums in one session, using a special vortex-suction device. It suits most skin types and has no downtime."
+      },
+      {
+        "type": "heading",
+        "text": "The Steps"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Cleanse and gentle exfoliation",
+          "Mild acid peel to loosen debris",
+          "Painless suction extraction from pores",
+          "Hydrating and antioxidant serums",
+          "Optional boosters for brightening or ageing concerns"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who It Suits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Dull or dehydrated skin",
+          "Clogged pores and blackheads",
+          "Oily and combination skin",
+          "Fine lines and early ageing",
+          "Anyone wanting a quick pre-event glow"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Often Should You Get It?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Results are visible straight away. For ongoing skin health, many people book a HydraFacial once a month. It can also be combined with treatments such as laser toning or chemical peels as part of a wider plan."
+      },
+      {
+        "type": "paragraph",
+        "text": "If oil control and pores are your main concern, also see our Carbon Laser Facial treatment.",
+        "links": [
+          {
+            "text": "Carbon Laser Facial",
+            "to": "/treatments/skin-treatment/carbon-laser-facial"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Lajpat Nagar Choose VAMA for HydraFacial"
+      },
+      {
+        "type": "paragraph",
+        "text": "South delhi's busy markets, metro travel and long working days, along with Delhi's intense summers and smoggy winters, shapes the concerns we see most often at our Lajpat Nagar clinic. Our doctors plan HydraFacial around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Lajpat Nagar Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Lajpat Nagar is at M-11, Vinoba Puri, Lajpat Nagar II, and patients visit us from Lajpat Nagar, Defence Colony, South Extension, Jangpura, Kalkaji, Greater Kailash, East of Kailash, Okhla and Nizamuddin. You can find directions and timings on our Lajpat Nagar clinic page.",
+        "links": [
+          {
+            "text": "Lajpat Nagar clinic page",
+            "to": "/vamaclinics-in-lajpat-nagar"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get HydraFacial in Lajpat Nagar?",
+            "a": "VAMA Clinics Lajpat Nagar offers HydraFacial at M-11, Vinoba Puri, Lajpat Nagar II. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does HydraFacial cost in Lajpat Nagar?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is HydraFacial suitable for sensitive skin?",
+            "a": "Usually yes. Your therapist can adjust the steps and serums for sensitive skin."
+          },
+          {
+            "q": "How long does a HydraFacial take?",
+            "a": "About 45–60 minutes, depending on the boosters added."
+          },
+          {
+            "q": "Can I wear makeup after HydraFacial?",
+            "a": "It is best to wait until the next day so the skin can absorb the serums."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hydrafacial-in-lucknow",
+    "path": "/hydrafacial-in-lucknow",
+    "service": "hydrafacial",
+    "serviceName": "HydraFacial",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/hydrafacial",
+    "city": "Lucknow",
+    "citySlug": "lucknow",
+    "seoTitle": "HydraFacial in Lucknow | VAMA Clinics",
+    "metaDescription": "HydraFacial in Lucknow for deep cleansing, hydration and instant glow with no downtime. Book a session at VAMA Clinics Lucknow.",
+    "keywords": [
+      "HydraFacial in Lucknow",
+      "hydra facial in Lucknow",
+      "HydraFacial cost in Lucknow",
+      "HydraFacial near me",
+      "VAMA Clinics Lucknow"
+    ],
+    "h1": "HydraFacial in Lucknow",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "HydraFacial is a popular choice at our Lucknow clinic for dull, dehydrated or congested skin, and as a quick glow treatment before weddings and functions."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Lucknow, every HydraFacial plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our HydraFacial page.",
+        "links": [
+          {
+            "text": "HydraFacial page",
+            "to": "/treatments/skin-treatment/hydrafacial"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is HydraFacial?"
+      },
+      {
+        "type": "paragraph",
+        "text": "HydraFacial is a medical-grade facial that cleanses, exfoliates, extracts impurities and infuses the skin with hydrating serums in one session, using a special vortex-suction device. It suits most skin types and has no downtime."
+      },
+      {
+        "type": "heading",
+        "text": "The Steps"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Cleanse and gentle exfoliation",
+          "Mild acid peel to loosen debris",
+          "Painless suction extraction from pores",
+          "Hydrating and antioxidant serums",
+          "Optional boosters for brightening or ageing concerns"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who It Suits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Dull or dehydrated skin",
+          "Clogged pores and blackheads",
+          "Oily and combination skin",
+          "Fine lines and early ageing",
+          "Anyone wanting a quick pre-event glow"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Often Should You Get It?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Results are visible straight away. For ongoing skin health, many people book a HydraFacial once a month. It can also be combined with treatments such as laser toning or chemical peels as part of a wider plan."
+      },
+      {
+        "type": "paragraph",
+        "text": "If oil control and pores are your main concern, also see our Carbon Laser Facial treatment.",
+        "links": [
+          {
+            "text": "Carbon Laser Facial",
+            "to": "/treatments/skin-treatment/carbon-laser-facial"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Lucknow Choose VAMA for HydraFacial"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lucknow's mix of students, government offices and growing corporate hubs, along with long, hot summers and dry winters, shapes the concerns we see most often at our Lucknow clinic. Our doctors plan HydraFacial around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Lucknow Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Lucknow is at Patrakarpuram, Vinay Khand 3, Gomti Nagar, and patients visit us from Gomti Nagar, Gomti Nagar Extension, Indira Nagar, Vibhuti Khand, Hazratganj, Aliganj, Chinhat and Faizabad Road; our Ashiyana clinic serves south Lucknow. You can find directions and timings on our Lucknow clinic page.",
+        "links": [
+          {
+            "text": "Lucknow clinic page",
+            "to": "/vamaclinics-in-lucknow"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get HydraFacial in Lucknow?",
+            "a": "VAMA Clinics Lucknow offers HydraFacial at Patrakarpuram, Vinay Khand 3, Gomti Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does HydraFacial cost in Lucknow?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is HydraFacial suitable for sensitive skin?",
+            "a": "Usually yes. Your therapist can adjust the steps and serums for sensitive skin."
+          },
+          {
+            "q": "How long does a HydraFacial take?",
+            "a": "About 45–60 minutes, depending on the boosters added."
+          },
+          {
+            "q": "Can I wear makeup after HydraFacial?",
+            "a": "It is best to wait until the next day so the skin can absorb the serums."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "acne-treatment-in-indirapuram",
+    "path": "/acne-treatment-in-indirapuram",
+    "service": "acne-treatment",
+    "serviceName": "Acne Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "city": "Indirapuram",
+    "citySlug": "indirapuram",
+    "seoTitle": "Acne Treatment in Indirapuram | VAMA Clinics",
+    "metaDescription": "Acne treatment in Indirapuram with prescription care, medical peels and carbon facials, plus a plan to prevent marks. VAMA Clinics Indirapuram.",
+    "keywords": [
+      "acne treatment in Indirapuram",
+      "pimple treatment in Indirapuram",
+      "acne doctor in Indirapuram",
+      "acne treatment near me",
+      "VAMA Clinics Indirapuram"
+    ],
+    "h1": "Acne Treatment in Indirapuram",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Acne is one of the most common concerns at our Indirapuram head office, from teenagers with oily skin to working adults with hormonal breakouts along the jawline."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Indirapuram, every acne treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Acne Scar Treatment page.",
+        "links": [
+          {
+            "text": "Acne Scar Treatment page",
+            "to": "/treatments/skin-treatment/acne-scar-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Acne Needs Proper Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Acne happens when pores get blocked with oil and dead skin, and bacteria and inflammation follow. Treating it early matters, because active pimples can leave dark marks (PIH) and permanent scars, especially on Indian skin."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Excess oil production",
+          "Hormonal changes, including PCOS in women",
+          "Heat, sweat and humidity",
+          "Heavy or pore-clogging products",
+          "Stress, poor sleep and some foods in some people",
+          "Picking or squeezing pimples"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment Options"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "How it helps"
+        ],
+        "rows": [
+          [
+            "Prescription creams and medicines",
+            "Reduce oil, bacteria and inflammation"
+          ],
+          [
+            "Medical peels",
+            "Unclog pores and fade post-acne marks"
+          ],
+          [
+            "Carbon laser facial",
+            "Helps oily skin and open pores"
+          ],
+          [
+            "Hormonal check",
+            "When acne points to PCOS or other hormonal causes"
+          ],
+          [
+            "Skincare plan",
+            "Gentle cleanser, non-comedogenic moisturiser and sunscreen"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Once breakouts are under control, marks and scars can be treated. See acne scar treatment in Indirapuram for scar options.",
+        "links": [
+          {
+            "text": "acne scar treatment in Indirapuram",
+            "to": "/acne-scar-treatment-in-indirapuram"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Expect"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most acne plans take 6 to 12 weeks to show clear improvement. Your doctor will review your skin at follow-ups and adjust the plan. Avoid starting strong medicines without a prescription, because some need monitoring."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Indirapuram Choose VAMA for Acne Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Busy family life in ghaziabad's high-rise societies and daily travel to delhi and noida, along with strong summer sun and heavy winter pollution, shapes the concerns we see most often at our Indirapuram clinic. Our doctors plan acne treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Indirapuram Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Indirapuram is at Rajhans Plaza, Kala Pathar Road, opposite Aditya Mall, and patients visit us from Indirapuram, Vaishali, Vasundhara, Kaushambi, Shipra Suncity, Niti Khand, Shakti Khand, Crossings Republik and Raj Nagar Extension. You can find directions and timings on our Indirapuram clinic page.",
+        "links": [
+          {
+            "text": "Indirapuram clinic page",
+            "to": "/vamaclinics-in-indirapuram"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get acne treatment in Indirapuram?",
+            "a": "VAMA Clinics Indirapuram offers acne treatment at Rajhans Plaza, Kala Pathar Road, opposite Aditya Mall. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does acne treatment cost in Indirapuram?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "How long does acne treatment take?",
+            "a": "Most people see a clear improvement in 6 to 12 weeks. Severe or hormonal acne may take longer."
+          },
+          {
+            "q": "Will my acne come back?",
+            "a": "Acne can flare again with hormones, stress or the wrong products. A maintenance routine and follow-ups help keep it under control."
+          },
+          {
+            "q": "Can acne marks be removed?",
+            "a": "Yes. Dark marks usually fade with peels and skincare, and deeper scars can be treated once breakouts settle."
+          }
+        ]
+      }
+    ]
   }
 ];
 

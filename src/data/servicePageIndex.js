@@ -494,5 +494,50 @@ export const servicePageIndex = [
     "serviceName": "Acne Treatment",
     "city": "Kanpur",
     "citySlug": "kanpur"
+  },
+  {
+    "slug": "gfc-hair-treatment-in-lucknow",
+    "path": "/gfc-hair-treatment-in-lucknow",
+    "service": "gfc-hair-treatment",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "city": "Lucknow",
+    "citySlug": "lucknow"
+  },
+  {
+    "slug": "gfc-hair-treatment-in-kanpur",
+    "path": "/gfc-hair-treatment-in-kanpur",
+    "service": "gfc-hair-treatment",
+    "servicePath": "/treatments/hair-treatment/gfc-hair-treatment",
+    "serviceName": "GFC Hair Treatment",
+    "city": "Kanpur",
+    "citySlug": "kanpur"
+  },
+  {
+    "slug": "hydrafacial-in-lajpat-nagar",
+    "path": "/hydrafacial-in-lajpat-nagar",
+    "service": "hydrafacial",
+    "servicePath": "/treatments/skin-treatment/hydrafacial",
+    "serviceName": "HydraFacial",
+    "city": "Lajpat Nagar",
+    "citySlug": "lajpat-nagar"
+  },
+  {
+    "slug": "hydrafacial-in-lucknow",
+    "path": "/hydrafacial-in-lucknow",
+    "service": "hydrafacial",
+    "servicePath": "/treatments/skin-treatment/hydrafacial",
+    "serviceName": "HydraFacial",
+    "city": "Lucknow",
+    "citySlug": "lucknow"
+  },
+  {
+    "slug": "acne-treatment-in-indirapuram",
+    "path": "/acne-treatment-in-indirapuram",
+    "service": "acne-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "serviceName": "Acne Treatment",
+    "city": "Indirapuram",
+    "citySlug": "indirapuram"
   }
 ];
