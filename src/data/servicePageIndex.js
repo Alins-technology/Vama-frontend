@@ -539,5 +539,50 @@ export const servicePageIndex = [
     "serviceName": "Acne Treatment",
     "city": "Indirapuram",
     "citySlug": "indirapuram"
+  },
+  {
+    "slug": "melasma-treatment-in-indirapuram",
+    "path": "/melasma-treatment-in-indirapuram",
+    "service": "melasma-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "serviceName": "Melasma Treatment",
+    "city": "Indirapuram",
+    "citySlug": "indirapuram"
+  },
+  {
+    "slug": "melasma-treatment-in-lajpat-nagar",
+    "path": "/melasma-treatment-in-lajpat-nagar",
+    "service": "melasma-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "serviceName": "Melasma Treatment",
+    "city": "Lajpat Nagar",
+    "citySlug": "lajpat-nagar"
+  },
+  {
+    "slug": "acne-treatment-in-lajpat-nagar",
+    "path": "/acne-treatment-in-lajpat-nagar",
+    "service": "acne-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "serviceName": "Acne Treatment",
+    "city": "Lajpat Nagar",
+    "citySlug": "lajpat-nagar"
+  },
+  {
+    "slug": "acne-treatment-in-lucknow",
+    "path": "/acne-treatment-in-lucknow",
+    "service": "acne-treatment",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "serviceName": "Acne Treatment",
+    "city": "Lucknow",
+    "citySlug": "lucknow"
+  },
+  {
+    "slug": "hydrafacial-in-kanpur",
+    "path": "/hydrafacial-in-kanpur",
+    "service": "hydrafacial",
+    "servicePath": "/treatments/skin-treatment/hydrafacial",
+    "serviceName": "HydraFacial",
+    "city": "Kanpur",
+    "citySlug": "kanpur"
   }
 ];

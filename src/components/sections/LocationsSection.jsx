@@ -1,4 +1,5 @@
-import { MapPin, Phone, Mail, Star } from "lucide-react";
+import { Link } from "react-router-dom";
+import { MapPin, Phone, Mail, Star, ArrowRight } from "lucide-react";
 import { m as motion } from "framer-motion";
 import Reveal from "../ui/Reveal";
 import SectionHeading from "../ui/SectionHeading";
@@ -36,7 +37,13 @@ export default function LocationsSection() {
                   <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-light text-brand transition-colors duration-300 group-hover:bg-brand group-hover:text-ivory">
                     <MapPin className="h-5 w-5" />
                   </span>
-                  <h3 className="font-display text-lg text-ink">{loc.label}</h3>
+                  <h3 className="font-display text-lg text-ink">
+                    {loc.pagePath ? (
+                      <Link to={loc.pagePath} className="transition-colors hover:text-brand">{loc.label}</Link>
+                    ) : (
+                      loc.label
+                    )}
+                  </h3>
                 </div>
 
                 <p className="mt-4 flex-1 text-sm leading-relaxed text-ink-soft">
@@ -62,6 +69,14 @@ export default function LocationsSection() {
                       <Mail className="h-3.5 w-3.5 text-brand" />
                       {loc.email}
                     </a>
+                  )}
+                  {loc.pagePath && (
+                    <Link
+                      to={loc.pagePath}
+                      className="flex items-center gap-1.5 pt-1 text-sm font-semibold text-brand transition-colors hover:text-brand-dark"
+                    >
+                      View clinic details <ArrowRight className="h-3.5 w-3.5" />
+                    </Link>
                   )}
                 </div>
               </motion.div>

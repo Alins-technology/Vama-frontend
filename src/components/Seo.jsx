@@ -62,7 +62,7 @@ function setCanonical(href) {
  * `titleOverride`, when given, is used verbatim as the <title> (no auto
  * "| SITE_NAME" suffix appended) — for pages with an SEO-provided full title.
  */
-export default function Seo({ title, description, keywords, titleOverride, canonical, noCanonical }) {
+export default function Seo({ title, description, keywords, titleOverride, canonical, noCanonical, noIndex }) {
   const { pathname } = useLocation();
   const serverHead = useContext(HeadContext);
 
@@ -85,6 +85,7 @@ export default function Seo({ title, description, keywords, titleOverride, canon
     serverHead.description = pageDescription;
     serverHead.keywords = pageKeywords;
     serverHead.canonical = pageCanonical;
+    serverHead.robots = noIndex ? "noindex, follow" : null;
   }
 
   useEffect(() => {
@@ -94,7 +95,10 @@ export default function Seo({ title, description, keywords, titleOverride, canon
     setMetaByProperty("og:title", pageTitle);
     setMetaByProperty("og:description", pageDescription);
     setCanonical(pageCanonical);
-  }, [pageTitle, pageDescription, pageKeywords, pageCanonical]);
+    const robots = document.querySelector('meta[name="robots"]');
+    if (noIndex) setMetaByName("robots", "noindex, follow");
+    else if (robots) robots.remove();
+  }, [pageTitle, pageDescription, pageKeywords, pageCanonical, noIndex]);
 
   return null;
 }

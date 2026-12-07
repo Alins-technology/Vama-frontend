@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { FacebookIcon, InstagramIcon } from "../ui/SocialIcons";
-import { primaryEmail, primaryPhone } from "../../data/locations";
+import { locations, primaryEmail, primaryPhone } from "../../data/locations";
 import { treatmentsByCategory } from "../../data/treatmentIndex";
 import { hairTransplantPages } from "../../data/hairTransplantPages";
 import vamaIcon from "../../assets/vamalogo-icon.webp";
@@ -82,6 +82,22 @@ export default function Footer() {
           <a href="/#our-team">Our Team</a>
           <Link to="/contact-us">Contact Us</Link>
         </FooterCol>
+      </div>
+
+      <div className="border-t border-ivory/10">
+        <div className="container-page flex flex-wrap items-center gap-x-2 gap-y-2 py-5 text-xs text-ivory/50">
+          <span className="font-semibold uppercase tracking-[0.14em] text-ivory/70">Our Clinics:</span>
+          {locations
+            .filter((l) => l.pagePath)
+            .map((l, i, arr) => (
+              <span key={l.pagePath} className="flex items-center gap-2">
+                <Link to={l.pagePath} className="transition-colors hover:text-gold-light">
+                  {l.label.replace(/ Clinic.*$/, "")}
+                </Link>
+                {i < arr.length - 1 && <span className="text-ivory/20">·</span>}
+              </span>
+            ))}
+        </div>
       </div>
 
       <div className="border-t border-ivory/10">

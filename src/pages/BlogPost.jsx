@@ -7,12 +7,31 @@ import ArticleBlocks from "../components/ui/ArticleBlocks";
 import AppointmentCTA from "../components/sections/AppointmentCTA";
 import { blogPosts } from "../data/content";
 
+const STOP = new Set(["the", "and", "for", "you", "your", "what", "how", "why", "does", "can", "with", "are", "after", "when", "which", "best", "need", "this", "that", "from", "into", "is", "a", "an", "of", "to", "in", "on", "or", "it", "do", "vs", "guide", "should", "really", "about"]);
+const words = (t) => new Set(t.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w)));
+
+// Related posts: same category first, ranked by shared title words, so older
+// posts also get linked (not just the three newest).
+function relatedPosts(post, n) {
+  const mine = words(post.title);
+  return blogPosts
+    .filter((p) => p.slug !== post.slug)
+    .map((p, i) => {
+      let shared = 0;
+      for (const w of words(p.title)) if (mine.has(w)) shared++;
+      return { p, score: shared * 2 + (p.category === post.category ? 3 : 0), i };
+    })
+    .sort((a, b) => b.score - a.score || a.i - b.i)
+    .slice(0, n)
+    .map((x) => x.p);
+}
+
 export default function BlogPost() {
   const { slug } = useParams();
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return <Navigate to="/blog" replace />;
 
-  const others = blogPosts.filter((p) => p.slug !== slug).slice(0, 3);
+  const others = relatedPosts(post, 3);
 
   return (
     <>
@@ -94,7 +113,7 @@ export default function BlogPost() {
 
       <section className="bg-panel py-16 md:py-20">
         <div className="container-page">
-          <h3 className="font-display text-2xl text-ink">More from the blog</h3>
+          <h3 className="font-display text-2xl text-ink">Related articles</h3>
           <div className="mt-8 grid gap-5 sm:grid-cols-3">
             {others.map((p) => (
               <Link

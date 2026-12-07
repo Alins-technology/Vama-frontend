@@ -41,6 +41,7 @@ export default function ThankYou() {
     <>
       <Seo
         noCanonical
+        noIndex
         title="Thank You"
         description="Thanks for reaching out to VAMA Advanced Hair & Skin Clinic. Your enquiry has been received."
       />

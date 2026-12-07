@@ -72,6 +72,7 @@ for (const route of [...routes].sort()) {
     if (head.title) page = page.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(head.title)}</title>`);
     page = setMeta(page, "name", "description", head.description);
     page = setMeta(page, "name", "keywords", head.keywords);
+    page = setMeta(page, "name", "robots", head.robots);
     page = setMeta(page, "property", "og:title", head.title);
     page = setMeta(page, "property", "og:description", head.description);
     if (head.canonical) {

@@ -10854,6 +10854,842 @@ export const servicePages = [
         ]
       }
     ]
+  },
+  {
+    "slug": "melasma-treatment-in-indirapuram",
+    "path": "/melasma-treatment-in-indirapuram",
+    "service": "melasma-treatment",
+    "serviceName": "Melasma Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "city": "Indirapuram",
+    "citySlug": "indirapuram",
+    "seoTitle": "Melasma Treatment in Indirapuram | VAMA Clinics",
+    "metaDescription": "Melasma treatment in Indirapuram with sunscreen plans, depigmenting peels and gentle laser toning. Doctor-led care at VAMA Clinics Indirapuram.",
+    "keywords": [
+      "melasma treatment in Indirapuram",
+      "melasma doctor in Indirapuram",
+      "PIH treatment in Indirapuram",
+      "melasma treatment near me",
+      "VAMA Clinics Indirapuram"
+    ],
+    "h1": "Melasma Treatment in Indirapuram",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Melasma is one of the most common pigmentation concerns at our Indirapuram head office, especially among women who notice brown patches on the cheeks and forehead that darken every summer."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Indirapuram, every melasma treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Pigmentation Treatment page.",
+        "links": [
+          {
+            "text": "Pigmentation Treatment page",
+            "to": "/treatments/skin-treatment/pigmentation-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Melasma?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Melasma is a type of pigmentation that shows up as brown or grey-brown patches, usually on the cheeks, forehead, nose bridge and upper lip. It is more common in women and in medium to darker Indian skin tones. It is not harmful, but it can be stubborn and tends to return when it is not managed."
+      },
+      {
+        "type": "heading",
+        "text": "What Triggers Melasma?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Sun exposure and heat",
+          "Hormonal changes, such as pregnancy or hormonal pills",
+          "Family history",
+          "Some skincare or cosmetic products that irritate the skin",
+          "Stress and thyroid problems in some people"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How We Treat Melasma"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Step",
+          "What it involves"
+        ],
+        "rows": [
+          [
+            "Diagnosis",
+            "Checking the type and depth of melasma, often with a magnifying skin assessment"
+          ],
+          [
+            "Daily skincare",
+            "Broad-spectrum sunscreen and prescribed depigmenting creams"
+          ],
+          [
+            "Peels",
+            "Gentle or depigmenting peels chosen for your skin"
+          ],
+          [
+            "Laser toning",
+            "Low-energy laser in selected cases, as part of a careful plan"
+          ],
+          [
+            "Oral medicines",
+            "Only if your doctor finds them suitable for you"
+          ],
+          [
+            "Maintenance",
+            "Sun protection and follow-ups to keep it under control"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Melasma is controlled rather than cured, so the aim is to lighten the patches and keep them from coming back. Harsh home bleaching creams and strong treatments can make it worse, which is why a doctor-led plan matters. For other dark spots, see pigmentation treatment in Indirapuram.",
+        "links": [
+          {
+            "text": "pigmentation treatment in Indirapuram",
+            "to": "/pigmentation-treatment-in-indirapuram"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Melasma vs PIH"
+      },
+      {
+        "type": "paragraph",
+        "text": "Post-inflammatory hyperpigmentation (PIH) is different. It is the dark mark left behind after acne, a rash, a burn or an injury, and it usually fades faster than melasma with the right care. Many patients have both, so your doctor will tell you which one you have before choosing treatment."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Indirapuram Choose VAMA for Melasma Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Busy family life in ghaziabad's high-rise societies and daily travel to delhi and noida, along with strong summer sun and heavy winter pollution, shapes the concerns we see most often at our Indirapuram clinic. Our doctors plan melasma treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Indirapuram Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Indirapuram is at Rajhans Plaza, Kala Pathar Road, opposite Aditya Mall, and patients visit us from Indirapuram, Vaishali, Vasundhara, Kaushambi, Shipra Suncity, Niti Khand, Shakti Khand, Crossings Republik and Raj Nagar Extension. You can find directions and timings on our Indirapuram clinic page.",
+        "links": [
+          {
+            "text": "Indirapuram clinic page",
+            "to": "/vamaclinics-in-indirapuram"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get melasma treatment in Indirapuram?",
+            "a": "VAMA Clinics Indirapuram offers melasma treatment at Rajhans Plaza, Kala Pathar Road, opposite Aditya Mall. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does melasma treatment cost in Indirapuram?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Can melasma be removed permanently?",
+            "a": "Melasma can be lightened a lot, but it can return with sun exposure or hormonal changes. Daily sunscreen and maintenance care help keep it under control."
+          },
+          {
+            "q": "How long does melasma treatment take?",
+            "a": "Most people see lighter patches over 2 to 3 months. Deeper melasma takes longer and needs regular follow-ups."
+          },
+          {
+            "q": "Is laser good for melasma?",
+            "a": "Only in selected cases and at gentle settings. Strong laser can make melasma darker, so your doctor decides after assessing your skin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "melasma-treatment-in-lajpat-nagar",
+    "path": "/melasma-treatment-in-lajpat-nagar",
+    "service": "melasma-treatment",
+    "serviceName": "Melasma Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "city": "Lajpat Nagar",
+    "citySlug": "lajpat-nagar",
+    "seoTitle": "Melasma Treatment in Lajpat Nagar | VAMA Clinics",
+    "metaDescription": "Melasma treatment in Lajpat Nagar with sunscreen plans, depigmenting peels and gentle laser toning. Doctor-led care at VAMA Clinics Lajpat Nagar.",
+    "keywords": [
+      "melasma treatment in Lajpat Nagar",
+      "melasma doctor in Lajpat Nagar",
+      "PIH treatment in Lajpat Nagar",
+      "melasma treatment near me",
+      "VAMA Clinics Lajpat Nagar"
+    ],
+    "h1": "Melasma Treatment in Lajpat Nagar",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "At our Lajpat Nagar clinic in South Delhi, we see many working women with melasma that gets worse with daily commuting, screen time and Delhi's long, harsh summers."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Lajpat Nagar, every melasma treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Pigmentation Treatment page.",
+        "links": [
+          {
+            "text": "Pigmentation Treatment page",
+            "to": "/treatments/skin-treatment/pigmentation-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Melasma?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Melasma is a type of pigmentation that shows up as brown or grey-brown patches, usually on the cheeks, forehead, nose bridge and upper lip. It is more common in women and in medium to darker Indian skin tones. It is not harmful, but it can be stubborn and tends to return when it is not managed."
+      },
+      {
+        "type": "heading",
+        "text": "What Triggers Melasma?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Sun exposure and heat",
+          "Hormonal changes, such as pregnancy or hormonal pills",
+          "Family history",
+          "Some skincare or cosmetic products that irritate the skin",
+          "Stress and thyroid problems in some people"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How We Treat Melasma"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Step",
+          "What it involves"
+        ],
+        "rows": [
+          [
+            "Diagnosis",
+            "Checking the type and depth of melasma, often with a magnifying skin assessment"
+          ],
+          [
+            "Daily skincare",
+            "Broad-spectrum sunscreen and prescribed depigmenting creams"
+          ],
+          [
+            "Peels",
+            "Gentle or depigmenting peels chosen for your skin"
+          ],
+          [
+            "Laser toning",
+            "Low-energy laser in selected cases, as part of a careful plan"
+          ],
+          [
+            "Oral medicines",
+            "Only if your doctor finds them suitable for you"
+          ],
+          [
+            "Maintenance",
+            "Sun protection and follow-ups to keep it under control"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Melasma is controlled rather than cured, so the aim is to lighten the patches and keep them from coming back. Harsh home bleaching creams and strong treatments can make it worse, which is why a doctor-led plan matters. For other dark spots, see pigmentation treatment in Lajpat Nagar.",
+        "links": [
+          {
+            "text": "pigmentation treatment in Lajpat Nagar",
+            "to": "/pigmentation-treatment-in-lajpat-nagar"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Melasma vs PIH"
+      },
+      {
+        "type": "paragraph",
+        "text": "Post-inflammatory hyperpigmentation (PIH) is different. It is the dark mark left behind after acne, a rash, a burn or an injury, and it usually fades faster than melasma with the right care. Many patients have both, so your doctor will tell you which one you have before choosing treatment."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Lajpat Nagar Choose VAMA for Melasma Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "South delhi's busy markets, metro travel and long working days, along with Delhi's intense summers and smoggy winters, shapes the concerns we see most often at our Lajpat Nagar clinic. Our doctors plan melasma treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Lajpat Nagar Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Lajpat Nagar is at M-11, Vinoba Puri, Lajpat Nagar II, and patients visit us from Lajpat Nagar, Defence Colony, South Extension, Jangpura, Kalkaji, Greater Kailash, East of Kailash, Okhla and Nizamuddin. You can find directions and timings on our Lajpat Nagar clinic page.",
+        "links": [
+          {
+            "text": "Lajpat Nagar clinic page",
+            "to": "/vamaclinics-in-lajpat-nagar"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get melasma treatment in Lajpat Nagar?",
+            "a": "VAMA Clinics Lajpat Nagar offers melasma treatment at M-11, Vinoba Puri, Lajpat Nagar II. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does melasma treatment cost in Lajpat Nagar?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Can melasma be removed permanently?",
+            "a": "Melasma can be lightened a lot, but it can return with sun exposure or hormonal changes. Daily sunscreen and maintenance care help keep it under control."
+          },
+          {
+            "q": "How long does melasma treatment take?",
+            "a": "Most people see lighter patches over 2 to 3 months. Deeper melasma takes longer and needs regular follow-ups."
+          },
+          {
+            "q": "Is laser good for melasma?",
+            "a": "Only in selected cases and at gentle settings. Strong laser can make melasma darker, so your doctor decides after assessing your skin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "acne-treatment-in-lajpat-nagar",
+    "path": "/acne-treatment-in-lajpat-nagar",
+    "service": "acne-treatment",
+    "serviceName": "Acne Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "city": "Lajpat Nagar",
+    "citySlug": "lajpat-nagar",
+    "seoTitle": "Acne Treatment in Lajpat Nagar | VAMA Clinics",
+    "metaDescription": "Acne treatment in Lajpat Nagar with prescription care, medical peels and carbon facials, plus a plan to prevent marks. VAMA Clinics Lajpat Nagar.",
+    "keywords": [
+      "acne treatment in Lajpat Nagar",
+      "pimple treatment in Lajpat Nagar",
+      "acne doctor in Lajpat Nagar",
+      "acne treatment near me",
+      "VAMA Clinics Lajpat Nagar"
+    ],
+    "h1": "Acne Treatment in Lajpat Nagar",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Acne is one of the top reasons people visit our Lajpat Nagar clinic, from college students with oily skin to working adults with stress-related and hormonal breakouts."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Lajpat Nagar, every acne treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Acne Scar Treatment page.",
+        "links": [
+          {
+            "text": "Acne Scar Treatment page",
+            "to": "/treatments/skin-treatment/acne-scar-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Acne Needs Proper Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Acne happens when pores get blocked with oil and dead skin, and bacteria and inflammation follow. Treating it early matters, because active pimples can leave dark marks (PIH) and permanent scars, especially on Indian skin."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Excess oil production",
+          "Hormonal changes, including PCOS in women",
+          "Heat, sweat and humidity",
+          "Heavy or pore-clogging products",
+          "Stress, poor sleep and some foods in some people",
+          "Picking or squeezing pimples"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment Options"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "How it helps"
+        ],
+        "rows": [
+          [
+            "Prescription creams and medicines",
+            "Reduce oil, bacteria and inflammation"
+          ],
+          [
+            "Medical peels",
+            "Unclog pores and fade post-acne marks"
+          ],
+          [
+            "Carbon laser facial",
+            "Helps oily skin and open pores"
+          ],
+          [
+            "Hormonal check",
+            "When acne points to PCOS or other hormonal causes"
+          ],
+          [
+            "Skincare plan",
+            "Gentle cleanser, non-comedogenic moisturiser and sunscreen"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Once breakouts are under control, marks and scars can be treated. See acne scar treatment in Lajpat Nagar for scar options.",
+        "links": [
+          {
+            "text": "acne scar treatment in Lajpat Nagar",
+            "to": "/acne-scar-treatment-in-lajpat-nagar"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Expect"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most acne plans take 6 to 12 weeks to show clear improvement. Your doctor will review your skin at follow-ups and adjust the plan. Avoid starting strong medicines without a prescription, because some need monitoring."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Lajpat Nagar Choose VAMA for Acne Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "South delhi's busy markets, metro travel and long working days, along with Delhi's intense summers and smoggy winters, shapes the concerns we see most often at our Lajpat Nagar clinic. Our doctors plan acne treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Lajpat Nagar Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Lajpat Nagar is at M-11, Vinoba Puri, Lajpat Nagar II, and patients visit us from Lajpat Nagar, Defence Colony, South Extension, Jangpura, Kalkaji, Greater Kailash, East of Kailash, Okhla and Nizamuddin. You can find directions and timings on our Lajpat Nagar clinic page.",
+        "links": [
+          {
+            "text": "Lajpat Nagar clinic page",
+            "to": "/vamaclinics-in-lajpat-nagar"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get acne treatment in Lajpat Nagar?",
+            "a": "VAMA Clinics Lajpat Nagar offers acne treatment at M-11, Vinoba Puri, Lajpat Nagar II. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does acne treatment cost in Lajpat Nagar?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "How long does acne treatment take?",
+            "a": "Most people see a clear improvement in 6 to 12 weeks. Severe or hormonal acne may take longer."
+          },
+          {
+            "q": "Will my acne come back?",
+            "a": "Acne can flare again with hormones, stress or the wrong products. A maintenance routine and follow-ups help keep it under control."
+          },
+          {
+            "q": "Can acne marks be removed?",
+            "a": "Yes. Dark marks usually fade with peels and skincare, and deeper scars can be treated once breakouts settle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "acne-treatment-in-lucknow",
+    "path": "/acne-treatment-in-lucknow",
+    "service": "acne-treatment",
+    "serviceName": "Acne Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/acne-scar-treatment",
+    "city": "Lucknow",
+    "citySlug": "lucknow",
+    "seoTitle": "Acne Treatment in Lucknow | VAMA Clinics",
+    "metaDescription": "Acne treatment in Lucknow with prescription care, medical peels and carbon facials, plus a plan to prevent marks. VAMA Clinics Lucknow.",
+    "keywords": [
+      "acne treatment in Lucknow",
+      "pimple treatment in Lucknow",
+      "acne doctor in Lucknow",
+      "acne treatment near me",
+      "VAMA Clinics Lucknow"
+    ],
+    "h1": "Acne Treatment in Lucknow",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "At our Lucknow clinic, acne is a year-round concern, with breakouts often getting worse in the humid monsoon months and leaving dark marks behind."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Lucknow, every acne treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Acne Scar Treatment page.",
+        "links": [
+          {
+            "text": "Acne Scar Treatment page",
+            "to": "/treatments/skin-treatment/acne-scar-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why Acne Needs Proper Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Acne happens when pores get blocked with oil and dead skin, and bacteria and inflammation follow. Treating it early matters, because active pimples can leave dark marks (PIH) and permanent scars, especially on Indian skin."
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Excess oil production",
+          "Hormonal changes, including PCOS in women",
+          "Heat, sweat and humidity",
+          "Heavy or pore-clogging products",
+          "Stress, poor sleep and some foods in some people",
+          "Picking or squeezing pimples"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment Options"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Option",
+          "How it helps"
+        ],
+        "rows": [
+          [
+            "Prescription creams and medicines",
+            "Reduce oil, bacteria and inflammation"
+          ],
+          [
+            "Medical peels",
+            "Unclog pores and fade post-acne marks"
+          ],
+          [
+            "Carbon laser facial",
+            "Helps oily skin and open pores"
+          ],
+          [
+            "Hormonal check",
+            "When acne points to PCOS or other hormonal causes"
+          ],
+          [
+            "Skincare plan",
+            "Gentle cleanser, non-comedogenic moisturiser and sunscreen"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Once breakouts are under control, marks and scars can be treated. See acne scar treatment in Lucknow for scar options.",
+        "links": [
+          {
+            "text": "acne scar treatment in Lucknow",
+            "to": "/acne-scar-treatment-in-lucknow"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What to Expect"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most acne plans take 6 to 12 weeks to show clear improvement. Your doctor will review your skin at follow-ups and adjust the plan. Avoid starting strong medicines without a prescription, because some need monitoring."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Lucknow Choose VAMA for Acne Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lucknow's mix of students, government offices and growing corporate hubs, along with long, hot summers and dry winters, shapes the concerns we see most often at our Lucknow clinic. Our doctors plan acne treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Lucknow Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Lucknow is at Patrakarpuram, Vinay Khand 3, Gomti Nagar, and patients visit us from Gomti Nagar, Gomti Nagar Extension, Indira Nagar, Vibhuti Khand, Hazratganj, Aliganj, Chinhat and Faizabad Road; our Ashiyana clinic serves south Lucknow. You can find directions and timings on our Lucknow clinic page.",
+        "links": [
+          {
+            "text": "Lucknow clinic page",
+            "to": "/vamaclinics-in-lucknow"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get acne treatment in Lucknow?",
+            "a": "VAMA Clinics Lucknow offers acne treatment at Patrakarpuram, Vinay Khand 3, Gomti Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does acne treatment cost in Lucknow?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "How long does acne treatment take?",
+            "a": "Most people see a clear improvement in 6 to 12 weeks. Severe or hormonal acne may take longer."
+          },
+          {
+            "q": "Will my acne come back?",
+            "a": "Acne can flare again with hormones, stress or the wrong products. A maintenance routine and follow-ups help keep it under control."
+          },
+          {
+            "q": "Can acne marks be removed?",
+            "a": "Yes. Dark marks usually fade with peels and skincare, and deeper scars can be treated once breakouts settle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hydrafacial-in-kanpur",
+    "path": "/hydrafacial-in-kanpur",
+    "service": "hydrafacial",
+    "serviceName": "HydraFacial",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/hydrafacial",
+    "city": "Kanpur",
+    "citySlug": "kanpur",
+    "seoTitle": "HydraFacial in Kanpur | VAMA Clinics",
+    "metaDescription": "HydraFacial in Kanpur for deep cleansing, hydration and instant glow with no downtime. Book a session at VAMA Clinics Kanpur.",
+    "keywords": [
+      "HydraFacial in Kanpur",
+      "hydra facial in Kanpur",
+      "HydraFacial cost in Kanpur",
+      "HydraFacial near me",
+      "VAMA Clinics Kanpur"
+    ],
+    "h1": "HydraFacial in Kanpur",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "HydraFacial is a popular choice at our Kanpur clinic for dull, tanned or congested skin, and as a no-downtime glow treatment before weddings and festivals."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Kanpur, every HydraFacial plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our HydraFacial page.",
+        "links": [
+          {
+            "text": "HydraFacial page",
+            "to": "/treatments/skin-treatment/hydrafacial"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is HydraFacial?"
+      },
+      {
+        "type": "paragraph",
+        "text": "HydraFacial is a medical-grade facial that cleanses, exfoliates, extracts impurities and infuses the skin with hydrating serums in one session, using a special vortex-suction device. It suits most skin types and has no downtime."
+      },
+      {
+        "type": "heading",
+        "text": "The Steps"
+      },
+      {
+        "type": "steps",
+        "items": [
+          "Cleanse and gentle exfoliation",
+          "Mild acid peel to loosen debris",
+          "Painless suction extraction from pores",
+          "Hydrating and antioxidant serums",
+          "Optional boosters for brightening or ageing concerns"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Who It Suits"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Dull or dehydrated skin",
+          "Clogged pores and blackheads",
+          "Oily and combination skin",
+          "Fine lines and early ageing",
+          "Anyone wanting a quick pre-event glow"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Often Should You Get It?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Results are visible straight away. For ongoing skin health, many people book a HydraFacial once a month. It can also be combined with treatments such as laser toning or chemical peels as part of a wider plan."
+      },
+      {
+        "type": "paragraph",
+        "text": "If oil control and pores are your main concern, also see our Carbon Laser Facial treatment.",
+        "links": [
+          {
+            "text": "Carbon Laser Facial",
+            "to": "/treatments/skin-treatment/carbon-laser-facial"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Kanpur Choose VAMA for HydraFacial"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kanpur's industrial and business life with long hours outdoors and on the road, along with hot summers and industrial pollution, shapes the concerns we see most often at our Kanpur clinic. Our doctors plan HydraFacial around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Kanpur Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Kanpur is at Chandra Gupta Road, Ashok Nagar, Harsh Nagar, and patients visit us from Ashok Nagar, Harsh Nagar, Swaroop Nagar, Civil Lines, Kakadeo, Kidwai Nagar, Govind Nagar, Kalyanpur and Shyam Nagar. You can find directions and timings on our Kanpur clinic page.",
+        "links": [
+          {
+            "text": "Kanpur clinic page",
+            "to": "/vamaclinics-in-kanpur"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get HydraFacial in Kanpur?",
+            "a": "VAMA Clinics Kanpur offers HydraFacial at Chandra Gupta Road, Ashok Nagar, Harsh Nagar. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does HydraFacial cost in Kanpur?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is HydraFacial suitable for sensitive skin?",
+            "a": "Usually yes. Your therapist can adjust the steps and serums for sensitive skin."
+          },
+          {
+            "q": "How long does a HydraFacial take?",
+            "a": "About 45–60 minutes, depending on the boosters added."
+          },
+          {
+            "q": "Can I wear makeup after HydraFacial?",
+            "a": "It is best to wait until the next day so the skin can absorb the serums."
+          }
+        ]
+      }
+    ]
   }
 ];
 
