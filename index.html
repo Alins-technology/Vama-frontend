@@ -2,6 +2,13 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NBDH6JD2');</script>
+    <!-- End Google Tag Manager -->
     <meta name="google-site-verification" content="CPpaP5gPGfZF_cm3BFR9sqblwuPYux94WG9tUmUK7Eo" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
@@ -18,7 +25,7 @@
     <link rel="preload" href="/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin />
 
     <!--
-      Analytics (gtag, GTM container, Clarity, Meta Pixel). The dataLayer,
+      Analytics (gtag, Clarity, Meta Pixel). GTM loads immediately (snippet at the top of <head>). The dataLayer,
       gtag(), clarity() and fbq() queues all run immediately, exactly as before,
       so no events are lost. Only the heavy third-party scripts are deferred: they
       load on the visitor's first interaction, or 5 seconds after page load,
@@ -29,9 +36,6 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-B38MERGK7H');
-
-      // GTM start marker (was inside the standard GTM snippet)
-      window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
 
       (function () {
         var loaded = false;
@@ -45,11 +49,6 @@
           g.async = true;
           g.src = 'https://www.googletagmanager.com/gtag/js?id=G-B38MERGK7H';
           document.head.appendChild(g);
-          // Google Tag Manager container
-          var t = document.createElement('script');
-          t.async = true;
-          t.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NBDH6JD2';
-          document.head.appendChild(t);
           // Microsoft Clarity + Meta Pixel libraries. Their queues (clarity(), fbq())
           // are set up immediately further down, so PageView and any early calls
           // are kept and sent once these load.
