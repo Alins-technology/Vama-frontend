@@ -9,8 +9,16 @@ import bushra from "../assets/doctors/Bushra.webp";
 import puma from "../assets/doctors/Puma.webp";
 import sayeed from "../assets/doctors/Sayeed.webp";
 import priyanka from "../assets/doctors/Priyanka.webp";
+import aishwarya from "../assets/doctors/Aishwarya.webp";
 
 export const doctors = [
+  {
+    name: "Dr. Aishwarya",
+    role: "MD Dermatologist",
+    branch: "Indirapuram Branch",
+    slug: "indirapuram",
+    photo: aishwarya,
+  },
   {
     name: "Dr. Dhananjay",
     role: "MD Dermatologist",

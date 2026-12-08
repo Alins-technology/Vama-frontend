@@ -35775,16 +35775,16 @@ export const blogPosts = [
         ]
       },
       {
-        "type": "paragraph",
-        "text": "### Quick Answer"
+        "type": "heading",
+        "text": "Quick Answer"
       },
       {
         "type": "paragraph",
         "text": "GFC is usually best suited to adults with early to moderate thinning, such as a widening parting, diffuse thinning or an early receding hairline, where the follicles are weakened but still active. It is not suitable for completely bald areas, and it may be unsafe or unadvisable if you have a bleeding disorder, low platelets, an active scalp infection, are pregnant or are on certain blood-thinning medicines. A doctor must examine your scalp and health history before deciding."
       },
       {
-        "type": "paragraph",
-        "text": "### What Is GFC Hair Treatment?"
+        "type": "heading",
+        "text": "What Is GFC Hair Treatment?"
       },
       {
         "type": "paragraph",
@@ -35801,8 +35801,8 @@ export const blogPosts = [
         ]
       },
       {
-        "type": "paragraph",
-        "text": "### Who Is a Good Candidate?"
+        "type": "heading",
+        "text": "Who Is a Good Candidate?"
       },
       {
         "type": "paragraph",
@@ -35825,8 +35825,8 @@ export const blogPosts = [
         "text": "You may also be a candidate if you want to support the hair around a transplant, before or after surgery, as your surgeon advises."
       },
       {
-        "type": "paragraph",
-        "text": "### Which Stages Respond Best?"
+        "type": "heading",
+        "text": "Which Stages Respond Best?"
       },
       {
         "type": "paragraph",
@@ -35862,8 +35862,8 @@ export const blogPosts = [
         "text": "The earlier you start, the more follicles there are to support. That is why a doctor will not tell you to wait for \"enough\" loss before you begin."
       },
       {
-        "type": "paragraph",
-        "text": "### What GFC Cannot Do"
+        "type": "heading",
+        "text": "What GFC Cannot Do"
       },
       {
         "type": "paragraph",
@@ -35891,8 +35891,8 @@ export const blogPosts = [
         ]
       },
       {
-        "type": "paragraph",
-        "text": "### Who Should Avoid or Delay GFC?"
+        "type": "heading",
+        "text": "Who Should Avoid or Delay GFC?"
       },
       {
         "type": "paragraph",
@@ -35915,8 +35915,8 @@ export const blogPosts = [
         "text": "Medicines matter too. Blood thinners and some pain relievers can increase bleeding and bruising, so never stop or change a prescribed medicine on your own. Tell your doctor about everything you take, including supplements and herbal products, and let them decide what is safe."
       },
       {
-        "type": "paragraph",
-        "text": "### Habits That Can Reduce Your Results"
+        "type": "heading",
+        "text": "Habits That Can Reduce Your Results"
       },
       {
         "type": "paragraph",
@@ -35937,8 +35937,8 @@ export const blogPosts = [
         "text": "None of these automatically rules you out, but your doctor may ask you to make changes before or during treatment."
       },
       {
-        "type": "paragraph",
-        "text": "### How a Doctor Decides If You Are Suitable?"
+        "type": "heading",
+        "text": "How a Doctor Decides If You Are Suitable?"
       },
       {
         "type": "paragraph",
@@ -35959,8 +35959,8 @@ export const blogPosts = [
         "text": "This visit is as important as the treatment itself. If a clinic offers to start GFC without examining your scalp or asking about your health, treat it as a warning sign."
       },
       {
-        "type": "paragraph",
-        "text": "### What If GFC Is Not Right for You?"
+        "type": "heading",
+        "text": "What If GFC Is Not Right for You?"
       },
       {
         "type": "paragraph",
@@ -35981,8 +35981,8 @@ export const blogPosts = [
         "text": "Hearing \"this is not right for you\" is a sign of a good clinic, not a bad one."
       },
       {
-        "type": "paragraph",
-        "text": "### How Many Sessions and When Will You See Results?"
+        "type": "heading",
+        "text": "How Many Sessions and When Will You See Results?"
       },
       {
         "type": "paragraph",
@@ -36001,8 +36001,8 @@ export const blogPosts = [
         "text": "Results vary, and the number of sessions depends on your hair loss and response."
       },
       {
-        "type": "paragraph",
-        "text": "### Side Effects to Know About"
+        "type": "heading",
+        "text": "Side Effects to Know About"
       },
       {
         "type": "paragraph",
@@ -36022,8 +36022,8 @@ export const blogPosts = [
         "text": "These generally settle within a day or two. Serious problems are uncommon when treatment is done by trained staff in a hygienic setup, but contact your doctor if you notice increasing pain, pus, fever or swelling that does not settle."
       },
       {
-        "type": "paragraph",
-        "text": "### What Decides the Cost?"
+        "type": "heading",
+        "text": "What Decides the Cost?"
       },
       {
         "type": "paragraph",
@@ -36040,8 +36040,8 @@ export const blogPosts = [
         ]
       },
       {
-        "type": "paragraph",
-        "text": "### How to Choose the Right Clinic?"
+        "type": "heading",
+        "text": "How to Choose the Right Clinic?"
       },
       {
         "type": "paragraph",
@@ -36069,40 +36069,45 @@ export const blogPosts = [
         ]
       },
       {
-        "type": "paragraph",
-        "text": "### Frequently Asked Questions"
+        "type": "heading",
+        "text": "Frequently Asked Questions"
       },
       {
-        "type": "paragraph",
-        "text": "Is GFC suitable for women? Yes, women with early thinning or a widening parting can be considered, after the cause of hair fall is checked."
+        "type": "faq",
+        "items": [
+          {
+            "q": "Is GFC suitable for women?",
+            "a": "Yes, women with early thinning or a widening parting can be considered, after the cause of hair fall is checked."
+          },
+          {
+            "q": "Is there an age limit?",
+            "a": "Suitability depends on your health and your hair loss and not only on age. Adults are generally assessed individually by a doctor."
+          },
+          {
+            "q": "Can I have GFC if I have a completely bald area?",
+            "a": "It is unlikely to help, because follicles in a fully bald area are usually inactive. A doctor can tell you whether a transplant is the better option."
+          },
+          {
+            "q": "Is GFC safe if I have diabetes or thyroid problems?",
+            "a": "It depends on how well the condition is controlled. Tell your doctor about all conditions and medicines so they can decide."
+          },
+          {
+            "q": "Can I have GFC while taking blood thinners?",
+            "a": "Never stop a prescribed medicine on your own. Your doctor will decide whether treatment is safe or needs to be delayed."
+          },
+          {
+            "q": "Is GFC painful?",
+            "a": "Most people feel mild discomfort, and the scalp is numbed beforehand."
+          },
+          {
+            "q": "Will the results be permanent?",
+            "a": "No. Maintenance sessions and treating the underlying cause help the benefit last longer."
+          }
+        ]
       },
       {
-        "type": "paragraph",
-        "text": "Is there an age limit? Suitability depends on your health and your hair loss and not only on age. Adults are generally assessed individually by a doctor."
-      },
-      {
-        "type": "paragraph",
-        "text": "Can I have GFC if I have a completely bald area? It is unlikely to help, because follicles in a fully bald area are usually inactive. A doctor can tell you whether a transplant is the better option."
-      },
-      {
-        "type": "paragraph",
-        "text": "Is GFC safe if I have diabetes or thyroid problems? It depends on how well the condition is controlled. Tell your doctor about all conditions and medicines so they can decide."
-      },
-      {
-        "type": "paragraph",
-        "text": "Can I have GFC while taking blood thinners? Never stop a prescribed medicine on your own. Your doctor will decide whether treatment is safe or needs to be delayed."
-      },
-      {
-        "type": "paragraph",
-        "text": "Is GFC painful? Most people feel mild discomfort, and the scalp is numbed beforehand."
-      },
-      {
-        "type": "paragraph",
-        "text": "Will the results be permanent? No. Maintenance sessions and treating the underlying cause help the benefit last longer."
-      },
-      {
-        "type": "paragraph",
-        "text": "### Final Thoughts"
+        "type": "heading",
+        "text": "Final Thoughts"
       },
       {
         "type": "paragraph",
