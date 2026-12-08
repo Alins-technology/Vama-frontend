@@ -76,6 +76,7 @@ const ALIASES = {
   "microblading": ["microblading", "lip blush"],
   "thread-lift": ["thread lifts"],
   "chemical-peels": ["chemical peel"],
+  "cosmelan-peel": ["cosmelan", "cosmelan peel"],
   "hyperhidrosis-treatment": ["hyperhidrosis", "excessive sweating"],
   "glutathione-drip": ["glutathione drips", "gluta drip"],
   "ear-lobe-repair": ["earlobe repair"],

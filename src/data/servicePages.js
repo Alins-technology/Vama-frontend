@@ -8170,7 +8170,7 @@ export const servicePages = [
     "service": "cosmelan-peel",
     "serviceName": "Cosmelan Peel",
     "category": "skin",
-    "servicePath": "/treatments/skin-treatment/chemical-peels",
+    "servicePath": "/treatments/skin-treatment/cosmelan-peel",
     "city": "Agra",
     "citySlug": "agra",
     "seoTitle": "Cosmelan Peel in Agra | VAMA Clinics",
@@ -8190,11 +8190,11 @@ export const servicePages = [
       },
       {
         "type": "paragraph",
-        "text": "At VAMA Clinics Agra, every Cosmelan peel plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Chemical Peels page.",
+        "text": "At VAMA Clinics Agra, every Cosmelan peel plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Cosmelan Peel page.",
         "links": [
           {
-            "text": "Chemical Peels page",
-            "to": "/treatments/skin-treatment/chemical-peels"
+            "text": "Cosmelan Peel page",
+            "to": "/treatments/skin-treatment/cosmelan-peel"
           }
         ]
       },
@@ -11686,6 +11686,183 @@ export const servicePages = [
           {
             "q": "Can I wear makeup after HydraFacial?",
             "a": "It is best to wait until the next day so the skin can absorb the serums."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cosmelan-peel-in-indirapuram",
+    "path": "/cosmelan-peel-in-indirapuram",
+    "service": "cosmelan-peel",
+    "serviceName": "Cosmelan Peel",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/cosmelan-peel",
+    "city": "Indirapuram",
+    "citySlug": "indirapuram",
+    "seoTitle": "Cosmelan Peel in Indirapuram | VAMA Clinics",
+    "metaDescription": "Cosmelan peel in Indirapuram for melasma, dark spots and uneven tone. How it works, peeling, home care and results at VAMA Clinics Indirapuram.",
+    "keywords": [
+      "Cosmelan peel in Indirapuram",
+      "Cosmelan treatment in Indirapuram",
+      "depigmentation peel in Indirapuram",
+      "Cosmelan peel near me",
+      "VAMA Clinics Indirapuram"
+    ],
+    "h1": "Cosmelan Peel in Indirapuram",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Our Indirapuram head office offers the Cosmelan peel for people with stubborn pigmentation, melasma and uneven tone that has not improved with creams or regular peels."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Indirapuram, every Cosmelan peel plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Cosmelan Peel page.",
+        "links": [
+          {
+            "text": "Cosmelan Peel page",
+            "to": "/treatments/skin-treatment/cosmelan-peel"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is the Cosmelan Peel?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cosmelan is a professional depigmentation treatment by Mesoestetic. It works in two stages: a mask applied in the clinic, followed by a home cream that you use for several months. It reduces existing dark patches and also helps control the skin's melanin production, so pigmentation is less likely to return."
+      },
+      {
+        "type": "heading",
+        "text": "What It Can Treat"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Melasma",
+          "Post-acne dark marks (PIH)",
+          "Sun spots and tanning",
+          "Uneven skin tone",
+          "Dark patches after injury or irritation"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Read more about melasma treatment in Indirapuram.",
+        "links": [
+          {
+            "text": "melasma treatment in Indirapuram",
+            "to": "/melasma-treatment-in-indirapuram"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How the Treatment Works"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Consultation",
+            "Your doctor checks your skin type and pigmentation"
+          ],
+          [
+            "Clinic mask",
+            "The Cosmelan mask is applied in the clinic"
+          ],
+          [
+            "At home",
+            "You remove the mask at home after the number of hours your doctor sets for your skin type"
+          ],
+          [
+            "First 1 to 2 weeks",
+            "Redness, dryness and peeling, like a sunburn, as the skin renews"
+          ],
+          [
+            "Home maintenance",
+            "A depigmenting cream, soothing care and strict sunscreen for several months"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Results"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many people see a lighter, more even tone within a few weeks, with further improvement over the following months. Results depend on how deep the pigmentation is and how closely the home routine and sun protection are followed."
+      },
+      {
+        "type": "heading",
+        "text": "Who Should Avoid It?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cosmelan is not advised during pregnancy or breastfeeding, with active skin infections, or with very sensitive or irritated skin. Your doctor will confirm suitability first."
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Indirapuram Choose VAMA for Cosmelan Peel"
+      },
+      {
+        "type": "paragraph",
+        "text": "Busy family life in ghaziabad's high-rise societies and daily travel to delhi and noida, along with strong summer sun and heavy winter pollution, shapes the concerns we see most often at our Indirapuram clinic. Our doctors plan Cosmelan peel around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Indirapuram Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Indirapuram is at Rajhans Plaza, Kala Pathar Road, opposite Aditya Mall, and patients visit us from Indirapuram, Vaishali, Vasundhara, Kaushambi, Shipra Suncity, Niti Khand, Shakti Khand, Crossings Republik and Raj Nagar Extension. You can find directions and timings on our Indirapuram clinic page.",
+        "links": [
+          {
+            "text": "Indirapuram clinic page",
+            "to": "/vamaclinics-in-indirapuram"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get Cosmelan peel in Indirapuram?",
+            "a": "VAMA Clinics Indirapuram offers Cosmelan peel at Rajhans Plaza, Kala Pathar Road, opposite Aditya Mall. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does Cosmelan peel cost in Indirapuram?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is the Cosmelan peel painful?",
+            "a": "Most people feel only mild itching or warmth while wearing the mask. Redness and peeling follow for a few days."
+          },
+          {
+            "q": "How long do Cosmelan results last?",
+            "a": "Results can last a long time if you keep up the home cream and sun protection. Melasma can return with heavy sun exposure or hormonal changes."
+          },
+          {
+            "q": "Can I go to work after Cosmelan?",
+            "a": "Most people plan a few quiet days, because the skin is red and peeling during the first week."
           }
         ]
       }

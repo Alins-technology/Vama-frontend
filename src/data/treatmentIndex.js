@@ -309,6 +309,11 @@ export const treatmentIndex = [
     "category": "skin-treatment"
   },
   {
+    "slug": "cosmelan-peel",
+    "name": "Cosmelan Peel",
+    "category": "skin-treatment"
+  },
+  {
     "slug": "hyperhidrosis-treatment",
     "name": "Hyperhidrosis Treatment",
     "category": "skin-treatment"

@@ -409,7 +409,7 @@ export const servicePageIndex = [
     "slug": "cosmelan-peel-in-agra",
     "path": "/cosmelan-peel-in-agra",
     "service": "cosmelan-peel",
-    "servicePath": "/treatments/skin-treatment/chemical-peels",
+    "servicePath": "/treatments/skin-treatment/cosmelan-peel",
     "serviceName": "Cosmelan Peel",
     "city": "Agra",
     "citySlug": "agra"
@@ -584,5 +584,14 @@ export const servicePageIndex = [
     "serviceName": "HydraFacial",
     "city": "Kanpur",
     "citySlug": "kanpur"
+  },
+  {
+    "slug": "cosmelan-peel-in-indirapuram",
+    "path": "/cosmelan-peel-in-indirapuram",
+    "service": "cosmelan-peel",
+    "servicePath": "/treatments/skin-treatment/cosmelan-peel",
+    "serviceName": "Cosmelan Peel",
+    "city": "Indirapuram",
+    "citySlug": "indirapuram"
   }
 ];
