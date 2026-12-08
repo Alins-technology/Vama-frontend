@@ -5,6 +5,301 @@
       "source": "/treatments/skin-treatment/laser-genesis",
       "destination": "/treatments/skin-treatment",
       "permanent": false
+    },
+    {
+      "source": "/hair-transplant-clinic-in-noida",
+      "destination": "/hair-transplant-in-noida",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-noida/",
+      "destination": "/hair-transplant-in-noida",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-agra",
+      "destination": "/hair-transplant-in-agra",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-agra/",
+      "destination": "/hair-transplant-in-agra",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-lajpat-nagar",
+      "destination": "/hair-transplant-in-lajpat-nagar",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-lajpat-nagar/",
+      "destination": "/hair-transplant-in-lajpat-nagar",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-indirapuram",
+      "destination": "/hair-transplant-in-indirapuram",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-indirapuram/",
+      "destination": "/hair-transplant-in-indirapuram",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-lucknow",
+      "destination": "/hair-transplant-in-lucknow",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-lucknow/",
+      "destination": "/hair-transplant-in-lucknow",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-kanpur",
+      "destination": "/hair-transplant-in-kanpur",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant-clinic-in-kanpur/",
+      "destination": "/hair-transplant-in-kanpur",
+      "permanent": true
+    },
+    {
+      "source": "/acne-scar-treatment",
+      "destination": "/treatments/skin-treatment/acne-scar-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/acne-scar-treatment/",
+      "destination": "/treatments/skin-treatment/acne-scar-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/anti-ageing-treatment",
+      "destination": "/treatments/skin-treatment/anti-ageing-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/anti-ageing-treatment/",
+      "destination": "/treatments/skin-treatment/anti-ageing-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/skin-rejuvenation",
+      "destination": "/treatments/skin-treatment/skin-rejuvenation",
+      "permanent": true
+    },
+    {
+      "source": "/skin-rejuvenation/",
+      "destination": "/treatments/skin-treatment/skin-rejuvenation",
+      "permanent": true
+    },
+    {
+      "source": "/botox",
+      "destination": "/treatments/skin-treatment/botox",
+      "permanent": true
+    },
+    {
+      "source": "/botox/",
+      "destination": "/treatments/skin-treatment/botox",
+      "permanent": true
+    },
+    {
+      "source": "/mole-skin-tag-removal",
+      "destination": "/treatments/skin-treatment/mole-skin-tag-removal",
+      "permanent": true
+    },
+    {
+      "source": "/mole-skin-tag-removal/",
+      "destination": "/treatments/skin-treatment/mole-skin-tag-removal",
+      "permanent": true
+    },
+    {
+      "source": "/hydrafacial",
+      "destination": "/treatments/skin-treatment/hydrafacial",
+      "permanent": true
+    },
+    {
+      "source": "/hydrafacial/",
+      "destination": "/treatments/skin-treatment/hydrafacial",
+      "permanent": true
+    },
+    {
+      "source": "/korean-glass-skin",
+      "destination": "/treatments/skin-treatment/korean-glass-skin",
+      "permanent": true
+    },
+    {
+      "source": "/korean-glass-skin/",
+      "destination": "/treatments/skin-treatment/korean-glass-skin",
+      "permanent": true
+    },
+    {
+      "source": "/laser-hair-reduction",
+      "destination": "/treatments/skin-treatment/laser-hair-reduction",
+      "permanent": true
+    },
+    {
+      "source": "/laser-hair-reduction/",
+      "destination": "/treatments/skin-treatment/laser-hair-reduction",
+      "permanent": true
+    },
+    {
+      "source": "/filler",
+      "destination": "/treatments/skin-treatment/filler",
+      "permanent": true
+    },
+    {
+      "source": "/filler/",
+      "destination": "/treatments/skin-treatment/filler",
+      "permanent": true
+    },
+    {
+      "source": "/face-prp",
+      "destination": "/treatments/skin-treatment/face-prp",
+      "permanent": true
+    },
+    {
+      "source": "/face-prp/",
+      "destination": "/treatments/skin-treatment/face-prp",
+      "permanent": true
+    },
+    {
+      "source": "/thread",
+      "destination": "/treatments/skin-treatment/thread-lift",
+      "permanent": true
+    },
+    {
+      "source": "/thread/",
+      "destination": "/treatments/skin-treatment/thread-lift",
+      "permanent": true
+    },
+    {
+      "source": "/skin-whitening",
+      "destination": "/treatments/skin-treatment/pigmentation-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/skin-whitening/",
+      "destination": "/treatments/skin-treatment/pigmentation-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/hair-dna-test",
+      "destination": "/treatments/hair-treatment/hair-dna-test",
+      "permanent": true
+    },
+    {
+      "source": "/hair-dna-test/",
+      "destination": "/treatments/hair-treatment/hair-dna-test",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant",
+      "destination": "/treatments/hair-treatment/hair-transplant",
+      "permanent": true
+    },
+    {
+      "source": "/hair-transplant/",
+      "destination": "/treatments/hair-treatment/hair-transplant",
+      "permanent": true
+    },
+    {
+      "source": "/hair-fall-treatment",
+      "destination": "/treatments/hair-treatment/hair-fall-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/hair-fall-treatment/",
+      "destination": "/treatments/hair-treatment/hair-fall-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/dandruff-treatment",
+      "destination": "/treatments/hair-treatment/dandruff-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/dandruff-treatment/",
+      "destination": "/treatments/hair-treatment/dandruff-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/hair-prp",
+      "destination": "/treatments/hair-treatment/hair-prp",
+      "permanent": true
+    },
+    {
+      "source": "/hair-prp/",
+      "destination": "/treatments/hair-treatment/hair-prp",
+      "permanent": true
+    },
+    {
+      "source": "/hair-replacement",
+      "destination": "/treatments/hair-treatment/hair-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/hair-replacement/",
+      "destination": "/treatments/hair-treatment/hair-replacement",
+      "permanent": true
+    },
+    {
+      "source": "/scalp-hydra-treatment",
+      "destination": "/treatments/hair-treatment/scalp-hydra-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/scalp-hydra-treatment/",
+      "destination": "/treatments/hair-treatment/scalp-hydra-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/meso-treatment",
+      "destination": "/treatments/hair-treatment/hair-mesotherapy",
+      "permanent": true
+    },
+    {
+      "source": "/meso-treatment/",
+      "destination": "/treatments/hair-treatment/hair-mesotherapy",
+      "permanent": true
+    },
+    {
+      "source": "/gfc-hair-prp",
+      "destination": "/treatments/hair-treatment/gfc-hair-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/gfc-hair-prp/",
+      "destination": "/treatments/hair-treatment/gfc-hair-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/gray-hair-treatment",
+      "destination": "/treatments/hair-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/gray-hair-treatment/",
+      "destination": "/treatments/hair-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/allergy-treatment-clinic",
+      "destination": "/treatments/allergy-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/allergy-treatment-clinic/",
+      "destination": "/treatments/allergy-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/:slug*",
+      "destination": "/blog",
+      "permanent": true
     }
   ],
   "rewrites": [
