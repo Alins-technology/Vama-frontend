@@ -16,7 +16,7 @@ export default function TeamSection() {
         />
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {doctors.map((m, i) => (
+          {doctors.filter((d) => d.photo).map((m, i) => (
             <Reveal key={m.name} delay={(i % 4) * 0.08}>
               <TeamCard member={m} />
             </Reveal>

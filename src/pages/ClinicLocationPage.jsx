@@ -219,12 +219,20 @@ export default function ClinicLocationPage({ citySlug }) {
               {doctorsAtClinic(citySlug).map((doc) => (
                 <Reveal key={doc.name}>
                   <div className="overflow-hidden rounded-2xl border border-line bg-ivory">
-                    <img
-                      src={doc.photo}
-                      alt={`${doc.name}, ${doc.role} at VAMA Clinics ${location.city}`}
-                      loading="lazy"
-                      className="aspect-[3/4] w-full object-cover object-top"
-                    />
+                    {doc.photo ? (
+                      <img
+                        src={doc.photo}
+                        alt={`${doc.name}, ${doc.role} at VAMA Clinics ${location.city}`}
+                        loading="lazy"
+                        className="aspect-[3/4] w-full object-cover object-top"
+                      />
+                    ) : (
+                      <div className="flex aspect-[3/4] w-full items-center justify-center bg-gradient-to-br from-brand-light/50 to-panel">
+                        <span className="flex h-24 w-24 items-center justify-center rounded-full bg-brand font-display text-3xl text-ivory">
+                          {doc.name.replace(/^Dr\.?\s*/, "").split(" ").map((w) => w[0]).join("").slice(0, 2)}
+                        </span>
+                      </div>
+                    )}
                     <div className="p-4">
                       <h3 className="font-display text-lg text-ink">{doc.name}</h3>
                       <p className="mt-1 text-sm text-ink-soft">{doc.role}</p>

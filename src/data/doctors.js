@@ -1,112 +1,39 @@
 import dhananjay from "../assets/doctors/Dhananjay.webp";
 import prerna from "../assets/doctors/Prerna.webp";
-import suman from "../assets/doctors/Suman.webp";
 import nabam from "../assets/doctors/Nabam.webp";
 import anjali from "../assets/doctors/Anjali.webp";
-import shivani from "../assets/doctors/shivani.webp";
 import archana from "../assets/doctors/Archana.webp";
-import bushra from "../assets/doctors/Bushra.webp";
 import puma from "../assets/doctors/Puma.webp";
-import sayeed from "../assets/doctors/Sayeed.webp";
 import priyanka from "../assets/doctors/Priyanka.webp";
 import aishwarya from "../assets/doctors/Aishwarya.webp";
 
+// Current doctors by clinic (team list, 10 Dec 2026).
+// `slug` matches a clinic slug in data/locations.js; `slugs` lists every clinic
+// a doctor visits. Doctors without a photo yet have photo: null.
 export const doctors = [
-  {
-    name: "Dr. Aishwarya",
-    role: "MD Dermatologist",
-    branch: "Indirapuram Branch",
-    slug: "indirapuram",
-    photo: aishwarya,
-  },
-  {
-    name: "Dr. Dhananjay",
-    role: "MD Dermatologist",
-    branch: "Noida Branch",
-    slug: "noida",
-    photo: dhananjay,
-  },
-  {
-    name: "Dr. Prerna",
-    role: "Cosmetologist",
-    branch: "Lucknow Branch",
-    slug: "lucknow",
-    photo: prerna,
-  },
-  {
-    name: "Dr. Suman",
-    role: "Specialist",
-    branch: "",
-    slug: null,
-    photo: suman,
-  },
-  {
-    name: "Dr. Sadia Sadaf",
-    role: "BUMS, MD Dermatologist",
-    branch: "Lucknow Branch (On Call)",
-    slug: "lucknow",
-    photo: null,
-  },
-  {
-    name: "Dr. Nabam Nunia",
-    role: "MBBS, Cosmetologist & Trichologist",
-    branch: "Agra Branch",
-    slug: "agra",
-    photo: nabam,
-  },
-  {
-    name: "Dr. Anjali",
-    role: "BDS, Cosmetologist",
-    branch: "Kanpur Branch",
-    slug: "kanpur",
-    photo: anjali,
-  },
-  {
-    name: "Dr. Shivani",
-    role: "BDS, Cosmetologist",
-    branch: "Kanpur Branch",
-    slug: "kanpur",
-    photo: shivani,
-  },
-  {
-    name: "Dr. Archana Singh",
-    role: "MBBS, MD Dermatologist",
-    branch: "Lajpat Nagar Branch",
-    slug: "lajpat-nagar",
-    photo: archana,
-  },
-  {
-    name: "Dr. Bushra Shahid",
-    role: "MBBS, MD Dermatologist",
-    branch: "Noida Branch",
-    slug: "noida",
-    photo: bushra,
-  },
-  {
-    name: "Dr. Puma Nyare",
-    role: "BHMS, Cosmetologist",
-    branch: "Lajpat Nagar Branch",
-    slug: "lajpat-nagar",
-    photo: puma,
-  },
-  {
-    name: "Dr. Sayeed",
-    role: "Cosmetologist",
-    branch: "Lajpat Nagar Branch",
-    slug: "lajpat-nagar",
-    photo: sayeed,
-  },
-  {
-    name: "Dr. Priyanka",
-    role: "Cosmetologist",
-    branch: "Lajpat Nagar Branch",
-    slug: "lajpat-nagar",
-    photo: priyanka,
-  },
+  // Indirapuram
+  { name: "Dr. Aishwarya", role: "MBBS, MD Dermatologist", branch: "Indirapuram Branch", slug: "indirapuram", photo: aishwarya },
+  { name: "Dr. Dipti", role: "BDS, Cosmetologist", branch: "Indirapuram Branch", slug: "indirapuram", photo: null },
+  // Noida
+  { name: "Dr. Archana Singh", role: "MBBS, MD Dermatologist", branch: "Noida Branch", slug: "noida", photo: archana },
+  { name: "Dr. Kajal", role: "BDS, Cosmetologist", branch: "Noida Branch", slug: "noida", photo: null },
+  // Lajpat Nagar
+  { name: "Dr. Dhananjay", role: "MBBS, MD Dermatologist", branch: "Lajpat Nagar Branch", slug: "lajpat-nagar", photo: dhananjay },
+  { name: "Dr. Priyanka", role: "BHMS, Cosmetologist", branch: "Lajpat Nagar Branch", slug: "lajpat-nagar", photo: priyanka },
+  { name: "Dr. Puma Nyare", role: "BHMS, Cosmetologist", branch: "Lajpat Nagar Branch", slug: "lajpat-nagar", photo: puma },
+  // Lucknow (Gomti Nagar and Ashiyana)
+  { name: "Dr. Neha Khan", role: "MBBS, MD Dermatologist", branch: "Lucknow (Gomti Nagar & Ashiyana)", slug: "lucknow", slugs: ["lucknow", "lucknow-sharda-nagar"], photo: null },
+  { name: "Dr. Prerna", role: "Cosmetologist", branch: "Lucknow (Gomti Nagar) Branch", slug: "lucknow", photo: prerna },
+  { name: "Dr. Anubooti", role: "BDS, Cosmetologist", branch: "Lucknow (Ashiyana) Branch", slug: "lucknow-sharda-nagar", photo: null },
+  // Agra
+  { name: "Dr. Nabam Nunia", role: "MBBS, Cosmetologist & Trichologist", branch: "Agra Branch", slug: "agra", photo: nabam },
+  { name: "Dr. Molly", role: "BDS, Cosmetologist", branch: "Agra Branch", slug: "agra", photo: null },
+  // Kanpur
+  { name: "Dr. Swapnil", role: "MBBS, MD, Gynae-Cosmetologist", branch: "Kanpur Branch", slug: "kanpur", photo: null },
+  { name: "Dr. Anjali", role: "BDS, Cosmetologist", branch: "Kanpur Branch", slug: "kanpur", photo: anjali },
 ];
 
-// Doctors grouped by clinic slug (see data/locations.js) — used on the Clinics page
-// to show who's stationed where. Doctors with no fixed branch (slug: null) are omitted.
+// Doctors at a clinic (by clinic slug from data/locations.js).
 export function doctorsAtClinic(slug) {
-  return doctors.filter((d) => d.slug === slug);
+  return doctors.filter((d) => (d.slugs || [d.slug]).includes(slug));
 }
