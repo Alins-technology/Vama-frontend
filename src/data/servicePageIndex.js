@@ -593,5 +593,50 @@ export const servicePageIndex = [
     "serviceName": "Cosmelan Peel",
     "city": "Indirapuram",
     "citySlug": "indirapuram"
+  },
+  {
+    "slug": "hair-prp-in-wave-city",
+    "path": "/hair-prp-in-wave-city",
+    "service": "hair-prp",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
+    "serviceName": "Hair PRP Treatment",
+    "city": "Wave City",
+    "citySlug": "wave-city"
+  },
+  {
+    "slug": "laser-hair-reduction-in-wave-city",
+    "path": "/laser-hair-reduction-in-wave-city",
+    "service": "laser-hair-reduction",
+    "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
+    "serviceName": "Laser Hair Reduction",
+    "city": "Wave City",
+    "citySlug": "wave-city"
+  },
+  {
+    "slug": "hair-fall-treatment-in-ashiyana-lucknow",
+    "path": "/hair-fall-treatment-in-ashiyana-lucknow",
+    "service": "hair-fall-treatment",
+    "servicePath": "/treatments/hair-treatment/hair-fall-treatment",
+    "serviceName": "Hair Fall Treatment",
+    "city": "Ashiyana, Lucknow",
+    "citySlug": "lucknow-sharda-nagar"
+  },
+  {
+    "slug": "hair-prp-in-ashiyana-lucknow",
+    "path": "/hair-prp-in-ashiyana-lucknow",
+    "service": "hair-prp",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
+    "serviceName": "Hair PRP Treatment",
+    "city": "Ashiyana, Lucknow",
+    "citySlug": "lucknow-sharda-nagar"
+  },
+  {
+    "slug": "pigmentation-treatment-in-ashiyana-lucknow",
+    "path": "/pigmentation-treatment-in-ashiyana-lucknow",
+    "service": "pigmentation-treatment",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "serviceName": "Pigmentation Treatment",
+    "city": "Ashiyana, Lucknow",
+    "citySlug": "lucknow-sharda-nagar"
   }
 ];

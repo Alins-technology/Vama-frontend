@@ -11867,6 +11867,912 @@ export const servicePages = [
         ]
       }
     ]
+  },
+  {
+    "slug": "hair-prp-in-wave-city",
+    "path": "/hair-prp-in-wave-city",
+    "service": "hair-prp",
+    "serviceName": "Hair PRP Treatment",
+    "category": "hair",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
+    "city": "Wave City",
+    "citySlug": "wave-city",
+    "seoTitle": "Hair PRP Treatment in Wave City | VAMA Clinics",
+    "metaDescription": "Hair PRP treatment in Wave City for hair fall and thinning. Sessions, results timeline and doctor-led care at VAMA Clinics Wave City.",
+    "keywords": [
+      "hair PRP in Wave City",
+      "PRP for hair loss in Wave City",
+      "PRP hair treatment cost in Wave City",
+      "Hair PRP treatment near me",
+      "VAMA Clinics Wave City"
+    ],
+    "h1": "Hair PRP Treatment in Wave City",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "At our Wave City clinic, Hair PRP is a popular first step for young professionals and new parents who notice more hair fall or a widening parting and want a non-surgical option close to home."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Wave City, every Hair PRP treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Hair PRP Treatment page.",
+        "links": [
+          {
+            "text": "Hair PRP Treatment page",
+            "to": "/treatments/hair-treatment/hair-prp"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Hair PRP?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Platelet-Rich Plasma (PRP) is prepared from a small sample of your own blood. The blood is spun to concentrate platelets, which contain growth factors, and the plasma is then injected into thinning areas of the scalp to support weak follicles."
+      },
+      {
+        "type": "heading",
+        "text": "Who Is Hair PRP Suitable For?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Early to moderate pattern hair loss in men and women",
+          "Diffuse thinning or a widening parting",
+          "Hair fall after stress or illness, once the cause is treated",
+          "Supporting results before or after a hair transplant"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "PRP cannot regrow hair where follicles have completely stopped working, and it may not be advised with low platelets, bleeding disorders, active scalp infection or during pregnancy. You can also compare it with GFC hair treatment.",
+        "links": [
+          {
+            "text": "GFC hair treatment",
+            "to": "/treatments/hair-treatment/gfc-hair-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sessions and Results"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Initial course",
+            "Usually 4–6 sessions about a month apart"
+          ],
+          [
+            "First changes",
+            "Reduced shedding, often within 2–3 months"
+          ],
+          [
+            "Visible thickness",
+            "Gradual improvement over 3–6 months"
+          ],
+          [
+            "Maintenance",
+            "A session every few months, as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Happens During a Session?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A small blood sample is taken, similar to a routine test",
+          "The sample is processed to prepare the PRP",
+          "The scalp is numbed for comfort",
+          "PRP is injected into thinning areas with fine needles",
+          "You can usually return to work the same day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Wave City Choose VAMA for Hair PRP Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "Life in the fast-growing townships along the delhi–meerut expressway, with long daily commutes, along with hot summers and dusty, polluted winters, shapes the concerns we see most often at our Wave City clinic. Our doctors plan Hair PRP treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Wave City Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Wave City is at Greenwood Enclave, Dream Homes, Tower 7, Sector 5, Wave City, Ghaziabad, and patients visit us from Wave City, Raj Nagar Extension, Crossings Republik, Dasna, Vijay Nagar, Pilkhuwa and the townships along the Delhi–Meerut Expressway. You can find directions and timings on our Wave City clinic page.",
+        "links": [
+          {
+            "text": "Wave City clinic page",
+            "to": "/vamaclinics-in-wave-city"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get Hair PRP treatment in Wave City?",
+            "a": "VAMA Clinics Wave City offers Hair PRP treatment at Greenwood Enclave, Dream Homes, Tower 7, Sector 5, Wave City, Ghaziabad. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does Hair PRP treatment cost in Wave City?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is Hair PRP painful?",
+            "a": "Numbing is used, so most people feel only mild discomfort. Some tenderness for a day is normal."
+          },
+          {
+            "q": "How long do Hair PRP results last?",
+            "a": "Results depend on the cause of hair loss. Most people need maintenance sessions every few months, along with treatment of the underlying cause."
+          },
+          {
+            "q": "Can I wash my hair after PRP?",
+            "a": "Usually you can wash your hair the next day. Your doctor will give you aftercare instructions."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "laser-hair-reduction-in-wave-city",
+    "path": "/laser-hair-reduction-in-wave-city",
+    "service": "laser-hair-reduction",
+    "serviceName": "Laser Hair Reduction",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
+    "city": "Wave City",
+    "citySlug": "wave-city",
+    "seoTitle": "Laser Hair Reduction in Wave City | VAMA Clinics",
+    "metaDescription": "Laser hair reduction in Wave City for face and body. Doctor-led sessions, settings for Indian skin and clear aftercare at VAMA Clinics Wave City.",
+    "keywords": [
+      "laser hair reduction in Wave City",
+      "laser hair removal in Wave City",
+      "full body laser hair removal in Wave City",
+      "laser hair reduction near me",
+      "VAMA Clinics Wave City"
+    ],
+    "h1": "Laser Hair Reduction in Wave City",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Laser hair reduction is one of the most requested treatments at our Wave City clinic, chosen by people tired of frequent waxing and threading who want smoother skin with less effort."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Wave City, every laser hair reduction plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Laser Hair Reduction page.",
+        "links": [
+          {
+            "text": "Laser Hair Reduction page",
+            "to": "/treatments/skin-treatment/laser-hair-reduction"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Laser Hair Reduction Works"
+      },
+      {
+        "type": "paragraph",
+        "text": "The laser sends light energy that is absorbed by the pigment in the hair. This heats and damages the follicle so that it produces finer, slower-growing hair, and many follicles stop growing hair altogether. Because hair grows in cycles and only actively growing hair responds, a course of sessions is needed."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Compare",
+          "Laser hair reduction",
+          "Waxing / threading",
+          "Shaving"
+        ],
+        "rows": [
+          [
+            "Lasts",
+            "Long-term reduction after a full course",
+            "3–6 weeks",
+            "1–3 days"
+          ],
+          [
+            "Ingrown hair and bumps",
+            "Usually reduced",
+            "Common",
+            "Common"
+          ],
+          [
+            "Time spent",
+            "A few sessions, then occasional top-ups",
+            "Regular visits for life",
+            "Daily or weekly"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Many Sessions Will You Need?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Most people need 6 to 8 sessions spaced 4 to 8 weeks apart, depending on the area. Facial hair, hormonal hair growth and very fine hair may need more sessions and occasional maintenance."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Face and upper lip: sessions are usually 4–6 weeks apart",
+          "Underarms and bikini line: about 4–6 weeks apart",
+          "Arms, legs, back and chest: about 6–8 weeks apart"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Is It Safe for Indian Skin?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Yes, when the laser type and settings are chosen for your skin tone and hair. Our doctors check your skin before the first session and do a patch test where needed. Temporary redness or mild swelling is common and usually settles within hours."
+      },
+      {
+        "type": "heading",
+        "text": "Before and After Your Session"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Shave the area a day before; do not wax, thread or pluck for 4 weeks before",
+          "Avoid sun exposure and tanning for two weeks before and after",
+          "Tell your doctor about medicines, recent peels or skin conditions",
+          "Use sunscreen daily and avoid hot showers, saunas and gym for 24 hours after"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Wave City Choose VAMA for Laser Hair Reduction"
+      },
+      {
+        "type": "paragraph",
+        "text": "Life in the fast-growing townships along the delhi–meerut expressway, with long daily commutes, along with hot summers and dusty, polluted winters, shapes the concerns we see most often at our Wave City clinic. Our doctors plan laser hair reduction around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Wave City Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Wave City is at Greenwood Enclave, Dream Homes, Tower 7, Sector 5, Wave City, Ghaziabad, and patients visit us from Wave City, Raj Nagar Extension, Crossings Republik, Dasna, Vijay Nagar, Pilkhuwa and the townships along the Delhi–Meerut Expressway. You can find directions and timings on our Wave City clinic page.",
+        "links": [
+          {
+            "text": "Wave City clinic page",
+            "to": "/vamaclinics-in-wave-city"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get laser hair reduction in Wave City?",
+            "a": "VAMA Clinics Wave City offers laser hair reduction at Greenwood Enclave, Dream Homes, Tower 7, Sector 5, Wave City, Ghaziabad. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does laser hair reduction cost in Wave City?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is laser hair reduction permanent?",
+            "a": "It gives long-term reduction rather than complete permanent removal. Most people see a large reduction after a full course, and some need occasional maintenance sessions."
+          },
+          {
+            "q": "Does laser hair reduction hurt?",
+            "a": "Most people describe it as a quick snapping or warm feeling. Cooling is used to keep the skin comfortable."
+          },
+          {
+            "q": "Can men get laser hair reduction?",
+            "a": "Yes. Men often treat the back, chest, shoulders and beard line, especially to reduce razor bumps."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hair-fall-treatment-in-ashiyana-lucknow",
+    "path": "/hair-fall-treatment-in-ashiyana-lucknow",
+    "service": "hair-fall-treatment",
+    "serviceName": "Hair Fall Treatment",
+    "category": "hair",
+    "servicePath": "/treatments/hair-treatment/hair-fall-treatment",
+    "city": "Ashiyana, Lucknow",
+    "citySlug": "lucknow-sharda-nagar",
+    "seoTitle": "Hair Fall Treatment in Ashiyana, Lucknow | VAMA Clinics",
+    "metaDescription": "Hair fall treatment in Ashiyana, Lucknow: find the cause with scalp checks and tests, then PRP, GFC or medical care at VAMA Clinics Ashiyana, Lucknow.",
+    "keywords": [
+      "hair fall treatment in Ashiyana, Lucknow",
+      "hair loss treatment in Ashiyana, Lucknow",
+      "hair fall doctor in Ashiyana, Lucknow",
+      "hair fall treatment near me",
+      "VAMA Clinics Ashiyana, Lucknow"
+    ],
+    "h1": "Hair Fall Treatment in Ashiyana, Lucknow",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Hair fall is one of the most common reasons people visit our Ashiyana clinic in south Lucknow, from students during exams to working adults and women after pregnancy."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Ashiyana, Lucknow, every hair fall treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Hair Fall Treatment page.",
+        "links": [
+          {
+            "text": "Hair Fall Treatment page",
+            "to": "/treatments/hair-treatment/hair-fall-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Common Causes of Hair Fall"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cause",
+          "Typical pattern"
+        ],
+        "rows": [
+          [
+            "Pattern hair loss",
+            "Receding hairline or crown thinning in men; widening parting in women"
+          ],
+          [
+            "Stress, illness or childbirth",
+            "Sudden heavy shedding 2–3 months after the event"
+          ],
+          [
+            "Low iron, vitamin D or B12",
+            "Diffuse thinning all over the scalp"
+          ],
+          [
+            "Thyroid problems and PCOS",
+            "Thinning with other symptoms"
+          ],
+          [
+            "Dandruff and scalp problems",
+            "Itching, flakes and shedding"
+          ],
+          [
+            "Alopecia areata",
+            "Round, smooth bald patches"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How We Find the Cause"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Detailed history of when hair fall started and any recent changes",
+          "Scalp examination and trichoscopy to check follicle health",
+          "Blood tests where needed, such as iron, vitamin D, B12 and thyroid",
+          "Hormonal tests for women with irregular periods or acne"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Treatment Options"
+      },
+      {
+        "type": "paragraph",
+        "text": "Treatment depends on the cause and may include prescription treatment, correction of deficiencies, Hair PRP, GFC, hair mesotherapy and scalp treatments. Where hair loss is advanced, a hair transplant may be discussed.",
+        "links": [
+          {
+            "text": "Hair PRP",
+            "to": "/treatments/hair-treatment/hair-prp"
+          },
+          {
+            "text": "GFC",
+            "to": "/treatments/hair-treatment/gfc-hair-treatment"
+          },
+          {
+            "text": "hair mesotherapy",
+            "to": "/treatments/hair-treatment/hair-mesotherapy"
+          },
+          {
+            "text": "hair transplant",
+            "to": "/treatments/hair-treatment/hair-transplant"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Results to Expect"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hair grows slowly, so most plans take three to six months before the change is clear. Reduced shedding usually comes first, followed by better density. Continuing treatment as advised helps keep the results."
+      },
+      {
+        "type": "heading",
+        "text": "Simple Habits That Help"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Eat enough protein and include iron-rich foods",
+          "Avoid crash diets and very tight hairstyles",
+          "Use a mild shampoo and treat dandruff early",
+          "Do not take supplements without testing for deficiencies"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Ashiyana, Lucknow Choose VAMA for Hair Fall Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "South lucknow's busy residential colonies and daily travel along kanpur road, along with long, hot summers and dry winters, shapes the concerns we see most often at our Ashiyana, Lucknow clinic. Our doctors plan hair fall treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Ashiyana, Lucknow Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Ashiyana, Lucknow is at Rajni Khand Road, Ruchi Khand 1, Sharda Nagar, Ashiyana, and patients visit us from Ashiyana, Sharda Nagar, Ruchi Khand, Rajni Khand, LDA Colony, Alambagh, Kanpur Road, Telibagh, Vrindavan Yojana and South City. You can find directions and timings on our Ashiyana, Lucknow clinic page.",
+        "links": [
+          {
+            "text": "Ashiyana, Lucknow clinic page",
+            "to": "/vamaclinics-in-lucknow-ashiyana"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are considering surgery for advanced hair loss, read our guide to hair transplant in Lucknow.",
+        "links": [
+          {
+            "text": "hair transplant in Lucknow",
+            "to": "/hair-transplant-in-lucknow"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get hair fall treatment in Ashiyana, Lucknow?",
+            "a": "VAMA Clinics Ashiyana, Lucknow offers hair fall treatment at Rajni Khand Road, Ruchi Khand 1, Sharda Nagar, Ashiyana. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does hair fall treatment cost in Ashiyana, Lucknow?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is it normal to lose hair every day?",
+            "a": "Losing about 50 to 100 hairs a day is normal. See a doctor if shedding clearly increases or you notice thinning or patches."
+          },
+          {
+            "q": "Can hair fall be stopped completely?",
+            "a": "Most hair fall can be controlled when the cause is treated. Pattern hair loss needs ongoing treatment to maintain results."
+          },
+          {
+            "q": "Do I need blood tests for hair fall?",
+            "a": "Often, yes. Tests for iron, vitamin D, B12 and thyroid help find treatable causes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hair-prp-in-ashiyana-lucknow",
+    "path": "/hair-prp-in-ashiyana-lucknow",
+    "service": "hair-prp",
+    "serviceName": "Hair PRP Treatment",
+    "category": "hair",
+    "servicePath": "/treatments/hair-treatment/hair-prp",
+    "city": "Ashiyana, Lucknow",
+    "citySlug": "lucknow-sharda-nagar",
+    "seoTitle": "Hair PRP Treatment in Ashiyana, Lucknow | VAMA Clinics",
+    "metaDescription": "Hair PRP treatment in Ashiyana, Lucknow for hair fall and thinning. Sessions, results timeline and doctor-led care at VAMA Clinics Ashiyana, Lucknow.",
+    "keywords": [
+      "hair PRP in Ashiyana, Lucknow",
+      "PRP for hair loss in Ashiyana, Lucknow",
+      "PRP hair treatment cost in Ashiyana, Lucknow",
+      "Hair PRP treatment near me",
+      "VAMA Clinics Ashiyana, Lucknow"
+    ],
+    "h1": "Hair PRP Treatment in Ashiyana, Lucknow",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "At our Ashiyana clinic in Sharda Nagar, Hair PRP is often chosen by people with early thinning who want to strengthen their hair before considering anything surgical."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Ashiyana, Lucknow, every Hair PRP treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Hair PRP Treatment page.",
+        "links": [
+          {
+            "text": "Hair PRP Treatment page",
+            "to": "/treatments/hair-treatment/hair-prp"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Is Hair PRP?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Platelet-Rich Plasma (PRP) is prepared from a small sample of your own blood. The blood is spun to concentrate platelets, which contain growth factors, and the plasma is then injected into thinning areas of the scalp to support weak follicles."
+      },
+      {
+        "type": "heading",
+        "text": "Who Is Hair PRP Suitable For?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Early to moderate pattern hair loss in men and women",
+          "Diffuse thinning or a widening parting",
+          "Hair fall after stress or illness, once the cause is treated",
+          "Supporting results before or after a hair transplant"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "PRP cannot regrow hair where follicles have completely stopped working, and it may not be advised with low platelets, bleeding disorders, active scalp infection or during pregnancy. You can also compare it with GFC hair treatment.",
+        "links": [
+          {
+            "text": "GFC hair treatment",
+            "to": "/treatments/hair-treatment/gfc-hair-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sessions and Results"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stage",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "Initial course",
+            "Usually 4–6 sessions about a month apart"
+          ],
+          [
+            "First changes",
+            "Reduced shedding, often within 2–3 months"
+          ],
+          [
+            "Visible thickness",
+            "Gradual improvement over 3–6 months"
+          ],
+          [
+            "Maintenance",
+            "A session every few months, as advised"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Happens During a Session?"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A small blood sample is taken, similar to a routine test",
+          "The sample is processed to prepare the PRP",
+          "The scalp is numbed for comfort",
+          "PRP is injected into thinning areas with fine needles",
+          "You can usually return to work the same day"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Ashiyana, Lucknow Choose VAMA for Hair PRP Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "South lucknow's busy residential colonies and daily travel along kanpur road, along with long, hot summers and dry winters, shapes the concerns we see most often at our Ashiyana, Lucknow clinic. Our doctors plan Hair PRP treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Ashiyana, Lucknow Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Ashiyana, Lucknow is at Rajni Khand Road, Ruchi Khand 1, Sharda Nagar, Ashiyana, and patients visit us from Ashiyana, Sharda Nagar, Ruchi Khand, Rajni Khand, LDA Colony, Alambagh, Kanpur Road, Telibagh, Vrindavan Yojana and South City. You can find directions and timings on our Ashiyana, Lucknow clinic page.",
+        "links": [
+          {
+            "text": "Ashiyana, Lucknow clinic page",
+            "to": "/vamaclinics-in-lucknow-ashiyana"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are considering surgery for advanced hair loss, read our guide to hair transplant in Lucknow.",
+        "links": [
+          {
+            "text": "hair transplant in Lucknow",
+            "to": "/hair-transplant-in-lucknow"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get Hair PRP treatment in Ashiyana, Lucknow?",
+            "a": "VAMA Clinics Ashiyana, Lucknow offers Hair PRP treatment at Rajni Khand Road, Ruchi Khand 1, Sharda Nagar, Ashiyana. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does Hair PRP treatment cost in Ashiyana, Lucknow?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Is Hair PRP painful?",
+            "a": "Numbing is used, so most people feel only mild discomfort. Some tenderness for a day is normal."
+          },
+          {
+            "q": "How long do Hair PRP results last?",
+            "a": "Results depend on the cause of hair loss. Most people need maintenance sessions every few months, along with treatment of the underlying cause."
+          },
+          {
+            "q": "Can I wash my hair after PRP?",
+            "a": "Usually you can wash your hair the next day. Your doctor will give you aftercare instructions."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pigmentation-treatment-in-ashiyana-lucknow",
+    "path": "/pigmentation-treatment-in-ashiyana-lucknow",
+    "service": "pigmentation-treatment",
+    "serviceName": "Pigmentation Treatment",
+    "category": "skin",
+    "servicePath": "/treatments/skin-treatment/pigmentation-treatment",
+    "city": "Ashiyana, Lucknow",
+    "citySlug": "lucknow-sharda-nagar",
+    "seoTitle": "Pigmentation Treatment in Ashiyana, Lucknow | VAMA Clinics",
+    "metaDescription": "Pigmentation and melasma treatment in Ashiyana, Lucknow with peels, laser and skincare. Doctor-led diagnosis at VAMA Clinics Ashiyana, Lucknow.",
+    "keywords": [
+      "pigmentation treatment in Ashiyana, Lucknow",
+      "melasma treatment in Ashiyana, Lucknow",
+      "dark spots treatment in Ashiyana, Lucknow",
+      "pigmentation treatment near me",
+      "VAMA Clinics Ashiyana, Lucknow"
+    ],
+    "h1": "Pigmentation Treatment in Ashiyana, Lucknow",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Lucknow's long, hot summers make tanning, sun spots and melasma common, and many patients visit our Ashiyana clinic when dark patches stop fading on their own."
+      },
+      {
+        "type": "paragraph",
+        "text": "At VAMA Clinics Ashiyana, Lucknow, every pigmentation treatment plan starts with a consultation, so the treatment you receive is matched to your concern. You can read the full guide on our Pigmentation Treatment page.",
+        "links": [
+          {
+            "text": "Pigmentation Treatment page",
+            "to": "/treatments/skin-treatment/pigmentation-treatment"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Know Your Type of Pigmentation"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type",
+          "What it looks like",
+          "Common causes"
+        ],
+        "rows": [
+          [
+            "Melasma",
+            "Brown-grey patches on cheeks, forehead, upper lip",
+            "Hormones, sun, heat, genetics"
+          ],
+          [
+            "Tanning and sun spots",
+            "Darker exposed areas or small brown spots",
+            "Sun exposure"
+          ],
+          [
+            "Post-acne marks",
+            "Flat dark marks after pimples",
+            "Inflammation from acne"
+          ],
+          [
+            "Freckles",
+            "Small, light-brown spots",
+            "Genetics and sun"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Because each type behaves differently, treating melasma like a simple tan can make it worse. A proper diagnosis comes first."
+      },
+      {
+        "type": "heading",
+        "text": "Treatment Options"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Prescription creams that target pigment production",
+          "Medical-grade chemical peels to lift surface pigmentation",
+          "Q-switch and other lasers for selected types of pigmentation",
+          "Microneedling and skin-brightening treatments",
+          "A strict daily sun-protection plan"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Read more about chemical peels and Q-switch laser.",
+        "links": [
+          {
+            "text": "chemical peels",
+            "to": "/treatments/skin-treatment/chemical-peels"
+          },
+          {
+            "text": "Q-switch laser",
+            "to": "/treatments/skin-treatment/q-switch-laser"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "How Long Does It Take?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tanning can improve within weeks, while melasma usually needs several months of treatment and maintenance. Melasma can return with sun or hormonal triggers, so long-term sun protection is part of every plan."
+      },
+      {
+        "type": "heading",
+        "text": "Daily Habits That Protect Your Results"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Use broad-spectrum sunscreen of SPF 30 or more every day and reapply outdoors",
+          "Wear a cap or carry an umbrella in strong sun",
+          "Avoid steroid creams and unverified fairness products",
+          "Do not pick pimples, as this leaves dark marks"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Why People in Ashiyana, Lucknow Choose VAMA for Pigmentation Treatment"
+      },
+      {
+        "type": "paragraph",
+        "text": "South lucknow's busy residential colonies and daily travel along kanpur road, along with long, hot summers and dry winters, shapes the concerns we see most often at our Ashiyana, Lucknow clinic. Our doctors plan pigmentation treatment around these local factors as well as your skin or hair type."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Doctor-led consultation and diagnosis before treatment",
+          "A written plan with the number of sessions, aftercare and cost",
+          "Settings and methods chosen for Indian skin and hair",
+          "Follow-up visits to track progress"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Our Ashiyana, Lucknow Clinic"
+      },
+      {
+        "type": "paragraph",
+        "text": "VAMA Clinics Ashiyana, Lucknow is at Rajni Khand Road, Ruchi Khand 1, Sharda Nagar, Ashiyana, and patients visit us from Ashiyana, Sharda Nagar, Ruchi Khand, Rajni Khand, LDA Colony, Alambagh, Kanpur Road, Telibagh, Vrindavan Yojana and South City. You can find directions and timings on our Ashiyana, Lucknow clinic page.",
+        "links": [
+          {
+            "text": "Ashiyana, Lucknow clinic page",
+            "to": "/vamaclinics-in-lucknow-ashiyana"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Frequently Asked Questions"
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "q": "Where can I get pigmentation treatment in Ashiyana, Lucknow?",
+            "a": "VAMA Clinics Ashiyana, Lucknow offers pigmentation treatment at Rajni Khand Road, Ruchi Khand 1, Sharda Nagar, Ashiyana. Call or WhatsApp to book a consultation."
+          },
+          {
+            "q": "What does pigmentation treatment cost in Ashiyana, Lucknow?",
+            "a": "The cost depends on the area or concern, the number of sessions and the method used. Your doctor will give you a clear estimate after the consultation, before treatment starts."
+          },
+          {
+            "q": "Can pigmentation be removed permanently?",
+            "a": "Many types can be cleared or greatly reduced, but pigmentation can return with sun exposure or hormonal changes, so maintenance and sun protection matter."
+          },
+          {
+            "q": "Is laser safe for pigmentation on Indian skin?",
+            "a": "Yes, when the right laser and settings are chosen by an experienced doctor. Some types, like melasma, need a gentle approach."
+          },
+          {
+            "q": "How many sessions will I need?",
+            "a": "It depends on the type and depth. Most people need a series of peel or laser sessions a few weeks apart."
+          }
+        ]
+      }
+    ]
   }
 ];
 

@@ -14,6 +14,7 @@ import { treatments, categories } from "./data/treatments.js";
 import { locations } from "./data/locations.js";
 import { servicePages } from "./data/servicePages.js";
 import { clinicPages } from "./data/clinicPages.js";
+import { doctorsAtClinic } from "./data/doctors.js";
 
 export const blogSlugs = blogPosts.map((p) => p.slug);
 
@@ -106,6 +107,9 @@ function clinicSchema(loc) {
     medicalSpecialty: ["Dermatology", "Trichology", "Cosmetology"],
     areaServed: loc.area ? [loc.area, loc.city] : [loc.city],
     parentOrganization: { "@id": `${SITE}/#organization` },
+    ...(doctorsAtClinic(loc.slug).length
+      ? { employee: doctorsAtClinic(loc.slug).map((d) => ({ "@type": "Person", name: d.name, jobTitle: d.role })) }
+      : {}),
   };
 }
 

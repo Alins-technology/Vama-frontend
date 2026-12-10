@@ -24,6 +24,7 @@ import AppointmentCTA from "../components/sections/AppointmentCTA";
 import ServiceCityLinks from "../components/ui/ServiceCityLinks";
 import { locations, serviceCities } from "../data/locations";
 import { getClinicPage } from "../data/clinicPages";
+import { doctorsAtClinic } from "../data/doctors";
 
 function mapsHref(address) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
@@ -200,6 +201,41 @@ export default function ClinicLocationPage({ citySlug }) {
           </section>
         );
       })}
+
+      {/* Doctors at this clinic */}
+      {doctorsAtClinic(citySlug).length > 0 && (
+        <section className="bg-panel py-16 md:py-20">
+          <div className="container-page">
+            <Reveal>
+              <Eyebrow>Our Doctors</Eyebrow>
+              <h2 className="mt-4 font-display text-2xl text-ink md:text-3xl">
+                Meet Your Doctors in {location.area || location.label.replace(/ \(.*$| Clinic.*$/, "")}
+              </h2>
+              <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-ink-soft">
+                Every treatment at our {location.area || location.label.replace(/ \(.*$| Clinic.*$/, "")} clinic starts with a consultation and is planned and supervised by our qualified team.
+              </p>
+            </Reveal>
+            <div className="mt-8 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4">
+              {doctorsAtClinic(citySlug).map((doc) => (
+                <Reveal key={doc.name}>
+                  <div className="overflow-hidden rounded-2xl border border-line bg-ivory">
+                    <img
+                      src={doc.photo}
+                      alt={`${doc.name}, ${doc.role} at VAMA Clinics ${location.city}`}
+                      loading="lazy"
+                      className="aspect-[3/4] w-full object-cover object-top"
+                    />
+                    <div className="p-4">
+                      <h3 className="font-display text-lg text-ink">{doc.name}</h3>
+                      <p className="mt-1 text-sm text-ink-soft">{doc.role}</p>
+                    </div>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Why choose this clinic */}
       <section className="bg-ivory py-16 md:py-20">
