@@ -10,6 +10,8 @@ import aishwarya from "../assets/doctors/Aishwarya.webp";
 import swapnil from "../assets/doctors/Swapnil.webp";
 import deepti from "../assets/doctors/Deepti.webp";
 import molly from "../assets/doctors/Molly.webp";
+import anubhuti from "../assets/doctors/Anubhuti.webp";
+import kajal from "../assets/doctors/Kajal.webp";
 
 // Current doctors by clinic (team list, 10 Dec 2026).
 // `slug` matches a clinic slug in data/locations.js; `slugs` lists every clinic
@@ -21,7 +23,7 @@ export const doctors = [
   // Noida
   { name: "Dr. Archana Singh", role: "MBBS, MD Dermatologist", branch: "Noida Branch", slug: "noida", photo: archana },
   { name: "Dr. Bushra Shahid", role: "MBBS, MD Dermatologist", branch: "Noida Branch", slug: "noida", photo: bushra },
-  { name: "Dr. Kajal Rajdhar", role: "BDS, PG Diploma in Clinical Cosmetology", branch: "Noida Branch", slug: "noida", photo: null },
+  { name: "Dr. Kajal Rajdhar", role: "BDS, PG Diploma in Clinical Cosmetology", branch: "Noida Branch", slug: "noida", photo: kajal },
   // Lajpat Nagar
   { name: "Dr. Dhananjay", role: "MBBS, MD Dermatologist", branch: "Lajpat Nagar Branch", slug: "lajpat-nagar", photo: dhananjay },
   { name: "Dr. Priyanka Keisham", role: "BHMS, Cosmetologist", branch: "Lajpat Nagar Branch", slug: "lajpat-nagar", photo: priyanka },
@@ -29,7 +31,7 @@ export const doctors = [
   // Lucknow (Gomti Nagar and Ashiyana)
   { name: "Dr. Neha Khan", role: "MBBS, MD Dermatologist", branch: "Lucknow (Gomti Nagar & Ashiyana)", slug: "lucknow", slugs: ["lucknow", "lucknow-sharda-nagar"], photo: null },
   { name: "Dr. Prerna", role: "BHMS, Cosmetologist", branch: "Lucknow (Gomti Nagar) Branch", slug: "lucknow", photo: prerna },
-  { name: "Dr. Anubooti", role: "BDS, Cosmetologist", branch: "Lucknow (Ashiyana) Branch", slug: "lucknow-sharda-nagar", photo: null },
+  { name: "Dr. Anubhuti", role: "BDS, Cosmetologist", branch: "Lucknow (Ashiyana) Branch", slug: "lucknow-sharda-nagar", photo: anubhuti },
   // Agra
   { name: "Dr. Nabam Nunia", role: "MBBS, Cosmetologist & Trichologist", branch: "Agra Branch", slug: "agra", photo: nabam },
   { name: "Dr. Molly Khumanthem", role: "BDS, Cosmetologist", branch: "Agra Branch", slug: "agra", photo: molly },
