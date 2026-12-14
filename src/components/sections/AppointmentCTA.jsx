@@ -44,10 +44,8 @@ export default function AppointmentCTA() {
     ].join("\n");
 
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
-    // Send the lead to WhatsApp in a background tab, then move the visitor
-    // themselves to a proper Thank You page instead of leaving them on a
-    // WhatsApp screen.
-    window.open(url, "_blank", "noopener,noreferrer");
+    // The lead goes to Privyr (sendLead above). The visitor goes straight to the
+    // Thank You page; WhatsApp only opens if they tap the button there.
     navigate("/thank-you", { state: { waLink: url } });
   };
 
@@ -118,7 +116,7 @@ export default function AppointmentCTA() {
                   type="submit"
                   className="flex w-full items-center justify-center gap-2 rounded-xl bg-brand py-3.5 text-sm font-semibold text-ivory transition-colors hover:bg-brand-dark"
                 >
-                  Book Now on WhatsApp <Send className="h-4 w-4" />
+                  Book Free Consultation <Send className="h-4 w-4" />
                 </button>
                 <p className="text-center text-[11px] text-ink-soft/70">
                   By submitting, you agree to be contacted by VAMA Solution regarding your enquiry.

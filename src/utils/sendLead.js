@@ -5,6 +5,11 @@ import { getVisit } from "./leadContext";
 export function sendLead({ name, phone, email = "", service = "", message = "", clinic = "", source = "Website" }) {
   try {
     const visit = getVisit();
+    try {
+      sessionStorage.setItem("vama_lead_sent", "1");
+    } catch {
+      /* ignore */
+    }
     return fetch("/api/lead", {
       method: "POST",
       headers: { "Content-Type": "application/json" },

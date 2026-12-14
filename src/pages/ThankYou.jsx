@@ -8,7 +8,7 @@ import { primaryPhone, whatsappNumber } from "../data/locations";
 const STEPS = [
   {
     title: "Our team reviews it",
-    text: "Your details land straight in our WhatsApp so a specialist can look at what you need.",
+    text: "Your details reach our team instantly, along with your preferred clinic and treatment.",
   },
   {
     title: "We call or message you back",
@@ -22,10 +22,8 @@ const STEPS = [
 
 /**
  * Shown right after any lead form (Booking Popup, Appointment CTA, Contact Us)
- * is submitted. The WhatsApp tab with the pre-filled message opens in the
- * background at the same time — this page is what the visitor actually
- * lands on and looks at, so it needs to reassure them the enquiry went
- * through even if they never notice the WhatsApp tab.
+ * is submitted. The lead is already sent to Privyr; WhatsApp is optional here
+ * (the button carries the pre-filled enquiry if the visitor wants to chat).
  */
 export default function ThankYou() {
   const location = useLocation();
@@ -59,8 +57,8 @@ export default function ThankYou() {
               Thank you — your request is in!
             </h1>
             <p className="mx-auto mt-4 max-w-md text-sm text-ivory/80 md:text-base">
-              We've received your details and sent them straight to our team on WhatsApp.
-              Keep an eye on WhatsApp for a message from us — or reach us directly below.
+              We've received your details and shared them with our team. We'll call or
+              WhatsApp you shortly to confirm your consultation. Want to talk sooner? Reach us below.
             </p>
           </Reveal>
 
@@ -72,7 +70,7 @@ export default function ThankYou() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 rounded-full bg-ivory px-6 py-3 text-sm font-semibold text-brand-dark shadow-lg transition-colors hover:bg-ivory/90"
               >
-                <MessageCircle className="h-4 w-4" /> Open WhatsApp
+                <MessageCircle className="h-4 w-4" /> Chat on WhatsApp
               </a>
               <a
                 href={`tel:${primaryPhone.replace(/\s/g, "")}`}
@@ -81,9 +79,6 @@ export default function ThankYou() {
                 <PhoneCall className="h-4 w-4" /> Call {primaryPhone}
               </a>
             </div>
-            <p className="mt-3 text-xs text-ivory/60">
-              Didn't see a WhatsApp tab open? Tap "Open WhatsApp" above to send your message directly.
-            </p>
           </Reveal>
         </div>
       </section>

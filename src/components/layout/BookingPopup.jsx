@@ -37,7 +37,18 @@ export default function BookingPopup() {
   const [open, setOpen] = useState(false);
   const [form, setForm] = useState({ name: "", mobile: "", service: "", clinic: "" });
 
+  // Don't show the popup on the Thank You page or after the visitor has
+  // already sent an enquiry in this visit.
+  const { pathname: currentPath } = useLocation();
+  const skipPopup = currentPath === "/thank-you" || (() => {
+    try { return sessionStorage.getItem("vama_lead_sent") === "1"; } catch { return false; }
+  })();
   useEffect(() => {
+    if (skipPopup) setOpen(false);
+  }, [skipPopup]);
+
+  useEffect(() => {
+    if (skipPopup) return;
     let timer;
     const arm = () => {
       TRIGGER_EVENTS.forEach((e) => window.removeEventListener(e, arm));
@@ -48,7 +59,7 @@ export default function BookingPopup() {
       TRIGGER_EVENTS.forEach((e) => window.removeEventListener(e, arm));
       clearTimeout(timer);
     };
-  }, []);
+  }, [skipPopup]);
 
   useEffect(() => {
     if (!open) return;
@@ -85,10 +96,8 @@ export default function BookingPopup() {
       .join("\n");
 
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
-    // Send the lead to WhatsApp in a background tab, then move the visitor
-    // themselves to a proper Thank You page instead of leaving them on a
-    // WhatsApp screen — the popup closes as part of the navigation.
-    window.open(url, "_blank", "noopener,noreferrer");
+    // The lead goes to Privyr (sendLead above). The visitor goes straight to the
+    // Thank You page; WhatsApp only opens if they tap the button there.
     setOpen(false);
     navigate("/thank-you", { state: { waLink: url } });
   };
@@ -180,7 +189,7 @@ export default function BookingPopup() {
                   type="submit"
                   className="flex w-full items-center justify-center gap-2 rounded-xl bg-brand py-3.5 text-sm font-semibold text-ivory transition-colors duration-300 hover:bg-brand-dark"
                 >
-                  Book Now on WhatsApp <MessageCircle className="h-4 w-4" />
+                  Book Free Consultation <MessageCircle className="h-4 w-4" />
                 </button>
                 <p className="text-center text-[11px] text-ink-soft/70">
                   By submitting, you agree to be contacted by VAMA regarding your enquiry.

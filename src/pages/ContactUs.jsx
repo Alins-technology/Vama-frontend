@@ -43,10 +43,8 @@ export default function ContactUs() {
       .join("\n");
 
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
-    // Send the lead to WhatsApp in a background tab, then move the visitor
-    // themselves to a proper Thank You page instead of leaving them on a
-    // WhatsApp screen.
-    window.open(url, "_blank", "noopener,noreferrer");
+    // The lead goes to Privyr (sendLead above). The visitor goes straight to the
+    // Thank You page; WhatsApp only opens if they tap the button there.
 
     navigate("/thank-you", { state: { waLink: url } });
   };
