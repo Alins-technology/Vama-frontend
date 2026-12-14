@@ -62,8 +62,7 @@ function ServiceCard({ s }) {
       <div className="absolute inset-y-0 right-0 w-[58%] overflow-hidden">
         <img
           src={s.img}
-          alt=""
-          aria-hidden="true"
+          alt={`${s.name} at VAMA Clinics`}
           width="300"
           height="380"
           loading="lazy"

@@ -49,8 +49,7 @@ export default function Navbar() {
             whileHover={{ scale: 1.04, rotate: 2 }}
             transition={{ type: "spring", stiffness: 300, damping: 15 }}
             src={vamaIcon}
-            alt=""
-            aria-hidden="true"
+            alt="VAMA Clinics logo"
             decoding="async"
             className="h-10 w-10 shrink-0 object-contain md:h-[46px] md:w-[46px]"
           />

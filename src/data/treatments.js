@@ -52,10 +52,10 @@ import photofacialImg from "../assets/Treatments/photofacial.webp";
 import rfTighteningImg from "../assets/Treatments/rf-tightening.webp";
 
 export const categories = [
-  { slug: "skin-treatment", name: "Skin Treatment", tagline: "Clear, healthy, radiant skin — backed by dermatology.", metaTitle: "Skin Treatments | Dermatology & Skin Care | VAMA Clinics", metaDescription: "Explore skin treatments at VAMA Clinics, including acne, pigmentation, laser, Botox, HydraFacial and personalized skin care options." },
-  { slug: "hair-treatment", name: "Hair Treatment", tagline: "Science-led hair restoration for natural, lasting density.", metaTitle: "Hair Treatments | Hair Transplant & Hair Care | VAMA Clinics", metaDescription: "Explore hair treatments at VAMA Clinics, including hair transplant, GFC, hair fall treatment and other personalized hair restoration options." },
-  { slug: "weight-loss", name: "Weight Loss", tagline: "Personalised, medically guided programmes for sustainable results.", metaTitle: "Weight Loss Treatment | Weight Management | VAMA Clinics", metaDescription: "Explore weight loss treatments at VAMA Clinics, including medical weight management, inch loss, body contouring and personalized care." },
-  { slug: "allergy-treatment", name: "Allergy Treatment", tagline: "Identify the trigger, treat the reaction — personalised care for skin allergies & conditions.", metaTitle: "Allergy Treatment | Skin & Allergy Care | VAMA Clinics", metaDescription: "Explore allergy treatment at VAMA Clinics with personalized care for common skin allergies, allergic reactions and related skin concerns." },
+  { slug: "skin-treatment", name: "Skin Treatment", tagline: "Clear, healthy, radiant skin — backed by dermatology.", metaTitle: "Skin Treatments | Dermatology & Skin Care | VAMA Clinics", metaDescription: "Explore skin treatments at VAMA Clinics, including acne, pigmentation, laser, Botox, HydraFacial and personalized skin care options.", intro: ["Skin concerns such as acne, acne scars, pigmentation, melasma, dullness and early signs of ageing often have more than one cause. At VAMA Clinics, a dermatologist or skin specialist first looks at your skin type, history and triggers, then suggests a plan that may combine in-clinic procedures with home care.", "The treatments below range from chemical peels, HydraFacial and laser toning to fractional CO2 laser, laser hair removal, Botox and fillers. Each page explains how the procedure works, who it suits, the number of sessions usually needed, downtime and aftercare, so you know what to expect before your consultation."] },
+  { slug: "hair-treatment", name: "Hair Treatment", tagline: "Science-led hair restoration for natural, lasting density.", metaTitle: "Hair Treatments | Hair Transplant & Hair Care | VAMA Clinics", metaDescription: "Explore hair treatments at VAMA Clinics, including hair transplant, GFC, hair fall treatment and other personalized hair restoration options.", intro: ["Hair fall and thinning can come from genetics, hormones, nutrition, stress, scalp conditions or a combination of these. At VAMA Clinics, a doctor checks your scalp, the pattern of hair loss and, where needed, blood tests before recommending a treatment.", "Options range from scalp treatments and medical care to PRP, GFC, mesotherapy and FUE hair transplant. Each page below explains how the treatment works, who it suits, the usual number of sessions, results timeline and aftercare."] },
+  { slug: "weight-loss", name: "Weight Loss", tagline: "Personalised, medically guided programmes for sustainable results.", metaTitle: "Weight Loss Treatment | Weight Management | VAMA Clinics", metaDescription: "Explore weight loss treatments at VAMA Clinics, including medical weight management, inch loss, body contouring and personalized care.", intro: ["Weight gain and stubborn fat can be linked to diet, activity, sleep, hormones, thyroid problems, PCOS or medicines. VAMA Clinics takes a doctor-led approach: we look at your health history and goals first, then plan a programme that you can follow in daily life.", "Our weight programmes combine diet and lifestyle guidance with non-surgical procedures such as body contouring, EMS body sculpting, inch loss treatment and fat dissolving mesotherapy where suitable. Non-surgical body treatments help with shape and stubborn areas; they are not a replacement for healthy eating and regular movement.", "Before starting, your doctor will explain what results are realistic for your body, how many sessions may be needed and how to maintain results. Explore the treatments below to understand how each option works and who it is meant for."] },
+  { slug: "allergy-treatment", name: "Allergy Treatment", tagline: "Identify the trigger, treat the reaction — personalised care for skin allergies & conditions.", metaTitle: "Allergy Treatment | Skin & Allergy Care | VAMA Clinics", metaDescription: "Explore allergy treatment at VAMA Clinics with personalized care for common skin allergies, allergic reactions and related skin concerns.", intro: ["Skin allergies and long-term skin conditions such as eczema, psoriasis, fungal infections, vitiligo and alopecia areata need a correct diagnosis before treatment. At VAMA Clinics, the doctor first looks for the trigger or cause, whether it is a product, food, infection, weather, stress or an immune response.", "Treatment usually combines medicines, skin barrier care and lifestyle changes, and some conditions also benefit from procedures such as phototherapy, injections or minor day-care removal. Many of these conditions can flare up again, so the plan also covers how to prevent and manage future flare-ups.", "Explore the conditions below to learn about common symptoms, causes, treatment options and when to see a doctor. If a rash spreads quickly, is very painful, or comes with swelling of the face or difficulty breathing, seek emergency care straight away."] },
 ];
 
 const commonProcess = (a, b, c, d) => [
@@ -2510,7 +2510,7 @@ export const treatments = [
     name: "Hair Thread Therapy",
     image: hairThreadImg,
     short: "Dissolvable PDO threads placed in the scalp to support thinning hair.",
-    metaTitle: "Hair Thread Therapy (PDO Threads) for Hair Loss | VAMA Clinics",
+    metaTitle: "Hair Thread Therapy (PDO Threads) for Hair Loss | VAMA",
     metaDescription:
       "Hair thread therapy at VAMA Clinics uses dissolvable PDO mono and cog threads in the scalp to support thinning hair. How it works and who it suits.",
     description:
@@ -2730,7 +2730,7 @@ export const treatments = [
     name: "Leech Therapy for Hair",
     image: leechTherapyImg,
     short: "Traditional Jalaukavacharana therapy, offered under medical supervision.",
-    metaTitle: "Leech Therapy for Hair Fall (Jalaukavacharana) | VAMA Clinics",
+    metaTitle: "Leech Therapy for Hair Fall (Jalaukavacharana) | VAMA",
     metaDescription:
       "Leech therapy for hair (Jalaukavacharana) at VAMA Clinics uses sterile, single-use medical leeches under supervision. Learn suitability and aftercare.",
     description:
@@ -2777,7 +2777,7 @@ export const treatments = [
     name: "Scalp Hydra Treatment",
     image: scalpHydraImg,
     short: "Deep-cleansing hydra facial for the scalp to manage dandruff and build-up.",
-    metaTitle: "Scalp Hydra Treatment for Dandruff & Oily Scalp | VAMA Clinics",
+    metaTitle: "Scalp Hydra Treatment for Dandruff & Oily Scalp | VAMA",
     metaDescription:
       "Scalp Hydra at VAMA Clinics deep-cleanses, exfoliates and hydrates the scalp to help manage dandruff, flakes, oil and product build-up.",
     description:
@@ -3039,7 +3039,7 @@ export const treatments = [
     name: "Carbon Laser Facial",
     image: carbonFacialImg,
     short: "Carbon peel laser facial for oily skin, open pores and instant glow.",
-    metaTitle: "Carbon Laser Facial (Carbon Peel) for Oily Skin | VAMA Clinics",
+    metaTitle: "Carbon Laser Facial (Carbon Peel) for Oily Skin | VAMA",
     metaDescription:
       "Carbon laser facial (carbon peel) at VAMA Clinics for oily skin, open pores, blackheads and dull tone, in a quick session with no downtime.",
     description:
@@ -3193,7 +3193,7 @@ export const treatments = [
     name: "Photofacial",
     image: photofacialImg,
     short: "Light-based facial for sun damage, redness and uneven tone.",
-    metaTitle: "Photofacial (IPL) for Sun Damage & Uneven Tone | VAMA Clinics",
+    metaTitle: "Photofacial (IPL) for Sun Damage & Uneven Tone | VAMA",
     metaDescription:
       "Photofacial at VAMA Clinics uses light-based technology to improve sun spots, redness, dullness and uneven tone. Learn how it works, suitability and sessions.",
     description:
@@ -3242,7 +3242,7 @@ export const treatments = [
     name: "Radiofrequency Skin Tightening",
     image: rfTighteningImg,
     short: "Non-surgical RF energy to firm mild skin laxity.",
-    metaTitle: "Radiofrequency (RF) Skin Tightening | Non-Surgical | VAMA Clinics",
+    metaTitle: "RF Skin Tightening: Non-Surgical Face & Body | VAMA Clinics",
     metaDescription:
       "Radiofrequency skin tightening at VAMA Clinics uses controlled heat to stimulate collagen and firm mild skin laxity on the face, neck and body. No downtime.",
     description:
@@ -3294,7 +3294,7 @@ export const treatments = [
     name: "HIFU Treatment",
     image: faceLiftingImg,
     short: "Focused ultrasound for non-surgical lifting of the face and neck.",
-    metaTitle: "HIFU Treatment | Non-Surgical Face & Neck Lift | VAMA Clinics",
+    metaTitle: "HIFU Treatment: Non-Surgical Face & Neck Lift | VAMA",
     metaDescription:
       "HIFU at VAMA Clinics uses focused ultrasound to lift and tighten the face, jawline and neck without surgery. Results, sessions and suitability.",
     description:
@@ -3440,7 +3440,7 @@ export const treatments = [
     name: "Face Mesotherapy",
     image: facePrpImg,
     short: "Micro-injections of skin actives for glow, hydration and tone.",
-    metaTitle: "Face Mesotherapy for Glow, Hydration & Dullness | VAMA Clinics",
+    metaTitle: "Face Mesotherapy for Glow, Hydration & Dullness | VAMA",
     metaDescription:
       "Face mesotherapy at VAMA Clinics delivers vitamins, hyaluronic acid and skin actives through micro-injections to improve glow, hydration and dull, uneven skin.",
     description:
@@ -4008,7 +4008,7 @@ export const treatments = [
     name: "Ear Lobe Repair",
     image: moleImg,
     short: "Non-surgical and surgical repair for stretched or torn earlobes.",
-    metaTitle: "Ear Lobe Repair | Torn & Stretched Earlobe Repair | VAMA Clinics",
+    metaTitle: "Ear Lobe Repair for Torn & Stretched Earlobes | VAMA Clinics",
     metaDescription:
       "Ear lobe repair at VAMA Clinics fixes stretched and torn earlobes with non-surgical and surgical options under local anaesthesia.",
     description:

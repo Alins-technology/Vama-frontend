@@ -36,6 +36,11 @@ export default function TreatmentCategory() {
       <section className="bg-ivory py-20 md:py-28">
         <div className="container-page">
           <SectionHeading eyebrow={cat.name} title={cat.tagline} align="center" />
+          {cat.intro && (
+            <div className="mx-auto mt-8 max-w-3xl space-y-4 text-center text-[15px] leading-relaxed text-ink-soft">
+              {cat.intro.map((para, i) => <p key={i}>{para}</p>)}
+            </div>
+          )}
 
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {items.map((t, i) => (

@@ -9,8 +9,8 @@ export const servicePages = [
     "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "city": "Noida",
     "citySlug": "noida",
-    "seoTitle": "Laser Hair Reduction in Noida | VAMA Clinics",
-    "metaDescription": "Laser hair reduction in Noida for face and body. Doctor-led sessions, settings for Indian skin and clear aftercare at VAMA Clinics Noida.",
+    "seoTitle": "Laser Hair Removal in Noida | VAMA Clinics",
+    "metaDescription": "Laser hair removal (laser hair reduction) in Noida for face and body. Doctor-led sessions, settings for Indian skin at VAMA Clinics Noida.",
     "keywords": [
       "laser hair reduction in Noida",
       "laser hair removal in Noida",
@@ -18,7 +18,7 @@ export const servicePages = [
       "laser hair reduction near me",
       "VAMA Clinics Noida"
     ],
-    "h1": "Laser Hair Reduction in Noida",
+    "h1": "Laser Hair Removal (Reduction) in Noida",
     "blocks": [
       {
         "type": "lead",
@@ -179,8 +179,8 @@ export const servicePages = [
     "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "city": "Indirapuram",
     "citySlug": "indirapuram",
-    "seoTitle": "Laser Hair Reduction in Indirapuram | VAMA Clinics",
-    "metaDescription": "Laser hair reduction in Indirapuram for face and body. Doctor-led sessions, settings for Indian skin and clear aftercare at VAMA Clinics Indirapuram.",
+    "seoTitle": "Laser Hair Removal in Indirapuram | VAMA Clinics",
+    "metaDescription": "Laser hair removal (laser hair reduction) in Indirapuram for face and body. Doctor-led sessions, settings for Indian skin at VAMA Clinics Indirapuram.",
     "keywords": [
       "laser hair reduction in Indirapuram",
       "laser hair removal in Indirapuram",
@@ -188,7 +188,7 @@ export const servicePages = [
       "laser hair reduction near me",
       "VAMA Clinics Indirapuram"
     ],
-    "h1": "Laser Hair Reduction in Indirapuram",
+    "h1": "Laser Hair Removal (Reduction) in Indirapuram",
     "blocks": [
       {
         "type": "lead",
@@ -349,8 +349,8 @@ export const servicePages = [
     "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "city": "Lajpat Nagar",
     "citySlug": "lajpat-nagar",
-    "seoTitle": "Laser Hair Reduction in Lajpat Nagar | VAMA Clinics",
-    "metaDescription": "Laser hair reduction in Lajpat Nagar for face and body. Doctor-led sessions, settings for Indian skin and clear aftercare at VAMA Clinics Lajpat Nagar.",
+    "seoTitle": "Laser Hair Removal in Lajpat Nagar | VAMA Clinics",
+    "metaDescription": "Laser hair removal (laser hair reduction) in Lajpat Nagar for face and body. Doctor-led sessions, settings for Indian skin at VAMA Clinics Lajpat Nagar.",
     "keywords": [
       "laser hair reduction in Lajpat Nagar",
       "laser hair removal in Lajpat Nagar",
@@ -358,7 +358,7 @@ export const servicePages = [
       "laser hair reduction near me",
       "VAMA Clinics Lajpat Nagar"
     ],
-    "h1": "Laser Hair Reduction in Lajpat Nagar",
+    "h1": "Laser Hair Removal (Reduction) in Lajpat Nagar",
     "blocks": [
       {
         "type": "lead",
@@ -519,8 +519,8 @@ export const servicePages = [
     "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "city": "Lucknow",
     "citySlug": "lucknow",
-    "seoTitle": "Laser Hair Reduction in Lucknow | VAMA Clinics",
-    "metaDescription": "Laser hair reduction in Lucknow for face and body. Doctor-led sessions, settings for Indian skin and clear aftercare at VAMA Clinics Lucknow.",
+    "seoTitle": "Laser Hair Removal in Lucknow | VAMA Clinics",
+    "metaDescription": "Laser hair removal (laser hair reduction) in Lucknow for face and body. Doctor-led sessions, settings for Indian skin at VAMA Clinics Lucknow.",
     "keywords": [
       "laser hair reduction in Lucknow",
       "laser hair removal in Lucknow",
@@ -528,7 +528,7 @@ export const servicePages = [
       "laser hair reduction near me",
       "VAMA Clinics Lucknow"
     ],
-    "h1": "Laser Hair Reduction in Lucknow",
+    "h1": "Laser Hair Removal (Reduction) in Lucknow",
     "blocks": [
       {
         "type": "lead",
@@ -689,8 +689,8 @@ export const servicePages = [
     "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "city": "Agra",
     "citySlug": "agra",
-    "seoTitle": "Laser Hair Reduction in Agra | VAMA Clinics",
-    "metaDescription": "Laser hair reduction in Agra for face and body. Doctor-led sessions, settings for Indian skin and clear aftercare at VAMA Clinics Agra.",
+    "seoTitle": "Laser Hair Removal in Agra | VAMA Clinics",
+    "metaDescription": "Laser hair removal (laser hair reduction) in Agra for face and body. Doctor-led sessions, settings for Indian skin at VAMA Clinics Agra.",
     "keywords": [
       "laser hair reduction in Agra",
       "laser hair removal in Agra",
@@ -698,7 +698,7 @@ export const servicePages = [
       "laser hair reduction near me",
       "VAMA Clinics Agra"
     ],
-    "h1": "Laser Hair Reduction in Agra",
+    "h1": "Laser Hair Removal (Reduction) in Agra",
     "blocks": [
       {
         "type": "lead",
@@ -859,8 +859,8 @@ export const servicePages = [
     "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "city": "Kanpur",
     "citySlug": "kanpur",
-    "seoTitle": "Laser Hair Reduction in Kanpur | VAMA Clinics",
-    "metaDescription": "Laser hair reduction in Kanpur for face and body. Doctor-led sessions, settings for Indian skin and clear aftercare at VAMA Clinics Kanpur.",
+    "seoTitle": "Laser Hair Removal in Kanpur | VAMA Clinics",
+    "metaDescription": "Laser hair removal (laser hair reduction) in Kanpur for face and body. Doctor-led sessions, settings for Indian skin at VAMA Clinics Kanpur.",
     "keywords": [
       "laser hair reduction in Kanpur",
       "laser hair removal in Kanpur",
@@ -868,7 +868,7 @@ export const servicePages = [
       "laser hair reduction near me",
       "VAMA Clinics Kanpur"
     ],
-    "h1": "Laser Hair Reduction in Kanpur",
+    "h1": "Laser Hair Removal (Reduction) in Kanpur",
     "blocks": [
       {
         "type": "lead",
@@ -2110,7 +2110,7 @@ export const servicePages = [
     "city": "Noida",
     "citySlug": "noida",
     "seoTitle": "Acne Scar Treatment in Noida | VAMA Clinics",
-    "metaDescription": "Acne scar treatment in Noida with laser, microneedling, subcision and peels. Doctor-led plans at VAMA Clinics Noida.",
+    "metaDescription": "Acne scar treatment in Noida with fractional laser, microneedling, subcision and peels. Doctor-led plans for your scar type at VAMA Clinics Noida.",
     "keywords": [
       "acne scar treatment in Noida",
       "acne scar removal in Noida",
@@ -2294,7 +2294,7 @@ export const servicePages = [
     "city": "Indirapuram",
     "citySlug": "indirapuram",
     "seoTitle": "Acne Scar Treatment in Indirapuram | VAMA Clinics",
-    "metaDescription": "Acne scar treatment in Indirapuram with laser, microneedling, subcision and peels. Doctor-led plans at VAMA Clinics Indirapuram.",
+    "metaDescription": "Acne scar treatment in Indirapuram with fractional laser, microneedling, subcision and peels. Doctor-led plans for your scar type at VAMA Clinics Indirapuram.",
     "keywords": [
       "acne scar treatment in Indirapuram",
       "acne scar removal in Indirapuram",
@@ -2478,7 +2478,7 @@ export const servicePages = [
     "city": "Lajpat Nagar",
     "citySlug": "lajpat-nagar",
     "seoTitle": "Acne Scar Treatment in Lajpat Nagar | VAMA Clinics",
-    "metaDescription": "Acne scar treatment in Lajpat Nagar with laser, microneedling, subcision and peels. Doctor-led plans at VAMA Clinics Lajpat Nagar.",
+    "metaDescription": "Acne scar treatment in Lajpat Nagar with fractional laser, microneedling, subcision and peels. Doctor-led plans for your scar type at VAMA Clinics Lajpat Nagar.",
     "keywords": [
       "acne scar treatment in Lajpat Nagar",
       "acne scar removal in Lajpat Nagar",
@@ -2662,7 +2662,7 @@ export const servicePages = [
     "city": "Lucknow",
     "citySlug": "lucknow",
     "seoTitle": "Acne Scar Treatment in Lucknow | VAMA Clinics",
-    "metaDescription": "Acne scar treatment in Lucknow with laser, microneedling, subcision and peels. Doctor-led plans at VAMA Clinics Lucknow.",
+    "metaDescription": "Acne scar treatment in Lucknow with fractional laser, microneedling, subcision and peels. Doctor-led plans for your scar type at VAMA Clinics Lucknow.",
     "keywords": [
       "acne scar treatment in Lucknow",
       "acne scar removal in Lucknow",
@@ -2846,7 +2846,7 @@ export const servicePages = [
     "city": "Agra",
     "citySlug": "agra",
     "seoTitle": "Acne Scar Treatment in Agra | VAMA Clinics",
-    "metaDescription": "Acne scar treatment in Agra with laser, microneedling, subcision and peels. Doctor-led plans at VAMA Clinics Agra.",
+    "metaDescription": "Acne scar treatment in Agra with fractional laser, microneedling, subcision and peels. Doctor-led plans for your scar type at VAMA Clinics Agra.",
     "keywords": [
       "acne scar treatment in Agra",
       "acne scar removal in Agra",
@@ -3030,7 +3030,7 @@ export const servicePages = [
     "city": "Kanpur",
     "citySlug": "kanpur",
     "seoTitle": "Acne Scar Treatment in Kanpur | VAMA Clinics",
-    "metaDescription": "Acne scar treatment in Kanpur with laser, microneedling, subcision and peels. Doctor-led plans at VAMA Clinics Kanpur.",
+    "metaDescription": "Acne scar treatment in Kanpur with fractional laser, microneedling, subcision and peels. Doctor-led plans for your scar type at VAMA Clinics Kanpur.",
     "keywords": [
       "acne scar treatment in Kanpur",
       "acne scar removal in Kanpur",
@@ -3214,7 +3214,7 @@ export const servicePages = [
     "city": "Noida",
     "citySlug": "noida",
     "seoTitle": "Pigmentation Treatment in Noida | VAMA Clinics",
-    "metaDescription": "Pigmentation and melasma treatment in Noida with peels, laser and skincare. Doctor-led diagnosis at VAMA Clinics Noida.",
+    "metaDescription": "Pigmentation and melasma treatment in Noida with peels, laser toning and skincare. Doctor-led diagnosis and plans at VAMA Clinics Noida.",
     "keywords": [
       "pigmentation treatment in Noida",
       "melasma treatment in Noida",
@@ -3397,7 +3397,7 @@ export const servicePages = [
     "city": "Indirapuram",
     "citySlug": "indirapuram",
     "seoTitle": "Pigmentation Treatment in Indirapuram | VAMA Clinics",
-    "metaDescription": "Pigmentation and melasma treatment in Indirapuram with peels, laser and skincare. Doctor-led diagnosis at VAMA Clinics Indirapuram.",
+    "metaDescription": "Pigmentation and melasma treatment in Indirapuram with peels, laser toning and skincare. Doctor-led diagnosis and plans at VAMA Clinics Indirapuram.",
     "keywords": [
       "pigmentation treatment in Indirapuram",
       "melasma treatment in Indirapuram",
@@ -3580,7 +3580,7 @@ export const servicePages = [
     "city": "Lajpat Nagar",
     "citySlug": "lajpat-nagar",
     "seoTitle": "Pigmentation Treatment in Lajpat Nagar | VAMA Clinics",
-    "metaDescription": "Pigmentation and melasma treatment in Lajpat Nagar with peels, laser and skincare. Doctor-led diagnosis at VAMA Clinics Lajpat Nagar.",
+    "metaDescription": "Pigmentation and melasma treatment in Lajpat Nagar with peels, laser toning and skincare. Doctor-led diagnosis and plans at VAMA Clinics Lajpat Nagar.",
     "keywords": [
       "pigmentation treatment in Lajpat Nagar",
       "melasma treatment in Lajpat Nagar",
@@ -3763,7 +3763,7 @@ export const servicePages = [
     "city": "Lucknow",
     "citySlug": "lucknow",
     "seoTitle": "Pigmentation Treatment in Lucknow | VAMA Clinics",
-    "metaDescription": "Pigmentation and melasma treatment in Lucknow with peels, laser and skincare. Doctor-led diagnosis at VAMA Clinics Lucknow.",
+    "metaDescription": "Pigmentation and melasma treatment in Lucknow with peels, laser toning and skincare. Doctor-led diagnosis and plans at VAMA Clinics Lucknow.",
     "keywords": [
       "pigmentation treatment in Lucknow",
       "melasma treatment in Lucknow",
@@ -3946,7 +3946,7 @@ export const servicePages = [
     "city": "Agra",
     "citySlug": "agra",
     "seoTitle": "Pigmentation Treatment in Agra | VAMA Clinics",
-    "metaDescription": "Pigmentation and melasma treatment in Agra with peels, laser and skincare. Doctor-led diagnosis at VAMA Clinics Agra.",
+    "metaDescription": "Pigmentation and melasma treatment in Agra with peels, laser toning and skincare. Doctor-led diagnosis and plans at VAMA Clinics Agra.",
     "keywords": [
       "pigmentation treatment in Agra",
       "melasma treatment in Agra",
@@ -4129,7 +4129,7 @@ export const servicePages = [
     "city": "Kanpur",
     "citySlug": "kanpur",
     "seoTitle": "Pigmentation Treatment in Kanpur | VAMA Clinics",
-    "metaDescription": "Pigmentation and melasma treatment in Kanpur with peels, laser and skincare. Doctor-led diagnosis at VAMA Clinics Kanpur.",
+    "metaDescription": "Pigmentation and melasma treatment in Kanpur with peels, laser toning and skincare. Doctor-led diagnosis and plans at VAMA Clinics Kanpur.",
     "keywords": [
       "pigmentation treatment in Kanpur",
       "melasma treatment in Kanpur",
@@ -12047,8 +12047,8 @@ export const servicePages = [
     "servicePath": "/treatments/skin-treatment/laser-hair-reduction",
     "city": "Wave City",
     "citySlug": "wave-city",
-    "seoTitle": "Laser Hair Reduction in Wave City | VAMA Clinics",
-    "metaDescription": "Laser hair reduction in Wave City for face and body. Doctor-led sessions, settings for Indian skin and clear aftercare at VAMA Clinics Wave City.",
+    "seoTitle": "Laser Hair Removal in Wave City | VAMA Clinics",
+    "metaDescription": "Laser hair removal (laser hair reduction) in Wave City for face and body. Doctor-led sessions, settings for Indian skin at VAMA Clinics Wave City.",
     "keywords": [
       "laser hair reduction in Wave City",
       "laser hair removal in Wave City",
@@ -12056,7 +12056,7 @@ export const servicePages = [
       "laser hair reduction near me",
       "VAMA Clinics Wave City"
     ],
-    "h1": "Laser Hair Reduction in Wave City",
+    "h1": "Laser Hair Removal (Reduction) in Wave City",
     "blocks": [
       {
         "type": "lead",
@@ -12601,7 +12601,7 @@ export const servicePages = [
     "city": "Ashiyana, Lucknow",
     "citySlug": "lucknow-sharda-nagar",
     "seoTitle": "Pigmentation Treatment in Ashiyana, Lucknow | VAMA Clinics",
-    "metaDescription": "Pigmentation and melasma treatment in Ashiyana, Lucknow with peels, laser and skincare. Doctor-led diagnosis at VAMA Clinics Ashiyana, Lucknow.",
+    "metaDescription": "Pigmentation and melasma treatment in Ashiyana, Lucknow with peels, laser toning and skincare. Doctor-led diagnosis and plans at VAMA Clinics Ashiyana, Lucknow.",
     "keywords": [
       "pigmentation treatment in Ashiyana, Lucknow",
       "melasma treatment in Ashiyana, Lucknow",

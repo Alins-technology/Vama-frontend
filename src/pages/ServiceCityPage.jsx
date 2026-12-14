@@ -1,5 +1,6 @@
 import { Navigate, Link } from "react-router-dom";
 import { Sparkles, Scissors, MapPin, Phone, MessageCircle } from "lucide-react";
+import RelatedBlogs from "../components/ui/RelatedBlogs";
 import Seo from "../components/Seo";
 import PageHero from "../components/layout/PageHero";
 import Reveal from "../components/ui/Reveal";
@@ -91,6 +92,7 @@ export default function ServiceCityPage({ slug }) {
         </div>
       </section>
 
+      <RelatedBlogs service={page.service} name={page.serviceName} city={page.city} title={`${page.serviceName}: Related Reading`} />
       <TestimonialsSection />
       <AppointmentCTA />
     </>

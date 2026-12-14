@@ -10,10 +10,10 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Advanced Hair, Skin, Weight Loss & Allergy Clinic"
-        titleOverride="Advanced Hair, Skin, Weight Loss & Allergy Clinic"
-        description="VAMA Clinics offers personalized skin, hair, laser and weight loss treatments with expert guidance across multiple clinic locations in India."
-        keywords="hair transplant clinic Noida, skin clinic Indirapuram, best dermatologist Ghaziabad, hair fall treatment, acne scar treatment, weight loss clinic, allergy treatment clinic, VAMA Advanced Hair & Skin Clinic"
+        title="VAMA Clinics | Skin & Hair Clinic in Delhi NCR, Lucknow"
+        titleOverride="VAMA Clinics | Skin & Hair Clinic in Delhi NCR, Lucknow"
+        description="VAMA Clinics: dermatologists and skin specialists for acne, pigmentation, hair fall, hair transplant and laser hair removal in Noida, Delhi, Lucknow and more."
+        keywords="dermatologist in Noida, skin specialist in Lucknow, skin clinic in Kanpur, skin specialist in Agra, hair transplant clinic Noida, skin clinic Indirapuram, best dermatologist Ghaziabad, hair fall treatment, acne scar treatment, weight loss clinic, allergy treatment clinic, VAMA Advanced Hair & Skin Clinic"
       />
       <HomeHero />
       <Suspense fallback={<div className="min-h-screen" aria-hidden />}>

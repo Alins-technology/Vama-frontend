@@ -1,5 +1,6 @@
 import { Navigate, Link } from "react-router-dom";
 import { Scissors, MapPin, ArrowRight } from "lucide-react";
+import RelatedBlogs from "../components/ui/RelatedBlogs";
 import Seo from "../components/Seo";
 import PageHero from "../components/layout/PageHero";
 import Reveal from "../components/ui/Reveal";
@@ -107,6 +108,7 @@ export default function HairTransplantLocationPage({ citySlug }) {
         </div>
       </section>
 
+      <RelatedBlogs service="hair-transplant" city={page.city} title="Hair Transplant: Related Reading" />
       <TestimonialsSection />
       <AppointmentCTA />
     </>

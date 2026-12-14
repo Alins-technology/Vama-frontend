@@ -20,11 +20,12 @@ export const clinicPages = [
   {
     slug: "indirapuram",
     path: "/vamaclinics-in-indirapuram",
-    seoTitle: "VAMA Clinics Indirapuram | Skin, Hair & Laser",
+    seoTitle: "Dermatologist & Skin Specialist in Indirapuram | VAMA",
     metaDescription:
-      "Visit VAMA Clinics in Indirapuram for hair, skin, laser and weight loss treatments with personalized care from experienced professionals.",
-    heroTitle: "VAMA Clinics in Indirapuram",
+      "MD dermatologist and skin specialist in Indirapuram, Ghaziabad. Acne, pigmentation, hair fall, hair transplant and laser hair removal at VAMA Clinics.",
+    heroTitle: "Dermatologist & Skin Clinic in Indirapuram",
     intro: [
+      "Looking for a dermatologist or skin specialist in Indirapuram? Consultations at this clinic are led by an MD dermatologist, who checks your skin, hair or scalp concern before any treatment is planned.",
       "VAMA Clinics provides a comprehensive range of skin, hair, laser and weight-management treatments in Indirapuram, Ghaziabad. From hair loss and hair transplantation to acne scars, pigmentation, skin rejuvenation, laser hair reduction and weight-management concerns, treatment plans are tailored to individual needs.",
       "Located at Rajhans Plaza, Ahinsa Khand-1, Indirapuram, VAMA Advanced Skin and Hair Clinic serves patients from Indirapuram and nearby areas. The clinic's services include skin treatments, hair treatments, laser procedures and slimming/weight-management solutions.",
     ],
@@ -137,11 +138,12 @@ export const clinicPages = [
   {
     slug: "agra",
     path: "/vamaclinics-in-agra",
-    seoTitle: "VAMA Clinics Agra | Skin, Hair & Weight Loss | Vama Clinics",
+    seoTitle: "Skin Specialist & Hair Clinic in Agra | VAMA Clinics",
     metaDescription:
-      "Visit VAMA Clinics in Agra for hair, skin, laser and weight loss treatments with personalized care and treatment options based on your needs.",
-    heroTitle: "VAMA Clinics – Agra",
+      "Skin specialist and hair clinic in Agra for acne, pigmentation, melasma, hair fall, GFC, hair transplant and laser hair removal. Doctor-led care at VAMA.",
+    heroTitle: "Skin Specialist & Hair Clinic in Agra",
     intro: [
+      "Looking for a skin specialist or hair clinic in Agra? Every plan at this clinic starts with a doctor's consultation, so your skin, hair or scalp concern is assessed before any treatment is chosen.",
       "Your skin, hair and body can change with age, lifestyle, hormones, genetics and environmental factors. Finding the right treatment therefore starts with understanding the concern rather than choosing a procedure simply because it is popular.",
       "VAMA Clinics in Agra offers a broad range of treatments for skin, hair, laser and weight-management concerns — from hair restoration and hair-loss management to acne-scar treatment, pigmentation care, facial rejuvenation, laser hair reduction and medically guided weight-management solutions. The aim is to help patients understand their options and choose treatments according to their individual needs, skin or hair condition and realistic expectations.",
     ],
@@ -273,11 +275,12 @@ export const clinicPages = [
   {
     slug: "lajpat-nagar",
     path: "/vamaclinics-in-lajpat-nagar",
-    seoTitle: "VAMA Clinics Lajpat Nagar | Skin, Hair & Laser",
+    seoTitle: "Dermatologist & Skin Specialist in Lajpat Nagar | VAMA",
     metaDescription:
-      "Visit VAMA Clinics in Lajpat Nagar for hair, skin, laser and weight loss treatments with personalized care and treatment options.",
-    heroTitle: "VAMA Clinics – Lajpat Nagar",
+      "MD dermatologist and skin specialist in Lajpat Nagar, Delhi. Acne, pigmentation, hair fall, hair transplant and laser hair removal at VAMA Clinics.",
+    heroTitle: "Dermatologist & Skin Clinic in Lajpat Nagar, Delhi",
     intro: [
+      "Looking for a dermatologist or skin specialist in Lajpat Nagar or South Delhi? Consultations at this clinic are led by an MD dermatologist, who assesses your concern before any treatment is planned.",
       "Healthy skin, fuller-looking hair and effective weight management often require a personalized approach. VAMA Clinics – Lajpat Nagar offers a comprehensive range of skin, hair, laser and weight-management treatments, helping patients address cosmetic and aesthetic concerns through professionally guided treatment options.",
       "From hair loss and hair transplantation to acne scars, pigmentation, skin rejuvenation, laser hair reduction and weight-management concerns, each treatment plan can be selected according to the individual's condition, expectations and suitability. The clinic serves patients from Lajpat Nagar, South Delhi and nearby areas looking for professional skin, hair and aesthetic care.",
     ],
@@ -392,11 +395,12 @@ export const clinicPages = [
   {
     slug: "noida",
     path: "/vamaclinics-in-noida",
-    seoTitle: "VAMA Clinics Noida | Skin, Hair & Weight Loss",
+    seoTitle: "Dermatologist & Skin Specialist in Noida | VAMA Clinics",
     metaDescription:
-      "Visit VAMA Clinics in Noida for hair, skin, laser and weight loss treatments with personalized care and treatment options based on your needs.",
-    heroTitle: "VAMA Clinics in Noida",
+      "MD dermatologists and skin specialists in Sector 70, Noida. Acne, pigmentation, hair fall, hair transplant and laser hair removal at VAMA Clinics.",
+    heroTitle: "Dermatologist & Skin Clinic in Noida",
     intro: [
+      "Looking for a dermatologist or skin specialist in Noida? Consultations at our Sector 70 clinic are led by MD dermatologists, who check your skin, hair or scalp concern before any treatment is planned.",
       "Healthy skin, stronger-looking hair and a confident appearance often require more than a single treatment. VAMA Clinics in Noida provides a comprehensive range of skin, hair, laser and weight-management treatments designed around individual concerns and treatment goals.",
       "From acne scars, pigmentation and skin ageing to hair loss, hair transplantation, unwanted hair and weight-management concerns, our approach focuses on understanding the concern first and then selecting an appropriate treatment plan. Vama Advanced Hair and Skin Clinic is located in Sector 70, Noida, and provides services including dermatology, hair restoration, laser treatments, hair removal and aesthetic care.",
     ],
@@ -505,11 +509,12 @@ export const clinicPages = [
   {
     slug: "lucknow",
     path: "/vamaclinics-in-lucknow",
-    seoTitle: "VAMA Clinics Lucknow | Skin, Hair & Weight Loss",
+    seoTitle: "Dermatologist & Skin Specialist in Lucknow | VAMA Clinics",
     metaDescription:
-      "Visit VAMA Clinics in Lucknow for hair, skin, laser and weight loss treatments with personalized care from experienced professionals.",
-    heroTitle: "VAMA Clinics Lucknow",
+      "MD dermatologist and skin specialist in Gomti Nagar, Lucknow. Acne, pigmentation, hair fall, hair transplant and laser hair removal at VAMA Clinics.",
+    heroTitle: "Dermatologist & Skin Clinic in Lucknow",
     intro: [
+      "Looking for a dermatologist or skin specialist in Lucknow? Consultations at our Gomti Nagar clinic are led by an MD dermatologist, who assesses your skin, hair or scalp concern before any treatment is planned.",
       "At VAMA Advanced Hair & Skin Clinic, we bring together medical expertise, certified dermatologists and US-FDA-cleared technologies to provide comprehensive aesthetic and wellness care in Lucknow. Rather than applying generic treatment packages, our specialists focus on root-cause diagnosis, ensuring that each patient receives a clinical plan matched to their exact skin, hair and body requirements.",
     ],
     categories: [
@@ -596,11 +601,12 @@ export const clinicPages = [
   {
     slug: "kanpur",
     path: "/vamaclinics-in-kanpur",
-    seoTitle: "VAMA Clinics Kanpur | Skin, Hair & Weight Loss",
+    seoTitle: "Skin Specialist & Hair Clinic in Kanpur | VAMA Clinics",
     metaDescription:
-      "Visit VAMA Clinics in Kanpur for hair, skin, laser and weight loss treatments with personalized care and treatment options for your needs.",
-    heroTitle: "VAMA Clinics Kanpur",
+      "Skin specialist and hair clinic in Kanpur for acne, pigmentation, hair fall, PRP, hair transplant and laser hair removal. Doctor-led care at VAMA Clinics.",
+    heroTitle: "Skin Specialist & Hair Clinic in Kanpur",
     intro: [
+      "Looking for a skin specialist or hair clinic in Kanpur? Every plan at this clinic starts with a doctor's consultation, so your skin, hair or scalp concern is assessed before any treatment is chosen.",
       "Skin, hair and body concerns are different for every individual. While one person may be looking for a solution for hair thinning, another may want to improve acne scars, pigmentation, unwanted hair or weight-related concerns.",
       "VAMA Clinics in Kanpur offers a diverse range of dermatology, hair restoration, aesthetic, laser and weight-management services under one roof. The focus is on understanding each patient's concern and recommending an appropriate treatment based on their individual requirements. Serving patients across Kanpur and surrounding areas, VAMA Clinics provides treatment options ranging from advanced hair restoration to skin rejuvenation and body-management procedures.",
     ],
@@ -725,7 +731,7 @@ export const clinicPages = [
     "slug": "wave-city",
     "path": "/vamaclinics-in-wave-city",
     "seoTitle": "Skin & Hair Clinic in Wave City, Ghaziabad | VAMA",
-    "metaDescription": "Dermatologist-led skin, hair, laser and weight care at VAMA Clinics, Wave City, Ghaziabad. Acne, pigmentation, hair fall and laser hair reduction.",
+    "metaDescription": "Doctor-led skin, hair, laser and weight care at VAMA Clinics, Wave City, Ghaziabad. Acne, pigmentation, hair fall and laser hair removal.",
     "heroTitle": "Skin & Hair Clinic in Wave City, Ghaziabad",
     "intro": [
       "Wave City has grown into one of Ghaziabad's busiest new townships, and with it has grown the need for good skin and hair care close to home. VAMA Clinics in Wave City brings doctor-led dermatology, hair care, laser and weight management to residents who would otherwise travel to Indirapuram, Noida or Delhi for a consultation.",
@@ -986,7 +992,7 @@ export const clinicPages = [
   {
     "slug": "lucknow-sharda-nagar",
     "path": "/vamaclinics-in-lucknow-ashiyana",
-    "seoTitle": "Skin & Hair Clinic in Ashiyana, Lucknow | VAMA Clinics",
+    "seoTitle": "Skin Specialist & Hair Clinic in Ashiyana, Lucknow | VAMA",
     "metaDescription": "Doctor-led skin, hair, laser and weight care at VAMA Clinics, Sharda Nagar near Ashiyana, Lucknow. Acne, pigmentation, hair fall and laser care.",
     "heroTitle": "Skin & Hair Clinic in Ashiyana, Lucknow",
     "intro": [

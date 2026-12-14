@@ -302,12 +302,6 @@
       "permanent": true
     }
   ],
-  "rewrites": [
-    {
-      "source": "/((?!api/).*)",
-      "destination": "/_spa.html"
-    }
-  ],
   "headers": [
     {
       "source": "/assets/(.*)",

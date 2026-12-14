@@ -39,17 +39,18 @@ export default function HomeHero() {
 
       <div className="container-page relative grid gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
         <div>
+          <h1>
           <span
-            className="hero-fade-up inline-flex items-center gap-2 rounded-full border border-ivory/20 bg-ivory/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-gold-light backdrop-blur-sm"
+            className="hero-fade-up inline-flex items-center gap-2 rounded-2xl font-sans md:rounded-full border border-ivory/20 bg-ivory/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-gold-light backdrop-blur-sm"
           >
             <span className="relative flex h-1.5 w-1.5">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-gold-light/70" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-gold-light" />
             </span>
-            Skin · Hair · Laser · Slimming
+            Skin &amp; Hair Clinics · Delhi NCR · Lucknow · Kanpur · Agra
           </span>
-
-          <h1 className="mt-6 overflow-hidden font-display text-[2.6rem] leading-[1.05] md:text-6xl lg:text-[4rem]">
+            <span className="sr-only"> – </span>
+          <span className="mt-6 block overflow-hidden font-display text-[2.6rem] leading-[1.05] md:text-6xl lg:text-[4rem]">
             <span className="mr-4 inline-block overflow-hidden">
               <span className="hero-rise inline-block" style={{ animationDelay: "0.15s" }}>
                 Confidence
@@ -67,6 +68,7 @@ export default function HomeHero() {
                 on your skin &amp; hair.
               </span>
             </span>
+          </span>
           </h1>
 
           <p

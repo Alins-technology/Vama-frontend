@@ -106,6 +106,16 @@ for (const route of [...routes].sort()) {
   }
 }
 
+// Real 404 page: Vercel serves dist/404.html with a 404 status for any URL
+// that has no file, so unknown URLs are not reported as "soft 404" pages.
+{
+  const { html, head } = await render("/__page-not-found__");
+  let page = template.replace('<div id="root"></div>', `<div id="root">${html}</div>`);
+  if (head.title) page = page.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(head.title)}</title>`);
+  page = setMeta(page, "name", "robots", "noindex, follow");
+  fs.writeFileSync(path.join(dist, "404.html"), page);
+}
+
 fs.rmSync(path.join(root, "dist-ssr"), { recursive: true, force: true });
 console.log(`Prerendered ${ok}/${routes.size} pages.`);
 if (failed.length) {

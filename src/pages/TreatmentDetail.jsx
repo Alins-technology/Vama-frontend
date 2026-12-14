@@ -1,6 +1,7 @@
 import { useParams, Link, Navigate } from "react-router-dom";
 import { CheckCircle2, Clock, MapPin, Repeat, ShieldCheck } from "lucide-react";
 import { m as motion } from "framer-motion";
+import RelatedBlogs from "../components/ui/RelatedBlogs";
 import Seo from "../components/Seo";
 import PageHero from "../components/layout/PageHero";
 import Reveal from "../components/ui/Reveal";
@@ -244,8 +245,9 @@ export default function TreatmentDetail() {
 
       <ServiceCityLinks wrap className="bg-ivory py-12" service={treatment.slug} title={`${treatment.name} Near You`} />
 
+      <RelatedBlogs service={treatment.slug} name={treatment.name} title={`${treatment.name}: Related Reading`} />
       <TestimonialsSection />
       <AppointmentCTA />
     </>
   );
-}
+}

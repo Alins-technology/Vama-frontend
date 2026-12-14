@@ -16,8 +16,7 @@ export default function Footer() {
           <Link to="/" className="flex items-start gap-3">
             <img
               src={vamaIcon}
-              alt=""
-              aria-hidden="true"
+              alt="VAMA Clinics logo"
               loading="lazy"
               decoding="async"
               className="h-[46px] w-[46px] shrink-0 object-contain"

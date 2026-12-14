@@ -14,6 +14,7 @@ import {
   Scale,
   Star,
 } from "lucide-react";
+import RelatedBlogs from "../components/ui/RelatedBlogs";
 import Seo from "../components/Seo";
 import PageHero from "../components/layout/PageHero";
 import Reveal from "../components/ui/Reveal";
@@ -54,7 +55,7 @@ export default function ClinicLocationPage({ citySlug }) {
   const location = locations.find((l) => l.slug === citySlug);
   if (!page || !location) return <Navigate to="/clinics" replace />;
 
-  const keywords = `VAMA Clinics ${location.city}, skin clinic ${location.city}, hair clinic ${location.city}, hair transplant ${location.city}, laser hair reduction ${location.city}, weight loss clinic ${location.city}, ${serviceCities.join(", ")}`;
+  const keywords = `dermatologist in ${location.city}, skin specialist in ${location.city}, VAMA Clinics ${location.city}, skin clinic ${location.city}, hair clinic ${location.city}, hair transplant ${location.city}, laser hair reduction ${location.city}, weight loss clinic ${location.city}, ${serviceCities.join(", ")}`;
 
   return (
     <>
@@ -360,6 +361,7 @@ export default function ClinicLocationPage({ citySlug }) {
 
       <ServiceCityLinks wrap className="bg-ivory py-12" citySlug={citySlug} title={`Popular Treatments in ${location.city}`} />
 
+      <RelatedBlogs city={location.city} title={`Skin & Hair Guides for ${location.city}`} />
       <TestimonialsSection />
       <AppointmentCTA />
     </>
