@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { Mail, Phone, Send } from "lucide-react";
 import Seo from "../components/Seo";
 import PageHero from "../components/layout/PageHero";
@@ -8,25 +8,35 @@ import SectionHeading from "../components/ui/SectionHeading";
 import FAQSection from "../components/sections/FAQSection";
 import LocationsSection from "../components/sections/LocationsSection";
 import { primaryEmail, primaryPhone } from "../data/locations";
+import ClinicSelect from "../components/ui/ClinicSelect";
+import { clinicFromPath } from "../utils/leadContext";
 import { sendLead } from "../utils/sendLead";
 
 const WHATSAPP_NUMBER = "918882911433"; // +91 88829 11433, no + or spaces
 
 export default function ContactUs() {
   const navigate = useNavigate();
-  const [form, setForm] = useState({ name: "", mobile: "", email: "", message: "" });
+  const [form, setForm] = useState({ name: "", mobile: "", email: "", message: "", clinic: "" });
 
   const handleChange = (field) => (e) => setForm((f) => ({ ...f, [field]: e.target.value }));
 
+  // Pre-select the clinic that matches the page (e.g. Kanpur on Kanpur pages).
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const guess = clinicFromPath(pathname);
+    if (guess) setForm((f) => ({ ...f, clinic: guess }));
+  }, [pathname]);
+
   const handleSubmit = (e) => {
     e.preventDefault();
-    sendLead({ name: form.name, phone: form.mobile, email: form.email, message: form.message, source: "Website - Contact Us" });
+    sendLead({ name: form.name, phone: form.mobile, email: form.email, message: form.message, clinic: form.clinic, source: "Website - Contact Us" });
 
     const text = [
       "New enquiry from VAMA website:",
       `Name: ${form.name}`,
       `Mobile: ${form.mobile}`,
       form.email ? `Email: ${form.email}` : null,
+      form.clinic ? `Clinic: ${form.clinic}` : null,
       `Message: ${form.message}`,
     ]
       .filter(Boolean)
@@ -92,6 +102,7 @@ export default function ContactUs() {
                     value={form.email}
                     onChange={handleChange("email")}
                   />
+<ClinicSelect id="contact-clinic" value={form.clinic} onChange={handleChange("clinic")} />
                   <div>
                     <label className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-soft">Message</label>
                     <textarea

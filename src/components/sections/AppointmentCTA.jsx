@@ -1,9 +1,11 @@
-import { useState, useId } from "react";
-import { useNavigate } from "react-router-dom";
+import { useEffect, useState, useId } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import Reveal from "../ui/Reveal";
 import { Eyebrow } from "../ui/SectionHeading";
 import { CheckCircle2, Send } from "lucide-react";
 import { whatsappNumber } from "../../data/locations";
+import ClinicSelect from "../../components/ui/ClinicSelect";
+import { clinicFromPath } from "../../utils/leadContext";
 import { sendLead } from "../../utils/sendLead";
 
 const services = [
@@ -18,19 +20,27 @@ const services = [
 
 export default function AppointmentCTA() {
   const navigate = useNavigate();
-  const [form, setForm] = useState({ name: "", mobile: "", service: "" });
+  const [form, setForm] = useState({ name: "", mobile: "", service: "", clinic: "" });
 
   const handleChange = (field) => (e) => setForm((f) => ({ ...f, [field]: e.target.value }));
 
+  // Pre-select the clinic that matches the page (e.g. Kanpur on Kanpur pages).
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const guess = clinicFromPath(pathname);
+    if (guess) setForm((f) => ({ ...f, clinic: guess }));
+  }, [pathname]);
+
   const handleSubmit = (e) => {
     e.preventDefault();
-    sendLead({ name: form.name, phone: form.mobile, service: form.service, source: "Website - Appointment Form" });
+    sendLead({ name: form.name, phone: form.mobile, service: form.service, clinic: form.clinic, source: "Website - Appointment Form" });
 
     const text = [
       "New appointment request from VAMA website:",
       `Name: ${form.name}`,
       `Mobile: ${form.mobile}`,
       `Interested in: ${form.service}`,
+      `Clinic: ${form.clinic}`,
     ].join("\n");
 
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
@@ -86,6 +96,7 @@ export default function AppointmentCTA() {
                     onChange={handleChange("mobile")}
                   />
                 </div>
+<ClinicSelect id="cta-clinic" value={form.clinic} onChange={handleChange("clinic")} />
                 <div>
                   <label htmlFor="cta-service" className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-soft">
                     Select Service

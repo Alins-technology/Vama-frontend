@@ -1,8 +1,10 @@
 import { useEffect, useState, useId } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { AnimatePresence, m as motion } from "framer-motion";
 import { CalendarCheck, MessageCircle, X } from "lucide-react";
 import { whatsappNumber } from "../../data/locations";
+import ClinicSelect from "../../components/ui/ClinicSelect";
+import { clinicFromPath } from "../../utils/leadContext";
 import { sendLead } from "../../utils/sendLead";
 
 /**
@@ -33,7 +35,7 @@ const TRIGGER_EVENTS = ["scroll", "pointerdown", "touchstart", "keydown", "mouse
 export default function BookingPopup() {
   const navigate = useNavigate();
   const [open, setOpen] = useState(false);
-  const [form, setForm] = useState({ name: "", mobile: "", service: "" });
+  const [form, setForm] = useState({ name: "", mobile: "", service: "", clinic: "" });
 
   useEffect(() => {
     let timer;
@@ -62,14 +64,22 @@ export default function BookingPopup() {
 
   const handleChange = (field) => (e) => setForm((f) => ({ ...f, [field]: e.target.value }));
 
+  // Pre-select the clinic that matches the page (e.g. Kanpur on Kanpur pages).
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const guess = clinicFromPath(pathname);
+    if (guess) setForm((f) => ({ ...f, clinic: guess }));
+  }, [pathname]);
+
   const handleSubmit = (e) => {
     e.preventDefault();
-    sendLead({ name: form.name, phone: form.mobile, service: form.service, source: "Website - Booking Popup" });
+    sendLead({ name: form.name, phone: form.mobile, service: form.service, clinic: form.clinic, source: "Website - Booking Popup" });
     const text = [
       "New appointment request from VAMA website:",
       `Name: ${form.name}`,
       `Mobile: ${form.mobile}`,
       form.service ? `Interested in: ${form.service}` : null,
+      form.clinic ? `Clinic: ${form.clinic}` : null,
     ]
       .filter(Boolean)
       .join("\n");
@@ -147,6 +157,7 @@ export default function BookingPopup() {
                   value={form.mobile}
                   onChange={handleChange("mobile")}
                 />
+<ClinicSelect id="popup-clinic" value={form.clinic} onChange={handleChange("clinic")} />
                 <div>
                   <label htmlFor="popup-service" className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-soft">
                     Interested In
