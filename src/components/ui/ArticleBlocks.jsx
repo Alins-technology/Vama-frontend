@@ -72,7 +72,7 @@ export default function ArticleBlocks({ blocks = [], excludeSlug }) {
                     className="flex items-start gap-2.5 text-sm leading-relaxed text-ink-soft"
                   >
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand" />
-                    {linkifyTreatments(item, { linkedSlugs })}
+                    <span>{linkifyTreatments(item, { linkedSlugs })}</span>
                   </motion.li>
                 ))}
               </ul>

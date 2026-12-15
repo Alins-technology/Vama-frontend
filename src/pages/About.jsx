@@ -13,7 +13,7 @@ import ApproachSteps from "../components/sections/ApproachSteps";
 import ClinicGallerySection from "../components/sections/ClinicGallerySection";
 import TeamSection from "../components/sections/TeamSection";
 
-import aboutImage from "../assets/Clinic/Reception.jpg";
+import aboutImage from "../assets/Clinic/Reception.webp";
 
 const aboutStoryBlocks = [
   {

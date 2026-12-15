@@ -7,11 +7,11 @@ import acneScarImg from "../assets/Treatments/Acne-scar.avif";
 import alopeciaImg from "../assets/Treatments/Alopecia.jpg";
 import antiAgeingImg from "../assets/Treatments/Anti-Ageing.jpg";
 import botoxImg from "../assets/Treatments/botox.jpg";
-import bodyContouringImg from "../assets/Treatments/contouring.png";
-import emsBodyImg from "../assets/Treatments/EMSBody.png";
-import faceLiftingImg from "../assets/Treatments/facelifting.png";
-import obesityImg from "../assets/Treatments/obesity.png";
-import pigmentationImg from "../assets/Treatments/pigmentation.png";
+import bodyContouringImg from "../assets/Treatments/contouring.webp";
+import emsBodyImg from "../assets/Treatments/EMSBody.webp";
+import faceLiftingImg from "../assets/Treatments/facelifting.webp";
+import obesityImg from "../assets/Treatments/obesity.webp";
+import pigmentationImg from "../assets/Treatments/pigmentation.webp";
 import contouringImg from "../assets/Treatments/Contouring.jpg";
 import dandruffImg from "../assets/Treatments/dandruff.jpg";
 import dermalFillerImg from "../assets/Treatments/dermalfiller.jpg";
@@ -31,7 +31,7 @@ import laserHairReductionImg from "../assets/Treatments/laserhairreduction.webp"
 import lipomaImg from "../assets/Treatments/Lipoma.jpg";
 import moleImg from "../assets/Treatments/mole.jpg";
 import psoriasisImg from "../assets/Treatments/psoriasis.jpg";
-import skinRejuvenationImg from "../assets/Treatments/Skin-rejuvenation.jpg";
+import skinRejuvenationImg from "../assets/Treatments/skin-rejuvenation.webp";
 import vitiligoImg from "../assets/Treatments/Vitiligo.jpg";
 import weightLossImg from "../assets/Treatments/weightloss.jpg";
 // added Nov 2026 — images for the new hair service pages
