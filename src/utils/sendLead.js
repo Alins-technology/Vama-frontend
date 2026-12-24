@@ -25,6 +25,7 @@ export function sendLead({ name, phone, email = "", service = "", message = "", 
         page: typeof window !== "undefined" ? window.location.pathname : "",
         landingPage: visit.landingPage || "",
         cameFrom: visit.cameFrom || "",
+        channel: visit.channel || "",
       }),
     }).catch((err) => console.error("Lead submission error:", err));
   } catch (err) {

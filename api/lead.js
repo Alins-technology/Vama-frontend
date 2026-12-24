@@ -20,7 +20,8 @@ export default async function handler(req, res) {
       return res.status(500).json({ success: false, message: 'Lead capture is not configured' });
     }
 
-    const { name, phone, email, service, message, source, page, clinic, landingPage, cameFrom } = req.body || {};
+    const { name, phone, email, service, message, source, page, clinic, landingPage, cameFrom, channel } = req.body || {};
+    const leadChannel = channel || 'Unknown';
 
     if (!name || !phone) {
       return res.status(400).json({ success: false, message: 'Name and phone are required' });
@@ -31,8 +32,8 @@ export default async function handler(req, res) {
       phone: normalizePhone(phone),
       display_name: name,
       ...(email ? { email } : {}),
-      notes: `Clinic: ${clinic || 'Not specified'} | Interested in: ${service || 'Not specified'} | Message: ${message || '-'} | Form: ${source || 'Website'} | Page: ${page || '-'} | Landing page: ${landingPage || '-'} | Came from: ${cameFrom || '-'}`,
-      source: source || 'VAMA Website',
+      notes: `Lead from: ${leadChannel} | Clinic: ${clinic || 'Not specified'} | Interested in: ${service || 'Not specified'} | Message: ${message || '-'} | Form: ${source || 'Website'} | Page: ${page || '-'} | Landing page: ${landingPage || '-'} | Came from: ${cameFrom || '-'}`,
+      source: `${source || 'VAMA Website'} | ${leadChannel}`,
       other_fields: {
         interest: service || '',
         message: message || '',
@@ -40,7 +41,8 @@ export default async function handler(req, res) {
         page: page || '',
         clinic: clinic || '',
         landing_page: landingPage || '',
-        came_from: cameFrom || ''
+        came_from: cameFrom || '',
+        channel: leadChannel
       }
     };
 
