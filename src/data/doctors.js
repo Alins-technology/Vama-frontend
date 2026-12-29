@@ -29,7 +29,6 @@ export const doctors = [
   { name: "Dr. Priyanka Keisham", role: "BHMS, Cosmetologist", branch: "Lajpat Nagar Branch", slug: "lajpat-nagar", photo: priyanka },
   { name: "Dr. Puma Nyare", role: "BHMS, EMS, Cosmetologist", branch: "Lajpat Nagar Branch", slug: "lajpat-nagar", photo: puma },
   // Lucknow (Gomti Nagar and Ashiyana)
-  { name: "Dr. Neha Khan", role: "MBBS, MD Dermatologist", branch: "Lucknow (Gomti Nagar & Ashiyana)", slug: "lucknow", slugs: ["lucknow", "lucknow-sharda-nagar"], photo: null },
   { name: "Dr. Prerna", role: "BHMS, Cosmetologist", branch: "Lucknow (Gomti Nagar) Branch", slug: "lucknow", photo: prerna },
   { name: "Dr. Anubhuti", role: "BDS, Cosmetologist", branch: "Lucknow (Ashiyana) Branch", slug: "lucknow-sharda-nagar", photo: anubhuti },
   // Agra
