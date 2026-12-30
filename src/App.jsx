@@ -1,6 +1,7 @@
 import { lazy, Suspense } from "react";
 import { Routes, Route } from "react-router-dom";
 import { LazyMotion, domAnimation } from "framer-motion";
+import { Analytics } from "@vercel/analytics/react";
 import Navbar from "./components/layout/Navbar";
 import FloatingDock from "./components/layout/FloatingDock";
 import ScrollToTop from "./components/ScrollToTop";
@@ -74,6 +75,7 @@ export default function App() {
       <Suspense fallback={null}>
         <Footer />
       </Suspense>
+      <Analytics />
     </div>
     </LazyMotion>
   );
